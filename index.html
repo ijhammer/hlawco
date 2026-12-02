@@ -365,6 +365,12 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .bubble:hover { transform: translateY(-6px) scale(1.04); box-shadow: 0 14px 28px rgba(26,24,22,0.12); }
 .bubble.blue { background: var(--blue-pastel); }
 .bubble.coral { background: var(--coral-pastel); }
+/* five warm neutral shades, cycling so neighbours differ */
+.bubble-cloud .bubble:nth-child(5n+1) { background: #FAF9F6; color: var(--black); }
+.bubble-cloud .bubble:nth-child(5n+2) { background: #D3CEC4; color: var(--black); }
+.bubble-cloud .bubble:nth-child(5n+3) { background: #2B2925; color: #FAF9F6; }
+.bubble-cloud .bubble:nth-child(5n+4) { background: #B5AFA3; color: var(--black); }
+.bubble-cloud .bubble:nth-child(5n+5) { background: #6E6A62; color: #FAF9F6; }
 .bub-lg { width: 142px; height: 142px; font-size: 0.92rem; }
 .bub-md { width: 112px; height: 112px; font-size: 0.78rem; }
 .bub-sm { width: 86px; height: 86px; font-size: 0.66rem; }
