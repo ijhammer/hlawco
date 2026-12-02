@@ -205,6 +205,18 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em;
   color: var(--gray); white-space: nowrap; opacity: 0.75;
 }
+.featured-track img.fl {
+  display: block; width: auto; flex-shrink: 0;
+  filter: grayscale(1) contrast(1.1); opacity: 0.6;
+  transition: filter 0.3s, opacity 0.3s;
+}
+.featured-track img.fl:hover { filter: none; opacity: 1; }
+.featured-track img[src*="cointelegraph"] { filter: grayscale(1) brightness(0.45) contrast(1.6); }
+.featured-track img[src*="medabrim"] { filter: grayscale(1) contrast(1.5) brightness(0.85); }
+.featured-track img.fl:hover { filter: none; opacity: 1; }
+.fl-wide { height: 26px; }
+.fl-mid { height: 38px; }
+.fl-tall { height: 54px; }
 @keyframes featured-scroll { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) {
   .featured-track { animation: none; }
@@ -311,8 +323,8 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   <p class="featured-label">As Featured In</p>
   <div class="featured-track-wrap">
     <div class="featured-track">
-      <span>Fast Company</span><span>Decrypt</span><span>Cointelegraph</span><span>CoinDesk</span><span>Block &amp; Order</span><span>Law of Code</span><span>Medabrim Crypto</span><span>ICE</span><span>EthCC</span><span>LA Blockchain Summit</span>
-      <span>Fast Company</span><span>Decrypt</span><span>Cointelegraph</span><span>CoinDesk</span><span>Block &amp; Order</span><span>Law of Code</span><span>Medabrim Crypto</span><span>ICE</span><span>EthCC</span><span>LA Blockchain Summit</span>
+      <img src="images/press/fast-company.png" alt="Fast Company" class="fl fl-wide"><img src="images/press/decrypt.png" alt="Decrypt" class="fl fl-mid"><img src="images/press/cointelegraph.png" alt="Cointelegraph" class="fl fl-mid"><img src="images/press/coindesk.png" alt="CoinDesk" class="fl fl-wide"><img src="images/press/coinmarketcap.png" alt="CoinMarketCap" class="fl fl-tall"><img src="images/press/block-and-order.png" alt="Block &amp; Order" class="fl fl-tall"><img src="images/press/law-of-code.png" alt="Law of Code" class="fl fl-tall"><img src="images/press/medabrim-crypto.png" alt="Medabrim Crypto" class="fl fl-tall"><span>ICE</span><span>EthCC</span><span>LA Blockchain Summit</span>
+      <img src="images/press/fast-company.png" aria-hidden="true" alt="Fast Company" class="fl fl-wide"><img src="images/press/decrypt.png" aria-hidden="true" alt="Decrypt" class="fl fl-mid"><img src="images/press/cointelegraph.png" aria-hidden="true" alt="Cointelegraph" class="fl fl-mid"><img src="images/press/coindesk.png" aria-hidden="true" alt="CoinDesk" class="fl fl-wide"><img src="images/press/coinmarketcap.png" aria-hidden="true" alt="CoinMarketCap" class="fl fl-tall"><img src="images/press/block-and-order.png" aria-hidden="true" alt="Block &amp; Order" class="fl fl-tall"><img src="images/press/law-of-code.png" aria-hidden="true" alt="Law of Code" class="fl fl-tall"><img src="images/press/medabrim-crypto.png" aria-hidden="true" alt="Medabrim Crypto" class="fl fl-tall"><span>ICE</span><span>EthCC</span><span>LA Blockchain Summit</span>
     </div>
   </div>
 </section>
