@@ -260,6 +260,28 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   .photo-grid { grid-template-columns: 1fr 1fr; padding: 1rem 1.5rem 0; gap: 1.25rem; }
 }
 </style>
+<style>
+/* ── MOBILE MENU ── */
+.nav-burger { display:none; background:none; border:0; padding:10px; margin-left:0.6rem; cursor:pointer; color:var(--black); }
+.nav-burger span { display:block; width:22px; height:2px; background:currentColor; border-radius:2px; transition:transform 0.25s, opacity 0.2s; }
+.nav-burger span + span { margin-top:5px; }
+.nav.open .nav-burger span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+.nav.open .nav-burger span:nth-child(2) { opacity:0; }
+.nav.open .nav-burger span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+@media (max-width: 900px) {
+  .nav-burger { display:block; }
+  .nav-degen { margin-left:auto; }
+  .nav.open { background:var(--white); }
+  .nav.open .nav-links {
+    display:flex; flex-direction:column; align-items:flex-start; gap:1.4rem;
+    position:absolute; top:72px; left:0; right:0;
+    padding:1.75rem 1.5rem 2rem; background:var(--white);
+    border-bottom:1px solid rgba(26,24,22,0.08); box-shadow:0 12px 24px rgba(26,24,22,0.08);
+  }
+  .nav.open .nav-links a { font-size:1.05rem; }
+  .nav.open .nav-social-icons { gap:1.4rem; padding-top:0.4rem; }
+}
+</style>
 </head>
 <body>
 
@@ -279,6 +301,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   </li>
 </ul>
   <a href="degen-mode.html" class="nav-degen">Degen Mode 🔥</a>
+  <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav>
 
 <section class="about-hero">
@@ -376,5 +399,12 @@ const io = new IntersectionObserver(es=>es.forEach(e=>{
   if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}
 }),{threshold:0.1});
 document.querySelectorAll('.reveal,.line-reveal').forEach(el=>io.observe(el));
+</script>
+<script>
+(function(){
+  var n=document.getElementById('nav'), b=document.getElementById('navBurger');
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);});
+  n.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');});});
+})();
 </script>
 </body></html>
