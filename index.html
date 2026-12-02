@@ -3,27 +3,61 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yitzy Hammer | Emerging Technology Lawyer</title>
-<meta name="description" content="Yitzy Hammer — emerging technology lawyer and podcast host, advising hi-tech founders and entrepreneurs since 2013, with deep experience in blockchain and crypto.">
+<meta name="description" content="Yitzy Hammer, emerging technology lawyer and podcast host, advising hi-tech founders and entrepreneurs since 2013, with deep experience in blockchain and crypto.">
+<link rel="canonical" href="https://www.hlawco.com/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.hlawco.com/#person",
+      "name": "Yitzy Hammer",
+      "url": "https://www.hlawco.com/",
+      "jobTitle": "Emerging Technology Lawyer",
+      "email": "yitzy@hlawco.com",
+      "sameAs": [
+        "https://byndthecode.substack.com/",
+        "https://dltlaw.io",
+        "https://www.linkedin.com/in/ijhammer/",
+        "https://twitter.com/ijhammer"
+      ]
+    },
+    {
+      "@type": "LegalService",
+      "@id": "https://www.hlawco.com/#organization",
+      "name": "Hammer & Co.",
+      "url": "https://www.hlawco.com/",
+      "email": "yitzy@hlawco.com",
+      "founder": { "@id": "https://www.hlawco.com/#person" },
+      "sameAs": [
+        "https://byndthecode.substack.com/",
+        "https://dltlaw.io"
+      ]
+    }
+  ]
+}
+</script>
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
-  --white: #FFFFFF;
-  --black: #131216;
-  --off: #F1F1F4;
-  --blue: #F0208C;
-  --blue-bright: #FA5DAE;
-  --blue-pastel: #FBD4EA;
-  --blue-glow: rgba(240,32,140,0.15);
-  --coral: #7C3AED;
-  --coral-bright: #A374F5;
-  --coral-pastel: #E6DAFB;
-  --gray: #6E6D74;
-  --gray-light: #E3E3E8;
-  --border: #E7E7EC;
+  --white: #FAF9F6;
+  --black: #1A1816;
+  --off: #EDEAE4;
+  --blue: #2B2925;
+  --blue-bright: #55524A;
+  --blue-pastel: #E4E0D7;
+  --blue-glow: rgba(43,41,37,0.14);
+  --coral: #433F38;
+  --coral-bright: #817C72;
+  --coral-pastel: #EAE6DD;
+  --gray: #726F68;
+  --gray-light: #DAD6CE;
+  --border: #E2DED5;
   --font: 'Montserrat', sans-serif;
   --font-serif: 'Montserrat', sans-serif;
 }
@@ -34,19 +68,23 @@ body {
   color: var(--black);
   overflow-x: hidden;
 }
+::selection { background: var(--black); color: var(--white); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 2px solid var(--black); outline-offset: 2px;
+}
 
 /* ── NAV ── */
 .nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 500;
   display: flex; justify-content: space-between; align-items: center;
   padding: 0 3rem; height: 72px;
-  background: rgba(251,248,242,0.35);
+  background: rgba(250,249,246,0.5);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid transparent;
   transition: border-color 0.3s, box-shadow 0.3s;
 }
-.nav.scrolled { border-color: rgba(23,20,35,0.06); box-shadow: 0 1px 24px rgba(23,20,35,0.06); }
+.nav.scrolled { border-color: rgba(26,24,22,0.08); box-shadow: 0 1px 24px rgba(26,24,22,0.06); }
 .nav-logo {
   font-family: var(--font-serif); font-style: italic; font-weight: 500;
   font-size: 1.3rem; letter-spacing: -0.01em;
@@ -66,9 +104,9 @@ body {
   background: linear-gradient(120deg, var(--blue), var(--coral));
   padding: 0.6rem 1.3rem; border-radius: 999px;
   text-decoration: none; transition: transform 0.2s, box-shadow 0.2s;
-  box-shadow: 0 4px 14px rgba(94,124,226,0.25);
+  box-shadow: 0 4px 14px rgba(26,24,22,0.18);
 }
-.nav-degen:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(232,130,90,0.3); }
+.nav-degen:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(26,24,22,0.24); }
 
 /* ── FOOTER ── */
 .footer {
@@ -87,7 +125,7 @@ body {
   font-size: 1.5rem; letter-spacing: -0.01em;
   color: var(--white); display: block; margin-bottom: 1rem;
 }
-.footer-logo span { color: var(--blue); }
+.footer-logo span { color: var(--blue-bright); }
 .footer-brand p { font-size: 0.82rem; line-height: 1.8; max-width: 300px; }
 .footer-col h4 {
   font-size: 0.65rem; font-weight: 700; letter-spacing: 0.2em;
@@ -98,7 +136,7 @@ body {
   display: block; font-size: 0.82rem; color: rgba(255,255,255,0.45);
   text-decoration: none; margin-bottom: 0.6rem; transition: color 0.2s;
 }
-.footer-col a:hover { color: var(--blue-bright); }
+.footer-col a:hover { color: var(--white); }
 .footer-bottom {
   max-width: 1200px; margin: 0 auto;
   display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
@@ -174,12 +212,9 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .hero-photo-overlay {
   position: absolute; inset: 0;
   background:
-    linear-gradient(100deg, rgba(23,20,35,0.94) 0%, rgba(23,20,35,0.84) 30%, rgba(23,20,35,0.42) 55%, rgba(23,20,35,0.14) 78%, rgba(23,20,35,0.03) 100%),
-    linear-gradient(to top, rgba(23,20,35,0.55) 0%, rgba(23,20,35,0) 30%);
+    linear-gradient(100deg, rgba(26,24,22,0.94) 0%, rgba(26,24,22,0.84) 30%, rgba(26,24,22,0.42) 55%, rgba(26,24,22,0.14) 78%, rgba(26,24,22,0.03) 100%),
+    linear-gradient(to top, rgba(26,24,22,0.55) 0%, rgba(26,24,22,0) 30%);
   pointer-events: none;
-}
-.hero-blob {
-  position: absolute; border-radius: 50%; pointer-events: none; z-index: 1; opacity: 0.5; filter: blur(2px);
 }
 .hero-content {
   position: relative; z-index: 2;
@@ -193,35 +228,35 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 }
 .hero-h1 em {
   font-family: var(--font-serif); font-style: italic; font-weight: 400; font-size: 1.15em;
-  color: var(--blue-bright);
+  color: var(--gray-light);
   display: block;
 }
 .hero-desc {
   font-size: 0.98rem; font-weight: 300; line-height: 1.75;
-  color: rgba(251,248,242,0.8); max-width: 440px; margin-bottom: 1.85rem;
+  color: rgba(250,249,246,0.8); max-width: 440px; margin-bottom: 1.85rem;
 }
 .hero-ctas { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; margin-bottom: 1.4rem; }
 .btn-blue {
   font-family: var(--font); font-size: 0.82rem; font-weight: 600;
-  background: linear-gradient(120deg, var(--coral), var(--blue)); color: var(--white); border-radius: 999px;
+  background: linear-gradient(120deg, var(--coral-bright), var(--white)); color: var(--black); border-radius: 999px;
   padding: 1rem 2rem; text-decoration: none;
   transition: transform 0.2s, box-shadow 0.2s;
-  display: inline-block; box-shadow: 0 6px 18px rgba(240,32,140,0.25);
+  display: inline-block; box-shadow: 0 6px 18px rgba(26,24,22,0.25);
   border: none;
 }
-.btn-blue:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(240,32,140,0.32); }
+.btn-blue:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(26,24,22,0.32); }
 .btn-outline {
   font-family: var(--font); font-size: 0.82rem; font-weight: 600;
-  border: 1.5px solid rgba(251,248,242,0.35); color: var(--white); border-radius: 999px;
+  border: 1.5px solid rgba(250,249,246,0.35); color: var(--white); border-radius: 999px;
   padding: 1rem 2rem; text-decoration: none;
   transition: border-color 0.2s, color 0.2s, transform 0.2s, background 0.2s;
   display: inline-block;
 }
-.btn-outline:hover { border-color: var(--coral-bright); color: var(--white); background: rgba(232,130,90,0.15); transform: translateY(-2px); }
+.btn-outline:hover { border-color: var(--white); color: var(--white); background: rgba(250,249,246,0.12); transform: translateY(-2px); }
 .hero-tag {
   display: inline-flex; align-items: center; gap: 0.5rem;
-  background: rgba(251,248,242,0.1); color: rgba(251,248,242,0.85);
-  border: 1px solid rgba(251,248,242,0.18); border-radius: 999px;
+  background: rgba(250,249,246,0.1); color: rgba(250,249,246,0.85);
+  border: 1px solid rgba(250,249,246,0.18); border-radius: 999px;
   font-size: 0.68rem; font-weight: 500; letter-spacing: 0.08em;
   padding: 0.55rem 1.1rem;
   backdrop-filter: blur(6px);
@@ -241,7 +276,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   color: var(--gray);
   padding: 0 2rem; white-space: nowrap;
 }
-.marquee-track span.blue { color: var(--coral); font-weight: 700; }
+.marquee-track span.blue { color: var(--blue); font-weight: 700; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* ── ABOUT STRIP ── */
@@ -282,7 +317,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 }
 .fact-item {
   padding: 1.5rem; border-radius: 18px;
-  box-shadow: 0 1px 3px rgba(23,20,35,0.05);
+  box-shadow: 0 1px 3px rgba(26,24,22,0.05);
 }
 .fact-item:nth-child(1) { background: var(--off); }
 .fact-item:nth-child(2) { background: var(--blue-pastel); }
@@ -317,53 +352,28 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 }
 .bubble-cloud {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
-  gap: 1.25rem; padding: 2.5rem 3rem 4rem;
-  max-width: 1100px; margin: 0 auto;
+  gap: 0.75rem; padding: 1.5rem 3rem 1rem;
+  max-width: 880px; margin: 0 auto;
 }
 .bubble {
   display: flex; align-items: center; justify-content: center; text-align: center;
   border-radius: 50%; font-weight: 600; letter-spacing: -0.01em;
-  color: var(--black); padding: 0.5rem; line-height: 1.15;
+  color: var(--black); padding: 0.4rem; line-height: 1.1;
   transition: transform 0.3s cubic-bezier(0.22,1,0.36,1), box-shadow 0.3s;
-  box-shadow: 0 2px 10px rgba(23,20,35,0.05);
+  box-shadow: 0 2px 10px rgba(26,24,22,0.05);
 }
-.bubble:hover { transform: translateY(-6px) scale(1.04); box-shadow: 0 14px 28px rgba(23,20,35,0.12); }
+.bubble:hover { transform: translateY(-6px) scale(1.04); box-shadow: 0 14px 28px rgba(26,24,22,0.12); }
 .bubble.blue { background: var(--blue-pastel); }
 .bubble.coral { background: var(--coral-pastel); }
-.bub-lg { width: 190px; height: 190px; font-size: 1.05rem; }
-.bub-md { width: 150px; height: 150px; font-size: 0.9rem; }
-.bub-sm { width: 118px; height: 118px; font-size: 0.78rem; }
-.bubble:nth-child(2n) { margin-top: 2rem; }
-.bubble:nth-child(3n) { margin-top: -1rem; }
-/* ── PHOTO GRID ── */
-.photo-grid {
-  display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2rem;
-  padding: 1rem 3rem 6rem;
+.bub-lg { width: 142px; height: 142px; font-size: 0.92rem; }
+.bub-md { width: 112px; height: 112px; font-size: 0.78rem; }
+.bub-sm { width: 86px; height: 86px; font-size: 0.66rem; }
+.bubble:nth-child(2n) { margin-top: 0.9rem; }
+.bubble:nth-child(3n) { margin-top: -0.5rem; }
+.services-note {
+  text-align: center; font-size: 0.75rem; color: var(--gray);
+  max-width: 520px; margin: 0 auto; padding: 0 1.5rem 4rem;
 }
-.photo-cell-wrap {
-  padding: 6px; border-radius: 24px; transition: transform 0.4s cubic-bezier(0.22,1,0.36,1);
-}
-.photo-cell-wrap:nth-child(odd) { background: linear-gradient(135deg, var(--blue), var(--blue-bright)); transform: rotate(-2deg); }
-.photo-cell-wrap:nth-child(even) { background: linear-gradient(135deg, var(--coral), var(--coral-bright)); transform: rotate(2deg); }
-.photo-cell-wrap:hover { transform: rotate(0deg) scale(1.02); }
-.photo-cell {
-  aspect-ratio: 3/4; overflow: hidden; position: relative;
-  border-radius: 19px; background: var(--white);
-}
-.photo-cell img {
-  width: 100%; height: 100%; object-fit: cover;
-  transition: transform 0.7s cubic-bezier(0.22,1,0.36,1);
-  filter: grayscale(100%);
-}
-.photo-cell-wrap:hover .photo-cell img { transform: scale(1.05); }
-.photo-cell-label {
-  position: absolute; bottom: 0; left: 0; right: 0;
-  padding: 1rem 1.2rem;
-  background: linear-gradient(transparent, rgba(0,0,0,0.7));
-  color: rgba(255,255,255,0.85);
-  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em;
-}
-
 /* ── PODCAST BAND ── */
 .podcast-band {
   display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;
@@ -372,12 +382,13 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .podcast-left {
   padding: 7rem 0 7rem 3rem;
 }
+.podcast-logo { height: 36px; width: auto; filter: grayscale(100%) brightness(0) invert(1); margin-bottom: 1.5rem; }
 .podcast-left h2 {
   font-family: var(--font); font-size: clamp(2.1rem, 3.5vw, 3.4rem);
   font-weight: 700; letter-spacing: -0.03em; line-height: 1.0;
   color: var(--white); margin-bottom: 1.5rem;
 }
-.podcast-left h2 em { font-family: var(--font-serif); font-style: italic; font-weight: 400; color: var(--blue-bright); }
+.podcast-left h2 em { font-family: var(--font-serif); font-style: italic; font-weight: 400; color: var(--gray-light); }
 .podcast-left p { font-size: 0.9rem; font-weight: 300; line-height: 1.9; color: rgba(255,255,255,0.5); margin-bottom: 2rem; }
 .podcast-right {
   padding: 7rem 3rem 7rem 0;
@@ -387,12 +398,12 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .pod-stat-row {
   display: flex; align-items: center; gap: 2rem;
   padding: 1.5rem 1.75rem;
-  background: rgba(251,248,242,0.05); border-radius: 18px;
+  background: rgba(250,249,246,0.05); border-radius: 18px;
 }
 .pod-stat-n {
   font-family: var(--font-serif); font-weight: 600;
   font-size: 2.6rem; letter-spacing: -0.02em;
-  color: var(--blue-bright); min-width: 100px; line-height: 1;
+  color: var(--white); min-width: 100px; line-height: 1;
 }
 .pod-stat-l {
   font-size: 0.78rem; font-weight: 400; color: rgba(255,255,255,0.45);
@@ -400,7 +411,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 }
 .sponsor-pill {
   display: inline-flex; align-items: center; gap: 0.5rem;
-  border: 1px solid rgba(251,248,242,0.14); border-radius: 999px;
+  border: 1px solid rgba(250,249,246,0.14); border-radius: 999px;
   padding: 0.7rem 1.2rem; margin-top: 1rem;
   font-size: 0.75rem; color: rgba(255,255,255,0.45); width: fit-content;
 }
@@ -436,7 +447,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .contact-right {
   padding: 3.5rem;
   background: var(--off); border-radius: 24px;
-  box-shadow: 0 1px 3px rgba(23,20,35,0.04);
+  box-shadow: 0 1px 3px rgba(26,24,22,0.04);
 }
 .contact-right h3 {
   font-family: var(--font-serif); font-style: italic; font-weight: 500;
@@ -462,13 +473,12 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 @media (max-width: 900px) {
   .hero { min-height: 80vh; align-items: flex-end; }
   .hero-content { padding: 0 1.5rem 3rem; }
-  .about-strip, .services-header, .photo-grid, .podcast-band, .contact-section { grid-template-columns: 1fr; gap: 2rem; }
+  .about-strip, .services-header, .podcast-band, .contact-section { grid-template-columns: 1fr; gap: 2rem; }
   .about-strip-left, .services-header-left, .podcast-left, .contact-left { padding: 3rem 1.5rem 0; }
   .about-strip-right, .services-header-right, .podcast-right, .contact-right { padding: 0 1.5rem 3rem; }
   .services-header { padding: 3rem 1.5rem 0; }
   .bubble-cloud { padding-left: 1.5rem; padding-right: 1.5rem; }
   .contact-section { padding: 1rem 1.5rem 3rem; }
-  .photo-grid { grid-template-columns: 1fr 1fr; padding: 1rem 1.5rem 4rem; gap: 1.25rem; }
   .form-row { grid-template-columns: 1fr; }
 }
 </style>
@@ -502,7 +512,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
       <div class="line-reveal reveal d2"><span>moves as</span></div>
       <div class="line-reveal reveal d3"><span>fast as <em>you.</em></span></div>
     </h1>
-    <p class="hero-desc reveal d3">Yitzy Hammer — lawyer for hi-tech founders and entrepreneurs, advising across emerging technology, including blockchain and crypto. Working with founders since 2013.</p>
+    <p class="hero-desc reveal d3">Yitzy Hammer, lawyer for hi-tech founders and entrepreneurs, advising across emerging technology, including blockchain and crypto. Working with founders since 2013.</p>
     <div class="hero-ctas reveal d4">
       <a href="#contact" class="btn-blue">Get in Touch →</a>
       <a href="about.html" class="btn-outline">About Yitzy</a>
@@ -524,6 +534,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     <span class="blue">✦</span><span>Fund Formation</span>
     <span class="blue">✦</span><span>M&A</span>
     <span class="blue">✦</span><span>Crypto & Web3</span>
+    <span class="blue">✦</span><span>AI Compliance</span>
     <span class="blue">✦</span><span>DAO Formation</span>
     <span class="blue">✦</span><span>Token Sales</span>
     <span class="blue">✦</span><span>AML Compliance</span>
@@ -534,6 +545,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     <span class="blue">✦</span><span>Fund Formation</span>
     <span class="blue">✦</span><span>M&A</span>
     <span class="blue">✦</span><span>Crypto & Web3</span>
+    <span class="blue">✦</span><span>AI Compliance</span>
     <span class="blue">✦</span><span>DAO Formation</span>
     <span class="blue">✦</span><span>Token Sales</span>
     <span class="blue">✦</span><span>AML Compliance</span>
@@ -555,8 +567,8 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     <div class="pull-quote reveal">
       "We are more than just your lawyers. We are your partners, strategists, and friends."
     </div>
-    <p class="body-text reveal d1">Yitzy has been working with founders and entrepreneurs since 2013, and in legal practice since 2015. His focus is hi-tech and emerging technology — with deep, hands-on experience in blockchain and crypto, where he's also an investor and advisor, not just outside counsel.</p>
-    <p class="body-text reveal d2">His practice covers the full lifecycle: formation, fundraising, commercial and employment agreements, regulatory compliance, and exit — plus token issuance for clients building in crypto. He also hosts Beyond the Code, one of the longest-running podcasts on crypto law, with 100+ episodes.</p>
+    <p class="body-text reveal d1">Yitzy has been working with founders and entrepreneurs since 2013, and in legal practice since 2015. His focus is hi-tech and emerging technology, with deep, hands-on experience in blockchain and crypto, where he's also an investor and advisor, not just outside counsel.</p>
+    <p class="body-text reveal d2">His practice covers the full lifecycle: formation, fundraising, commercial and employment agreements, regulatory compliance, and exit, plus token issuance for clients building in crypto. He also hosts Beyond the Code, an emerging tech and legal podcast with 100+ episodes.</p>
     <div class="reveal d3" style="margin-top:1rem">
       <a href="about.html" class="btn-blue">Read Full Bio →</a>
     </div>
@@ -570,7 +582,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
       <h2 class="big-heading reveal d1">What I <em>do.</em></h2>
     </div>
     <div class="services-header-right">
-      <p class="reveal d1">From company formation to fundraising, employment agreements to M&A — full-stack legal support for hi-tech founders and entrepreneurs, with deep experience in crypto and Web3 when that's part of the business.</p>
+      <p class="reveal d1">From company formation to fundraising, employment agreements to M&A, full-stack legal support for hi-tech founders and entrepreneurs, with deep experience in crypto and Web3 when that's part of the business.</p>
     </div>
   </div>
   <div class="bubble-cloud">
@@ -591,29 +603,9 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     <div class="bubble blue bub-md reveal d2 hover-target">AI<br>Policy</div>
     <div class="bubble coral bub-lg reveal d3 hover-target">Regulatory<br>Opinions</div>
     <div class="bubble blue bub-sm reveal d1 hover-target">Asset<br>Recovery</div>
+    <div class="bubble coral bub-lg reveal d2 hover-target">AI Compliance<br>&amp; Onboarding</div>
   </div>
-</div>
-
-<!-- PHOTO GRID -->
-<div class="photo-grid">
-  <div class="photo-cell-wrap">
-    <div class="photo-cell">
-      <img src="images/index_02.jpg" alt="Speaking panel">
-      <div class="photo-cell-label">Draper Goren Holm</div>
-    </div>
-  </div>
-  <div class="photo-cell-wrap">
-    <div class="photo-cell">
-      <img src="images/index_03.jpg" alt="EthCC Paris">
-      <div class="photo-cell-label">EthCC Paris</div>
-    </div>
-  </div>
-  <div class="photo-cell-wrap">
-    <div class="photo-cell">
-      <img src="images/index_04.jpg" alt="Miami NFT Week">
-      <div class="photo-cell-label">Miami NFT Week</div>
-    </div>
-  </div>
+  <p class="services-note reveal d3">AI Compliance &amp; Onboarding is advisory, not legal services.</p>
 </div>
 
 <div class="wave" style="background:var(--white)">
@@ -623,8 +615,9 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 <!-- PODCAST -->
 <div class="podcast-band">
   <div class="podcast-left">
+    <img class="podcast-logo" src="images/btc-logo.png" alt="Beyond the Code">
     <h2 class="reveal d1">Beyond<br>the <em>Code</em></h2>
-    <p class="reveal d2">Conversations at the frontier of crypto law, blockchain regulation, and Web3 policy — with guests including SEC Commissioner Hester Peirce, founders, and regulators from around the world.</p>
+    <p class="reveal d2">An emerging tech and legal podcast, with guests including SEC Commissioner Hester Peirce, founders, and regulators from around the world.</p>
     <div class="reveal d3">
       <a href="podcast.html" class="btn-blue">Explore Episodes →</a>
     </div>
@@ -641,7 +634,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     </div>
     <div class="pod-stat-row reveal d1">
       <div class="pod-stat-n">3.5+</div>
-      <div class="pod-stat-l">Years running —<br>one of the longest-running crypto law podcasts</div>
+      <div class="pod-stat-l">Years running,<br>one of the longest-running emerging tech podcasts</div>
     </div>
     <div class="pod-stat-row reveal d2">
       <div class="pod-stat-n">🎧</div>
@@ -658,7 +651,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 <div class="contact-section" id="contact">
   <div class="contact-left">
     <h2 class="reveal d1">Let's work<br><em>together.</em></h2>
-    <p class="body-text reveal d2">Whether you're launching a startup, raising a round, or structuring a token offering — let's talk.</p>
+    <p class="body-text reveal d2">Whether you're launching a startup, raising a round, or structuring a token offering, let's talk.</p>
     <div class="contact-links reveal d3">
       <a href="https://www.linkedin.com/in/ijhammer/" target="_blank" class="clink">LinkedIn <span>↗</span></a>
       <a href="https://twitter.com/ijhammer" target="_blank" class="clink">X / Twitter @ijhammer <span>↗</span></a>
@@ -680,6 +673,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
         <option>Startup Formation & Equity</option>
         <option>Corporate / Commercial</option>
         <option>Compliance / AML / Regulation</option>
+        <option>AI Compliance & Onboarding</option>
         <option>M&A / Investment</option>
         <option>Other</option>
       </select>

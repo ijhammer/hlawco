@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Beyond the Code | Yitzy Hammer</title>
+<link rel="canonical" href="https://www.hlawco.com/podcast.html">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -10,19 +11,19 @@
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
-  --white: #FFFFFF;
-  --black: #131216;
-  --off: #F1F1F4;
-  --blue: #F0208C;
-  --blue-bright: #FA5DAE;
-  --blue-pastel: #FBD4EA;
-  --blue-glow: rgba(240,32,140,0.15);
-  --coral: #7C3AED;
-  --coral-bright: #A374F5;
-  --coral-pastel: #E6DAFB;
-  --gray: #6E6D74;
-  --gray-light: #E3E3E8;
-  --border: #E7E7EC;
+  --white: #FAF9F6;
+  --black: #1A1816;
+  --off: #EDEAE4;
+  --blue: #2B2925;
+  --blue-bright: #55524A;
+  --blue-pastel: #E4E0D7;
+  --blue-glow: rgba(43,41,37,0.14);
+  --coral: #433F38;
+  --coral-bright: #817C72;
+  --coral-pastel: #EAE6DD;
+  --gray: #726F68;
+  --gray-light: #DAD6CE;
+  --border: #E2DED5;
   --font: 'Montserrat', sans-serif;
   --font-serif: 'Montserrat', sans-serif;
 }
@@ -33,19 +34,23 @@ body {
   color: var(--black);
   overflow-x: hidden;
 }
+::selection { background: var(--black); color: var(--white); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 2px solid var(--black); outline-offset: 2px;
+}
 
 /* ── NAV ── */
 .nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 500;
   display: flex; justify-content: space-between; align-items: center;
   padding: 0 3rem; height: 72px;
-  background: rgba(251,248,242,0.35);
+  background: rgba(250,249,246,0.5);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid transparent;
   transition: border-color 0.3s, box-shadow 0.3s;
 }
-.nav.scrolled { border-color: rgba(23,20,35,0.06); box-shadow: 0 1px 24px rgba(23,20,35,0.06); }
+.nav.scrolled { border-color: rgba(26,24,22,0.08); box-shadow: 0 1px 24px rgba(26,24,22,0.06); }
 .nav-logo {
   font-family: var(--font-serif); font-style: italic; font-weight: 500;
   font-size: 1.3rem; letter-spacing: -0.01em;
@@ -65,9 +70,9 @@ body {
   background: linear-gradient(120deg, var(--blue), var(--coral));
   padding: 0.6rem 1.3rem; border-radius: 999px;
   text-decoration: none; transition: transform 0.2s, box-shadow 0.2s;
-  box-shadow: 0 4px 14px rgba(94,124,226,0.25);
+  box-shadow: 0 4px 14px rgba(26,24,22,0.18);
 }
-.nav-degen:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(232,130,90,0.3); }
+.nav-degen:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(26,24,22,0.24); }
 
 /* ── FOOTER ── */
 .footer {
@@ -86,7 +91,7 @@ body {
   font-size: 1.5rem; letter-spacing: -0.01em;
   color: var(--white); display: block; margin-bottom: 1rem;
 }
-.footer-logo span { color: var(--blue); }
+.footer-logo span { color: var(--blue-bright); }
 .footer-brand p { font-size: 0.82rem; line-height: 1.8; max-width: 300px; }
 .footer-col h4 {
   font-size: 0.65rem; font-weight: 700; letter-spacing: 0.2em;
@@ -97,7 +102,7 @@ body {
   display: block; font-size: 0.82rem; color: rgba(255,255,255,0.45);
   text-decoration: none; margin-bottom: 0.6rem; transition: color 0.2s;
 }
-.footer-col a:hover { color: var(--blue-bright); }
+.footer-col a:hover { color: var(--white); }
 .footer-bottom {
   max-width: 1200px; margin: 0 auto;
   display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
@@ -157,32 +162,33 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 }
 .hero-photo-overlay {
   position: absolute; inset: 0;
-  background: linear-gradient(to top, rgba(19,18,22,0.96) 0%, rgba(19,18,22,0.5) 38%, rgba(19,18,22,0.05) 70%, rgba(19,18,22,0) 100%);
+  background: linear-gradient(to top, rgba(26,24,22,0.96) 0%, rgba(26,24,22,0.5) 38%, rgba(26,24,22,0.05) 70%, rgba(26,24,22,0) 100%);
   pointer-events: none;
 }
 .hero-content { position: relative; z-index: 2; padding: 0 3rem 3.5rem; width: 100%; text-align: center; }
+.hero-podcast-logo { height: 44px; width: auto; margin: 0 auto 1.5rem; filter: grayscale(100%) brightness(0) invert(1); }
 .hero-tagline {
   font-size: 0.95rem; font-weight: 300; line-height: 1.7;
-  color: rgba(251,248,242,0.85); max-width: 560px; margin: 0 auto 2rem;
+  color: rgba(250,249,246,0.85); max-width: 560px; margin: 0 auto 2rem;
 }
 .hero-ctas { display: flex; align-items: center; justify-content: center; gap: 1.2rem; flex-wrap: wrap; }
 .btn-blue {
   font-family: var(--font); font-size: 0.82rem; font-weight: 600;
-  background: linear-gradient(120deg, var(--coral), var(--blue)); color: var(--white); border-radius: 999px;
+  background: linear-gradient(120deg, var(--coral-bright), var(--white)); color: var(--black); border-radius: 999px;
   padding: 1rem 2rem; text-decoration: none;
   transition: transform 0.2s, box-shadow 0.2s;
-  display: inline-block; box-shadow: 0 6px 18px rgba(240,32,140,0.25);
+  display: inline-block; box-shadow: 0 6px 18px rgba(26,24,22,0.25);
   border: none;
 }
-.btn-blue:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(240,32,140,0.32); }
+.btn-blue:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(26,24,22,0.32); }
 .btn-outline {
   font-family: var(--font); font-size: 0.82rem; font-weight: 600;
-  border: 1.5px solid rgba(251,248,242,0.35); color: var(--white); border-radius: 999px;
+  border: 1.5px solid rgba(250,249,246,0.35); color: var(--white); border-radius: 999px;
   padding: 1rem 2rem; text-decoration: none;
   transition: border-color 0.2s, color 0.2s, transform 0.2s, background 0.2s;
   display: inline-block;
 }
-.btn-outline:hover { border-color: var(--blue-bright); background: rgba(240,32,140,0.15); transform: translateY(-2px); }
+.btn-outline:hover { border-color: var(--white); background: rgba(250,249,246,0.12); transform: translateY(-2px); }
 .btn-outline.dark { border-color: var(--border); color: var(--black); }
 .btn-outline.dark:hover { border-color: var(--blue); background: var(--blue-pastel); }
 
@@ -195,7 +201,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 }
 .big-heading em { font-style: italic; font-weight: 500; color: var(--blue); }
 .big-heading.on-dark { color: var(--white); }
-.big-heading.on-dark em { color: var(--blue-bright); }
+.big-heading.on-dark em { color: var(--gray-light); }
 
 /* ── INTRO ── */
 .intro-section { padding: 5rem 3rem; text-align: center; }
@@ -225,11 +231,11 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   align-items: center; gap: 1.5rem;
   padding: 1.6rem 1.75rem;
   background: var(--white); border-radius: 16px;
-  box-shadow: 0 1px 3px rgba(23,20,35,0.05);
+  box-shadow: 0 1px 3px rgba(26,24,22,0.05);
   text-decoration: none; color: var(--black);
   transition: transform 0.25s, box-shadow 0.25s;
 }
-.ep-row:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(23,20,35,0.08); }
+.ep-row:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(26,24,22,0.08); }
 .ep-num {
   font-family: var(--font-serif); font-weight: 600; font-size: 1.3rem;
   color: var(--blue); text-align: center;
@@ -247,11 +253,11 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 }
 .platform-card {
   width: 92px; height: 92px; border-radius: 20px;
-  background: rgba(251,248,242,0.06); border: 1px solid rgba(251,248,242,0.1);
+  background: rgba(250,249,246,0.06); border: 1px solid rgba(250,249,246,0.1);
   display: flex; align-items: center; justify-content: center;
   transition: transform 0.25s, background 0.25s;
 }
-.platform-card:hover { transform: translateY(-4px); background: rgba(251,248,242,0.12); }
+.platform-card:hover { transform: translateY(-4px); background: rgba(250,249,246,0.12); }
 .platform-card img, .platform-card svg { width: 40px; height: 40px; }
 
 /* ── HOST ── */
@@ -316,10 +322,11 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 
 <!-- HERO -->
 <section class="hero">
-  <img class="hero-photo" src="images/podcast-hero.svg" alt="Beyond the Code — Yitzy Hammer in the studio">
+  <img class="hero-photo" src="images/podcast-hero.svg" alt="Beyond the Code, Yitzy Hammer in the studio">
   <div class="hero-photo-overlay"></div>
   <div class="hero-content">
-    <p class="hero-tagline reveal">The unfiltered legal &amp; regulatory world of crypto, web3 &amp; emerging tech.</p>
+    <img class="hero-podcast-logo" src="images/btc-logo.png" alt="Beyond the Code">
+    <p class="hero-tagline reveal">An emerging tech and legal podcast covering crypto, web3, and the regulation racing to catch up.</p>
     <div class="hero-ctas reveal d1">
       <a href="https://beyondthecode.fm/episodes.html" target="_blank" class="btn-blue">All Episodes →</a>
       <a href="#subscribe" class="btn-outline">Subscribe Free</a>
@@ -334,7 +341,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 <!-- INTRO -->
 <section class="intro-section">
   <h2 class="big-heading reveal d1">On <em>Beyond the Code</em>, Yitzy Hammer goes backstage with the founders, regulators, and legal minds shaping the frontier of crypto and emerging tech.</h2>
-  <p class="reveal d2">Each conversation digs into two things: the origin story that got them here, and the hard questions no one has clean answers to yet — where the technology is actually heading, who's writing the rules, and what it takes to build responsibly when the ground keeps shifting.</p>
+  <p class="reveal d2">Each conversation digs into two things: the origin story that got them here, and the hard questions no one has clean answers to yet, like where the technology is actually heading, who's writing the rules, and what it takes to build responsibly when the ground keeps shifting.</p>
   <p class="reveal d3">Over 100 episodes in, it's become a home for the people actually building, regulating, and enforcing the future of digital assets.</p>
   <div class="mosaic-row reveal d4">
     <div class="photo-cell-wrap"><div class="photo-cell"><img src="images/podcast-mosaic-1.jpg" alt="Beyond the Code at a crypto conference"></div></div>
@@ -390,16 +397,16 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
       <img src="images/apple-podcasts.png" alt="Apple Podcasts">
     </a>
     <a href="https://open.spotify.com/show/7x77TlOnI7BSz4fnIkhvVs" target="_blank" class="platform-card" title="Spotify">
-      <svg viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+      <svg viewBox="0 0 24 24" fill="#FAF9F6"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
     </a>
     <a href="https://www.youtube.com/@byndthecode" target="_blank" class="platform-card" title="YouTube">
-      <svg viewBox="0 0 24 24" fill="#FF0000"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+      <svg viewBox="0 0 24 24" fill="#FAF9F6"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
     </a>
     <a href="https://twitter.com/byndthecode" target="_blank" class="platform-card" title="X / Twitter">
-      <svg viewBox="0 0 24 24" fill="#fff"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.261 5.638 5.903-5.638zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      <svg viewBox="0 0 24 24" fill="#FAF9F6"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.261 5.638 5.903-5.638zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
     </a>
     <a href="https://t.me/byndthecode" target="_blank" class="platform-card" title="Telegram">
-      <svg viewBox="0 0 24 24" fill="#26A5E4"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.19 13.367l-2.965-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.963.192z"/></svg>
+      <svg viewBox="0 0 24 24" fill="#FAF9F6"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.19 13.367l-2.965-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.963.192z"/></svg>
     </a>
   </div>
 </section>
@@ -414,9 +421,9 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     <div class="host-photo"><img src="images/podcast_01.jpg" alt="Yitzy Hammer"></div>
   </div>
   <div class="host-text reveal d1">
-    <h2>Yitzy Hammer —<br><em>lawyer, builder, degen.</em></h2>
-    <p>Yitzy brings a unique perspective to every episode: he's not just a legal commentator — he's an active participant in the crypto space, with skin in the game across NFT projects, DAOs, and Web3 initiatives.</p>
-    <p>That means conversations go beyond surface-level legal takes. Yitzy and his guests get into the real issues — the grey areas, the regulatory uncertainty, the things that keep founders up at night.</p>
+    <h2>Yitzy Hammer,<br><em>lawyer, builder, degen.</em></h2>
+    <p>Yitzy brings a unique perspective to every episode: he's not just a legal commentator, he's an active participant in the crypto space, with skin in the game across NFT projects, DAOs, and Web3 initiatives.</p>
+    <p>That means conversations go beyond surface-level legal takes. Yitzy and his guests get into the real issues, the grey areas, the regulatory uncertainty, the things that keep founders up at night.</p>
     <div class="host-stats">
       <div class="host-stat"><span class="host-stat-n">100+</span><span class="host-stat-l">Episodes</span></div>
       <div class="host-stat"><span class="host-stat-n">3.5+</span><span class="host-stat-l">Years On Air</span></div>

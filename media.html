@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Media &amp; Press | Yitzy Hammer</title>
+<link rel="canonical" href="https://www.hlawco.com/media.html">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -10,19 +11,19 @@
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
-  --white: #FFFFFF;
-  --black: #131216;
-  --off: #F1F1F4;
-  --blue: #F0208C;
-  --blue-bright: #FA5DAE;
-  --blue-pastel: #FBD4EA;
-  --blue-glow: rgba(240,32,140,0.15);
-  --coral: #7C3AED;
-  --coral-bright: #A374F5;
-  --coral-pastel: #E6DAFB;
-  --gray: #6E6D74;
-  --gray-light: #E3E3E8;
-  --border: #E7E7EC;
+  --white: #FAF9F6;
+  --black: #1A1816;
+  --off: #EDEAE4;
+  --blue: #2B2925;
+  --blue-bright: #55524A;
+  --blue-pastel: #E4E0D7;
+  --blue-glow: rgba(43,41,37,0.14);
+  --coral: #433F38;
+  --coral-bright: #817C72;
+  --coral-pastel: #EAE6DD;
+  --gray: #726F68;
+  --gray-light: #DAD6CE;
+  --border: #E2DED5;
   --font: 'Montserrat', sans-serif;
   --font-serif: 'Montserrat', sans-serif;
 }
@@ -33,19 +34,23 @@ body {
   color: var(--black);
   overflow-x: hidden;
 }
+::selection { background: var(--black); color: var(--white); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 2px solid var(--black); outline-offset: 2px;
+}
 
 /* ── NAV ── */
 .nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 500;
   display: flex; justify-content: space-between; align-items: center;
   padding: 0 3rem; height: 72px;
-  background: rgba(251,248,242,0.35);
+  background: rgba(250,249,246,0.5);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid transparent;
   transition: border-color 0.3s, box-shadow 0.3s;
 }
-.nav.scrolled { border-color: rgba(23,20,35,0.06); box-shadow: 0 1px 24px rgba(23,20,35,0.06); }
+.nav.scrolled { border-color: rgba(26,24,22,0.08); box-shadow: 0 1px 24px rgba(26,24,22,0.06); }
 .nav-logo {
   font-family: var(--font-serif); font-style: italic; font-weight: 500;
   font-size: 1.3rem; letter-spacing: -0.01em;
@@ -65,9 +70,9 @@ body {
   background: linear-gradient(120deg, var(--blue), var(--coral));
   padding: 0.6rem 1.3rem; border-radius: 999px;
   text-decoration: none; transition: transform 0.2s, box-shadow 0.2s;
-  box-shadow: 0 4px 14px rgba(94,124,226,0.25);
+  box-shadow: 0 4px 14px rgba(26,24,22,0.18);
 }
-.nav-degen:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(232,130,90,0.3); }
+.nav-degen:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(26,24,22,0.24); }
 
 /* ── FOOTER ── */
 .footer {
@@ -86,7 +91,7 @@ body {
   font-size: 1.5rem; letter-spacing: -0.01em;
   color: var(--white); display: block; margin-bottom: 1rem;
 }
-.footer-logo span { color: var(--blue); }
+.footer-logo span { color: var(--blue-bright); }
 .footer-brand p { font-size: 0.82rem; line-height: 1.8; max-width: 300px; }
 .footer-col h4 {
   font-size: 0.65rem; font-weight: 700; letter-spacing: 0.2em;
@@ -97,7 +102,7 @@ body {
   display: block; font-size: 0.82rem; color: rgba(255,255,255,0.45);
   text-decoration: none; margin-bottom: 0.6rem; transition: color 0.2s;
 }
-.footer-col a:hover { color: var(--blue-bright); }
+.footer-col a:hover { color: var(--white); }
 .footer-bottom {
   max-width: 1200px; margin: 0 auto;
   display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
@@ -137,7 +142,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 </style>
 <style>
 /* ── HERO ── */
-.media-hero { padding: 9rem 3rem 4rem; max-width: 1200px; margin: 0 auto; }
+.media-hero { padding: 9rem 3rem 3rem; max-width: 1200px; margin: 0 auto; }
 .media-hero h1 {
   font-family: var(--font-serif); font-style: italic; font-weight: 380;
   font-size: clamp(3rem, 6vw, 5.5rem);
@@ -147,6 +152,31 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .media-hero p {
   font-size: 1rem; font-weight: 300; color: var(--gray);
   max-width: 520px; line-height: 1.9;
+}
+
+/* ── FEATURED IN STRIP ── */
+.featured-strip { padding: 1rem 0 3.5rem; text-align: center; }
+.featured-label {
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--gray); margin-bottom: 1.5rem;
+}
+.featured-track-wrap {
+  overflow: hidden; position: relative;
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+.featured-track {
+  display: flex; width: max-content; align-items: center; gap: 3.5rem;
+  animation: featured-scroll 32s linear infinite;
+}
+.featured-track-wrap:hover .featured-track { animation-play-state: paused; }
+.featured-track span {
+  font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em;
+  color: var(--gray); white-space: nowrap; opacity: 0.75;
+}
+@keyframes featured-scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .featured-track { animation: none; }
 }
 
 /* ── HEADINGS ── */
@@ -162,11 +192,11 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .speaking-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
 .speaking-card {
   border-radius: 20px; overflow: hidden; background: var(--white);
-  box-shadow: 0 1px 3px rgba(23,20,35,0.06);
+  box-shadow: 0 1px 3px rgba(26,24,22,0.06);
   text-decoration: none; color: var(--black); display: block;
   transition: transform 0.3s cubic-bezier(0.22,1,0.36,1), box-shadow 0.3s;
 }
-.speaking-card:hover { transform: translateY(-5px); box-shadow: 0 14px 28px rgba(23,20,35,0.12); }
+.speaking-card:hover { transform: translateY(-5px); box-shadow: 0 14px 28px rgba(26,24,22,0.12); }
 .speaking-photo { aspect-ratio: 16/9; overflow: hidden; }
 .speaking-photo img {
   width: 100%; height: 100%; object-fit: cover;
@@ -198,7 +228,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   text-decoration: none; color: var(--black);
   transition: transform 0.25s, box-shadow 0.25s, background 0.25s;
 }
-.article-row:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(23,20,35,0.08); background: var(--white); }
+.article-row:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(26,24,22,0.08); background: var(--white); }
 .article-pub {
   font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em;
   text-transform: uppercase; color: var(--blue);
@@ -231,7 +261,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 }
 
 @media (max-width: 900px) {
-  .media-hero { padding: 7rem 1.5rem 3rem; }
+  .media-hero { padding: 7rem 1.5rem 2rem; }
   .speaking-section, .articles-section, .gallery-section { padding-left: 1.5rem; padding-right: 1.5rem; }
   .speaking-grid, .articles-header { grid-template-columns: 1fr; gap: 1.5rem; }
   .article-row { grid-template-columns: 70px 1fr; padding: 1.2rem; }
@@ -263,6 +293,16 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   <h1 class="reveal">In the <em>Media.</em></h1>
   <p class="reveal d1">Speaking engagements, television, articles, podcast appearances, and conference highlights from years at the frontier of blockchain law.</p>
 </div>
+
+<section class="featured-strip reveal d2">
+  <p class="featured-label">As Featured In</p>
+  <div class="featured-track-wrap">
+    <div class="featured-track">
+      <span>Fast Company</span><span>Decrypt</span><span>Cointelegraph</span><span>CoinDesk</span><span>Block &amp; Order</span><span>Law of Code</span><span>Medabrim Crypto</span><span>ICE</span><span>EthCC</span><span>LA Blockchain Summit</span>
+      <span>Fast Company</span><span>Decrypt</span><span>Cointelegraph</span><span>CoinDesk</span><span>Block &amp; Order</span><span>Law of Code</span><span>Medabrim Crypto</span><span>ICE</span><span>EthCC</span><span>LA Blockchain Summit</span>
+    </div>
+  </div>
+</section>
 
 <section class="speaking-section">
   <div class="speaking-grid">
@@ -308,11 +348,11 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   </div>
   <div class="article-list">
     <a href="https://decrypt.co/104366/bored-ape-yacht-clubs-creators-declared-war-on-a-vocal-critic-could-it-backfire" target="_blank" class="article-row reveal"><span class="article-pub">Decrypt</span><span class="article-title">Bored Ape Yacht Club's Creators Declared War on a Vocal Critic. Could it Backfire?</span><span class="article-arrow">↗</span></a>
-    <a href="https://www.ice.co.il/culture/news/article/905233" target="_blank" class="article-row reveal d1"><span class="article-pub">ICE</span><span class="article-title">Shalva — Desperate Ape Wives NFT Collab</span><span class="article-arrow">↗</span></a>
+    <a href="https://www.ice.co.il/culture/news/article/905233" target="_blank" class="article-row reveal d1"><span class="article-pub">ICE</span><span class="article-title">Shalva, Desperate Ape Wives NFT Collab</span><span class="article-arrow">↗</span></a>
     <a href="https://www.israelhayom.co.il/sport/article/13252399/" target="_blank" class="article-row reveal d1"><span class="article-pub">Israel HaYom</span><span class="article-title">Shalva Crypto Donations</span><span class="article-arrow">↗</span></a>
     <a href="https://medium.com/dlt-law-fintech-blockchain-advisory-firm/nfts-ip-and-commercialization-key-lessons-nft-creators-and-buyers-need-to-know-5c82eb1903af" target="_blank" class="article-row reveal d2"><span class="article-pub">Medium</span><span class="article-title">NFTs, IP, and Commercialization: Key Lessons NFT Creators and Buyers Need to Know</span><span class="article-arrow">↗</span></a>
-    <a href="https://medium.com/dlt-law-fintech-blockchain-advisory-firm/daos-the-future-of-corporate-governance-a401a92dbfff" target="_blank" class="article-row reveal d2"><span class="article-pub">Medium</span><span class="article-title">DAOs — The Future of Corporate Governance?</span><span class="article-arrow">↗</span></a>
-    <a href="https://protected.fm/privacy-on-the-blockchain-what-role-does-privacy-play-in-a-world-where-nobody-is-doxxed/" target="_blank" class="article-row reveal d3"><span class="article-pub">Protected.fm</span><span class="article-title">Privacy on the Blockchain — What role does privacy play in a world where nobody is 'doxxed'?</span><span class="article-arrow">↗</span></a>
+    <a href="https://medium.com/dlt-law-fintech-blockchain-advisory-firm/daos-the-future-of-corporate-governance-a401a92dbfff" target="_blank" class="article-row reveal d2"><span class="article-pub">Medium</span><span class="article-title">DAOs, The Future of Corporate Governance?</span><span class="article-arrow">↗</span></a>
+    <a href="https://protected.fm/privacy-on-the-blockchain-what-role-does-privacy-play-in-a-world-where-nobody-is-doxxed/" target="_blank" class="article-row reveal d3"><span class="article-pub">Protected.fm</span><span class="article-title">Privacy on the Blockchain: What Role Does Privacy Play in a World Where Nobody is 'Doxxed'?</span><span class="article-arrow">↗</span></a>
     <a href="https://medium.com/dlt-law-fintech-blockchain-advisory-firm/cc0-what-is-it-and-what-does-it-mean-for-nft-creators-and-holders-589cff754611" target="_blank" class="article-row reveal d3"><span class="article-pub">Medium</span><span class="article-title">CC0: What is it and what does it mean for NFT creators and holders?</span><span class="article-arrow">↗</span></a>
   </div>
 </section>
@@ -321,7 +361,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   <div class="gallery-cell-wrap reveal">
     <div class="gallery-cell">
       <img src="images/media_05.jpg" alt="Token2049">
-      <div class="gallery-cap">Token2049 Singapore</div>
+      <div class="gallery-cap">Token2049</div>
     </div>
   </div>
   <div class="gallery-cell-wrap reveal d1">
