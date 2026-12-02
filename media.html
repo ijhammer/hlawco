@@ -7,7 +7,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
@@ -25,7 +25,7 @@
   --gray-light: #DAD6CE;
   --border: #E2DED5;
   --font: 'Montserrat', sans-serif;
-  --font-serif: 'Montserrat', sans-serif;
+  --font-serif: 'Fraunces', serif;
 }
 html { scroll-behavior: smooth; }
 body {
@@ -187,33 +187,6 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 }
 .big-heading em { font-style: italic; font-weight: 500; color: var(--coral); }
 
-/* ── SPEAKING ── */
-.speaking-section { padding: 1rem 3rem 5rem; max-width: 1200px; margin: 0 auto; }
-.speaking-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-.speaking-card {
-  border-radius: 20px; overflow: hidden; background: var(--white);
-  box-shadow: 0 1px 3px rgba(26,24,22,0.06);
-  text-decoration: none; color: var(--black); display: block;
-  transition: transform 0.3s cubic-bezier(0.22,1,0.36,1), box-shadow 0.3s;
-}
-.speaking-card:hover { transform: translateY(-5px); box-shadow: 0 14px 28px rgba(26,24,22,0.12); }
-.speaking-photo { aspect-ratio: 16/9; overflow: hidden; }
-.speaking-photo img {
-  width: 100%; height: 100%; object-fit: cover;
-  transition: transform 0.7s cubic-bezier(0.22,1,0.36,1);
-}
-.speaking-card:hover .speaking-photo img { transform: scale(1.05); }
-.speaking-info {
-  padding: 1.5rem 1.75rem;
-  display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem;
-}
-.speaking-tag {
-  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em;
-  text-transform: uppercase; color: var(--blue); display: block; margin-bottom: 0.5rem;
-}
-.speaking-info h3 { font-size: 0.95rem; font-weight: 600; line-height: 1.4; }
-.speaking-arrow { font-size: 1.1rem; color: var(--coral); flex-shrink: 0; }
-
 /* ── ARTICLES ── */
 .articles-section { padding: 1rem 3rem 5rem; max-width: 1200px; margin: 0 auto; }
 .articles-header { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; padding-bottom: 3rem; }
@@ -262,8 +235,8 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 
 @media (max-width: 900px) {
   .media-hero { padding: 7rem 1.5rem 2rem; }
-  .speaking-section, .articles-section, .gallery-section { padding-left: 1.5rem; padding-right: 1.5rem; }
-  .speaking-grid, .articles-header { grid-template-columns: 1fr; gap: 1.5rem; }
+  .articles-section, .gallery-section { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .articles-header { grid-template-columns: 1fr; gap: 1.5rem; }
   .article-row { grid-template-columns: 70px 1fr; padding: 1.2rem; }
   .article-arrow { display: none; }
   .gallery-section { grid-template-columns: 1fr 1fr; gap: 1.25rem; }
@@ -304,39 +277,6 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   </div>
 </section>
 
-<section class="speaking-section">
-  <div class="speaking-grid">
-    <a href="https://www.youtube.com/watch?v=JHII4UJIju0&t=1817s" target="_blank" class="speaking-card reveal">
-      <div class="speaking-photo"><img src="https://img.youtube.com/vi/JHII4UJIju0/hqdefault.jpg" alt="LA Blockchain Summit"></div>
-      <div class="speaking-info">
-        <div><span class="speaking-tag">LA Blockchain Summit 2022</span><h3>"Is this Token a Security?"</h3></div>
-        <span class="speaking-arrow">↗</span>
-      </div>
-    </a>
-    <a href="https://www.youtube.com/watch?v=BM2blblV7-o" target="_blank" class="speaking-card reveal d1">
-      <div class="speaking-photo"><img src="https://img.youtube.com/vi/BM2blblV7-o/hqdefault.jpg" alt="EthCC 2022"></div>
-      <div class="speaking-info">
-        <div><span class="speaking-tag">EthCC Paris 2022</span><h3>Key IP Aspects around NFT Creation and Ownership</h3></div>
-        <span class="speaking-arrow">↗</span>
-      </div>
-    </a>
-    <a href="https://www.youtube.com/live/J1HNLZzaR-4?feature=share" target="_blank" class="speaking-card reveal d2">
-      <div class="speaking-photo"><img src="https://img.youtube.com/vi/J1HNLZzaR-4/hqdefault.jpg" alt="EthCC 2023"></div>
-      <div class="speaking-info">
-        <div><span class="speaking-tag">EthCC Paris 2023</span><h3>Leveraging Blockchain for Charity and Impact</h3></div>
-        <span class="speaking-arrow">↗</span>
-      </div>
-    </a>
-    <a href="https://www.youtube.com/watch?v=RfODCPzDsnc" target="_blank" class="speaking-card reveal d3">
-      <div class="speaking-photo"><img src="https://img.youtube.com/vi/RfODCPzDsnc/hqdefault.jpg" alt="Channel 14"></div>
-      <div class="speaking-info">
-        <div><span class="speaking-tag">Israel Channel 14</span><h3>Legal Issues: Domain Name Purchases and Sales</h3></div>
-        <span class="speaking-arrow">↗</span>
-      </div>
-    </a>
-  </div>
-</section>
-
 <section class="articles-section">
   <div class="articles-header">
     <div>
@@ -357,14 +297,18 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     <a href="https://medium.com/dlt-law-fintech-blockchain-advisory-firm/cc0-what-is-it-and-what-does-it-mean-for-nft-creators-and-holders-589cff754611" target="_blank" class="article-row reveal d3"><span class="article-pub">Medium</span><span class="article-title">CC0: What is it and what does it mean for NFT creators and holders?</span><span class="article-arrow">↗</span></a>
     <a href="https://open.spotify.com/episode/5g9FxXB5DYkyDfPTY6htis" target="_blank" class="article-row reveal d3"><span class="article-pub">Considerata</span><span class="article-title">Yitzy Hammer on Lawyering in a Changing AI and Crypto Landscape</span><span class="article-arrow">↗</span></a>
     <a href="https://open.spotify.com/episode/3CmAenGmYcFEXEtVY01FwT" target="_blank" class="article-row reveal d3"><span class="article-pub">Block &amp; Order</span><span class="article-title">Cross-Border Crypto: The Industry on a Global Scale, feat. Yitzy Hammer &amp; Yarden Noy</span><span class="article-arrow">↗</span></a>
+    <a href="https://www.youtube.com/watch?v=JHII4UJIju0&t=1817s" target="_blank" class="article-row reveal"><span class="article-pub">LA Blockchain Summit 2022</span><span class="article-title">"Is this Token a Security?"</span><span class="article-arrow">↗</span></a>
+    <a href="https://www.youtube.com/watch?v=BM2blblV7-o" target="_blank" class="article-row reveal"><span class="article-pub">EthCC Paris 2022</span><span class="article-title">Key IP Aspects around NFT Creation and Ownership</span><span class="article-arrow">↗</span></a>
+    <a href="https://www.youtube.com/live/J1HNLZzaR-4?feature=share" target="_blank" class="article-row reveal"><span class="article-pub">EthCC Paris 2023</span><span class="article-title">Leveraging Blockchain for Charity and Impact</span><span class="article-arrow">↗</span></a>
+    <a href="https://www.youtube.com/watch?v=RfODCPzDsnc" target="_blank" class="article-row reveal"><span class="article-pub">Israel Channel 14</span><span class="article-title">Legal Issues: Domain Name Purchases and Sales</span><span class="article-arrow">↗</span></a>
   </div>
 </section>
 
 <section class="gallery-section">
   <div class="gallery-cell-wrap reveal">
     <div class="gallery-cell">
-      <img src="images/media_05.jpg" alt="Token2049">
-      <div class="gallery-cap">Token2049</div>
+      <img src="images/media_08.jpg" alt="Yitzy Hammer lecturing">
+      <div class="gallery-cap">Compliance Workshop</div>
     </div>
   </div>
   <div class="gallery-cell-wrap reveal d1">
@@ -375,8 +319,8 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   </div>
   <div class="gallery-cell-wrap reveal d2">
     <div class="gallery-cell">
-      <img src="images/media_07.jpg" alt="Miami NFT Week">
-      <div class="gallery-cap">Miami NFT Week</div>
+      <img src="images/media_09.jpg" alt="Yitzy Hammer on a panel" style="object-position: 28% 32%;">
+      <div class="gallery-cap">Panel Discussion</div>
     </div>
   </div>
 </section>
