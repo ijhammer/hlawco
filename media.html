@@ -7,7 +7,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
@@ -25,7 +25,7 @@
   --gray-light: #DAD6CE;
   --border: #E2DED5;
   --font: 'Montserrat', sans-serif;
-  --font-serif: 'Fraunces', serif;
+  --font-serif: 'Montserrat', sans-serif;
 }
 html { scroll-behavior: smooth; }
 body {
@@ -113,6 +113,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .container { max-width: 1200px; margin: 0 auto; padding: 0 3rem; }
 img { display: block; max-width: 100%; filter: grayscale(100%); }
 
+/* ── WAVE DIVIDERS ── */
+.wave { display: block; width: 100%; line-height: 0; }
+.wave svg { display: block; width: 100%; height: 70px; }
+
 /* ── SCROLL ANIMATIONS ── */
 .reveal {
   opacity: 0; transform: translateY(40px);
@@ -142,16 +146,43 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 </style>
 <style>
 /* ── HERO ── */
-.media-hero { padding: 9rem 3rem 3rem; max-width: 1200px; margin: 0 auto; }
-.media-hero h1 {
-  font-family: var(--font-serif); font-style: italic; font-weight: 380;
-  font-size: clamp(3rem, 6vw, 5.5rem);
-  line-height: 1.02; letter-spacing: -0.01em; margin-bottom: 1.5rem;
+.hero {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  padding-top: 72px;
+  overflow: hidden;
+  background: var(--black);
 }
-.media-hero h1 em { font-style: italic; font-weight: 500; color: var(--blue); }
-.media-hero p {
-  font-size: 1rem; font-weight: 300; color: var(--gray);
-  max-width: 520px; line-height: 1.9;
+.hero-photo {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%; object-fit: cover; object-position: 32% 18%;
+  display: block;
+  filter: grayscale(100%);
+}
+.hero-photo-overlay {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(100deg, rgba(26,24,22,0.94) 0%, rgba(26,24,22,0.84) 30%, rgba(26,24,22,0.42) 55%, rgba(26,24,22,0.14) 78%, rgba(26,24,22,0.03) 100%),
+    linear-gradient(to top, rgba(26,24,22,0.55) 0%, rgba(26,24,22,0) 30%);
+  pointer-events: none;
+}
+.hero-content {
+  position: relative; z-index: 2;
+  padding: 2rem 4rem 4.5rem 3rem;
+  max-width: 680px;
+}
+.hero-h1 {
+  font-family: var(--font-serif); font-style: italic; font-weight: 380;
+  font-size: clamp(2.8rem, 5vw, 4.8rem);
+  line-height: 1.02; letter-spacing: -0.01em;
+  color: var(--white); margin-bottom: 1.1rem;
+}
+.hero-h1 em { font-style: italic; font-weight: 500; color: var(--gray-light); }
+.hero-desc {
+  font-size: 0.98rem; font-weight: 300; line-height: 1.75;
+  color: rgba(250,249,246,0.8); max-width: 460px;
 }
 
 /* ── FEATURED IN STRIP ── */
@@ -234,7 +265,8 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 }
 
 @media (max-width: 900px) {
-  .media-hero { padding: 7rem 1.5rem 2rem; }
+  .hero { min-height: 60vh; align-items: flex-end; }
+  .hero-content { padding: 0 1.5rem 3rem; }
   .articles-section, .gallery-section { padding-left: 1.5rem; padding-right: 1.5rem; }
   .articles-header { grid-template-columns: 1fr; gap: 1.5rem; }
   .article-row { grid-template-columns: 70px 1fr; padding: 1.2rem; }
@@ -262,10 +294,17 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   <a href="degen-mode.html" class="nav-degen">Degen Mode 🔥</a>
 </nav>
 
-<div class="media-hero">
-  <h1 class="reveal">In the <em>Media.</em></h1>
-  <p class="reveal d1">Speaking engagements, television, articles, podcast appearances, and conference highlights from years at the frontier of blockchain law.</p>
-</div>
+<section class="hero">
+  <img class="hero-photo" src="images/about_01.jpg" alt="Yitzy Hammer">
+  <div class="hero-photo-overlay"></div>
+  <div class="hero-content">
+    <h1 class="hero-h1 reveal">In the <em>Media.</em></h1>
+    <p class="hero-desc reveal d1">Speaking engagements, television, articles, podcast appearances, and conference highlights from years at the frontier of blockchain law.</p>
+  </div>
+  <div class="wave" style="position:absolute;bottom:-1px;left:0;width:100%;background:transparent;z-index:3">
+    <svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,50 C360,120 1080,-20 1440,50 L1440,100 L0,100 Z" fill="var(--white)"/></svg>
+  </div>
+</section>
 
 <section class="featured-strip reveal d2">
   <p class="featured-label">As Featured In</p>
@@ -281,9 +320,6 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   <div class="articles-header">
     <div>
       <h2 class="big-heading reveal">On the <em>record.</em></h2>
-    </div>
-    <div class="art-header-right">
-      <p class="reveal d1">Published articles, media coverage, and written analysis from across the crypto legal landscape.</p>
     </div>
   </div>
   <div class="article-list">
