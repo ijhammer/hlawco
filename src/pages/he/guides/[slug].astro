@@ -1,0 +1,115 @@
+---
+import { render } from 'astro:content';
+import GuideLayout from '../../../layouts/GuideLayout.astro';
+import { SITE, PERSON, publishedGuides, guideUrl, heDate, lastMod } from '../../../site';
+
+export async function getStaticPaths() {
+  const guides = await publishedGuides();
+  return guides.map((g) => ({ params: { slug: g.id }, props: { guide: g } }));
+}
+
+const { guide } = Astro.props;
+const { Content } = await render(guide);
+const d = guide.data;
+const canonical = guideUrl(guide.id);
+const updated = lastMod(guide);
+
+const graph: object[] = [
+  PERSON,
+  {
+    '@type': 'Article',
+    '@id': `${canonical}#article`,
+    headline: d.title,
+    description: d.description,
+    inLanguage: 'he',
+    url: canonical,
+    mainEntityOfPage: canonical,
+    datePublished: d.publishedAt.toISOString(),
+    dateModified: updated.toISOString(),
+    author: { '@id': PERSON['@id'] },
+    publisher: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Hammer & Co.', url: `${SITE}/` },
+    image: `${SITE}/images/yitzy-profile.jpg`,
+    ...(d.englishCanonicalUrl && {
+      workTranslation: { '@type': 'Article', url: d.englishCanonicalUrl, inLanguage: 'en' },
+    }),
+  },
+];
+if (d.faqs.length) {
+  graph.push({
+    '@type': 'FAQPage',
+    '@id': `${canonical}#faq`,
+    inLanguage: 'he',
+    mainEntity: d.faqs.map((f) => ({
+      '@type': 'Question', name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  });
+}
+const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
+---
+<GuideLayout title={`${d.title} | יצי המר`} description={d.description} canonical={canonical}
+  ogType="article" englishUrl={d.englishCanonicalUrl} jsonLd={jsonLd}>
+  <article class="wrap">
+    <nav class="crumbs"><a href="/he/guides">→ כל המדריכים</a></nav>
+    {d.englishCanonicalUrl && (
+      <p class="en-link"><a href={d.englishCanonicalUrl} hreflang="en" lang="en" target="_blank" rel="noopener">Read in English on Beyond the Code ↗</a></p>
+    )}
+    <h1>{d.title}</h1>
+    <p class="lede">{d.description}</p>
+    <p class="meta">
+      מאת <a href="/about.html">עו"ד יצי המר</a> ·
+      <time datetime={d.publishedAt.toISOString()}>{heDate(d.publishedAt)}</time>
+      {d.updatedAt && <> · עודכן <time datetime={updated.toISOString()}>{heDate(updated)}</time></>}
+    </p>
+    <div class="prose"><Content /></div>
+    {d.faqs.length > 0 && (
+      <section class="faqs">
+        <h2>שאלות נפוצות</h2>
+        {d.faqs.map((f) => (
+          <details>
+            <summary>{f.question}</summary>
+            <p>{f.answer}</p>
+          </details>
+        ))}
+      </section>
+    )}
+    <p class="disclaimer">המידע במדריך זה הוא כללי בלבד ואינו מהווה ייעוץ משפטי. לשאלות ספציפיות: <a href="mailto:yitzy@hlawco.com">yitzy@hlawco.com</a></p>
+  </article>
+</GuideLayout>
+
+<style>
+article { padding-top: 3.5rem; }
+.crumbs a { font-size: .85rem; color: var(--gray); text-decoration: none; }
+.crumbs a:hover { color: var(--black); }
+.en-link { margin-top: 1.4rem; }
+.en-link a { display: inline-block; font-size: .78rem; font-weight: 600; color: var(--black); text-decoration: none;
+  border: 1px solid var(--border); background: #fff; border-radius: 999px; padding: .45rem 1rem; direction: ltr; }
+.en-link a:hover { border-color: var(--black); }
+h1 { margin-top: 1.6rem; font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 800; line-height: 1.2; }
+.lede { margin-top: 1rem; font-size: 1.15rem; line-height: 1.8; color: var(--gray); }
+.meta { margin-top: 1.2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); font-size: .85rem; color: var(--gray); }
+.meta a { color: inherit; }
+
+.prose { margin-top: 2.5rem; font-size: 1.08rem; line-height: 1.95; }
+.prose :global(h2) { font-size: 1.55rem; font-weight: 700; line-height: 1.35; margin: 2.8rem 0 1rem; }
+.prose :global(h3) { font-size: 1.2rem; font-weight: 700; margin: 2rem 0 .8rem; }
+.prose :global(p) { margin-bottom: 1.25rem; }
+.prose :global(ul), .prose :global(ol) { margin: 0 0 1.4rem; padding-inline-start: 1.4rem; }
+.prose :global(li) { margin-bottom: .45rem; }
+.prose :global(a) { color: var(--black); text-underline-offset: 3px; }
+.prose :global(strong) { font-weight: 700; }
+.prose :global(blockquote) { border-inline-start: 3px solid var(--black); padding: .2rem 1.2rem; margin: 1.8rem 0; color: var(--blue-bright); }
+.prose :global(code) { font-size: .9em; background: var(--off); padding: .1em .35em; border-radius: 4px; direction: ltr; unicode-bidi: isolate; }
+.prose :global(table) { width: 100%; border-collapse: collapse; margin: 1.8rem 0; font-size: .95rem; display: block; overflow-x: auto; }
+.prose :global(th), .prose :global(td) { text-align: start; padding: .8rem 1rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+.prose :global(th) { font-weight: 700; background: var(--off); }
+.prose :global(tr:last-child td) { border-bottom: 0; }
+
+.faqs { margin-top: 3.5rem; }
+.faqs h2 { font-size: 1.55rem; font-weight: 700; margin-bottom: 1.2rem; }
+details { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem 1.4rem; margin-bottom: .75rem; }
+summary { font-weight: 600; cursor: pointer; line-height: 1.6; }
+details p { margin-top: .8rem; line-height: 1.85; color: var(--blue-bright); }
+.disclaimer { margin-top: 3rem; font-size: .82rem; color: var(--gray); line-height: 1.7; }
+.disclaimer a { color: inherit; }
+</style>

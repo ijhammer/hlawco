@@ -1,0 +1,66 @@
+---
+import GuideLayout from '../../../layouts/GuideLayout.astro';
+import { SITE, PERSON, publishedGuides, guideUrl, heDate, lastMod } from '../../../site';
+
+const guides = await publishedGuides();
+const canonical = `${SITE}/he/guides`;
+const title = 'מדריכים משפטיים בעברית | יצי המר – Hammer & Co.';
+const description = 'מדריכים בעברית על קריפטו, בלוקצ\'יין, בינה מלאכותית ומשפט טכנולוגי ליזמים ולמייסדים, מאת עו"ד יצי המר.';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    PERSON,
+    {
+      '@type': 'CollectionPage',
+      '@id': `${canonical}#page`,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: 'he',
+      author: { '@id': PERSON['@id'] },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: guides.map((g, i) => ({
+          '@type': 'ListItem', position: i + 1, url: guideUrl(g.id), name: g.data.title,
+        })),
+      },
+    },
+  ],
+};
+---
+<GuideLayout title={title} description={description} canonical={canonical} jsonLd={jsonLd}>
+  <header class="wrap hero">
+    <p class="eyebrow"><bdi dir="ltr">Hammer &amp; Co.</bdi> · מדריכים</p>
+    <h1>מדריכים בעברית</h1>
+    <p class="lede">{description}</p>
+  </header>
+  <section class="wrap">
+    {guides.length === 0 && <p class="empty">מדריכים חדשים בדרך.</p>}
+    <ul class="list">
+      {guides.map((g) => (
+        <li>
+          <a href={`/he/guides/${g.id}`} class="card">
+            <h2>{g.data.title}</h2>
+            <p>{g.data.description}</p>
+            <time datetime={lastMod(g).toISOString()}>{heDate(lastMod(g))}</time>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</GuideLayout>
+
+<style>
+.hero { padding-top: 5rem; padding-bottom: 3rem; }
+.eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .12em; color: var(--gray); margin-bottom: 1rem; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
+.lede { margin-top: 1.2rem; font-size: 1.1rem; line-height: 1.8; color: var(--gray); max-width: 600px; }
+.list { list-style: none; display: grid; gap: 1rem; }
+.card { display: block; background: #fff; border: 1px solid var(--border); border-radius: 18px;
+  padding: 1.8rem 2rem; text-decoration: none; color: inherit; transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(26,24,22,.07); }
+.card h2 { font-size: 1.3rem; font-weight: 700; line-height: 1.4; }
+.card p { margin-top: .6rem; line-height: 1.75; color: var(--gray); }
+.card time { display: block; margin-top: 1rem; font-size: .78rem; color: var(--gray); }
+.empty { color: var(--gray); }
+</style>
