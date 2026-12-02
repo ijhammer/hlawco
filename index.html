@@ -415,6 +415,9 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   font-size: 0.75rem; color: rgba(255,255,255,0.45); width: fit-content;
 }
 .sponsor-pill b { color: var(--white); }
+.platform-row { justify-content: center; gap: 1.6rem; }
+.platform-icon-link { color: rgba(255,255,255,0.55); transition: color 0.2s, transform 0.2s; display: flex; }
+.platform-icon-link:hover { color: var(--white); transform: translateY(-2px); }
 
 /* ── CONTACT ── */
 .contact-section {
@@ -580,9 +583,6 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     <div class="services-header-left">
       <h2 class="big-heading reveal d1">What I <em>do.</em></h2>
     </div>
-    <div class="services-header-right">
-      <p class="reveal d1">From company formation to fundraising, employment agreements to M&A, full-stack legal support for hi-tech founders and entrepreneurs, with deep experience in crypto and Web3 when that's part of the business.</p>
-    </div>
   </div>
   <div class="bubble-cloud">
     <div class="bubble blue bub-lg reveal hover-target">Startup<br>Formation</div>
@@ -604,7 +604,6 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     <div class="bubble blue bub-sm reveal d1 hover-target">Asset<br>Recovery</div>
     <div class="bubble coral bub-lg reveal d2 hover-target">AI Compliance<br>&amp; Onboarding</div>
   </div>
-  <p class="services-note reveal d3">AI Compliance &amp; Onboarding is advisory, not legal services. Yitzy has been working in AI since its early days, including speaking engagements with Prophet's AI Creative Summit and Sha'arei Mishpat College.</p>
 </div>
 
 <div class="wave" style="background:var(--white)">
@@ -620,11 +619,6 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     <div class="reveal d3">
       <a href="podcast.html" class="btn-blue">Explore Episodes →</a>
     </div>
-    <div class="sponsor-pill reveal d4">
-      <span>Powered by <b>First Read</b></span>
-      <span style="color:#555">·</span>
-      <span>Code <b style="color:var(--white)">BYNDTHECODE10</b></span>
-    </div>
   </div>
   <div class="podcast-right">
     <div class="pod-stat-row reveal">
@@ -632,12 +626,14 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
       <div class="pod-stat-l">Episodes published<br>and counting</div>
     </div>
     <div class="pod-stat-row reveal d1">
-      <div class="pod-stat-n">Almost 4</div>
+      <div class="pod-stat-n">3.5+</div>
       <div class="pod-stat-l">Years running,<br>one of the longest-running emerging tech podcasts</div>
     </div>
-    <div class="pod-stat-row reveal d2">
-      <div class="pod-stat-n">🎧</div>
-      <div class="pod-stat-l">Available on Spotify,<br>Apple Podcasts & YouTube</div>
+    <div class="pod-stat-row reveal d2 platform-row">
+      <a href="https://open.spotify.com/show/" target="_blank" class="platform-icon-link" title="Spotify"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.141-.6-.12-.48.12-1.021.601-1.141 4.32-1.32 9.72-.66 13.439 1.621.3.18.54.659.3 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a>
+      <a href="https://podcasts.apple.com/" target="_blank" class="platform-icon-link" title="Apple Podcasts"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M12 0C5.373 0 0 5.373 0 12c0 6.627 5.373 12 12 12 6.628 0 12-5.373 12-12 0-6.627-5.372-12-12-12zm.055 3.5c2.527 0 4.75 1.284 6.064 3.235a7.5 7.5 0 0 1 .844 6.978 7.52 7.52 0 0 1-1.634 2.652c-.064.067-.138.05-.157-.04-.057-.273-.179-.95-.236-1.223-.015-.072.005-.129.063-.187a5.99 5.99 0 0 0 1.345-2.17 5.986 5.986 0 0 0-.698-5.56 6.03 6.03 0 0 0-4.833-2.652c-2.182-.077-4.264 1.07-5.37 2.953a5.98 5.98 0 0 0-.572 5.03 6.013 6.013 0 0 0 1.49 2.399c.058.058.078.115.062.187-.057.272-.179.95-.236 1.222-.019.09-.093.108-.157.04a7.52 7.52 0 0 1-1.994-3.46 7.49 7.49 0 0 1 1.204-6.17c1.26-1.725 3.3-2.834 5.615-2.834h.2zm-.09 2.705c1.096 0 2.085.46 2.785 1.198a3.826 3.826 0 0 1 .992 3.273 3.845 3.845 0 0 1-1.19 2.19c-.05.046-.085.033-.096-.03l-.13-.738c-.01-.054 0-.09.038-.127a2.853 2.853 0 0 0 .82-1.84 2.88 2.88 0 0 0-.76-2.17 2.896 2.896 0 0 0-2.185-.957 2.894 2.894 0 0 0-2.047.896 2.878 2.878 0 0 0-.683 2.983c.166.52.46.964.846 1.29.037.037.047.072.038.126l-.13.738c-.011.063-.047.076-.096.03a3.845 3.845 0 0 1-1.254-1.97 3.83 3.83 0 0 1 .522-3.317 3.874 3.874 0 0 1 3.03-1.575h.5zm-.16 2.59c.37-.013.735.126 1.004.388.268.262.42.63.415 1.002-.006.475-.27.917-.678 1.159a.293.293 0 0 0-.144.26l.09 5.21c.008.46-.19.91-.528 1.21a1.49 1.49 0 0 1-1.998 0 1.59 1.59 0 0 1-.528-1.21l.09-5.21a.293.293 0 0 0-.144-.26 1.33 1.33 0 0 1-.678-1.16c0-.372.146-.738.415-1 .262-.256.618-.395.984-.389z"/></svg></a>
+      <a href="https://www.youtube.com/@byndthecode" target="_blank" class="platform-icon-link" title="YouTube"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+      <a href="https://byndthecode.substack.com/" target="_blank" class="platform-icon-link" title="Substack"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg></a>
     </div>
   </div>
 </div>
