@@ -36,7 +36,7 @@ const year = new Date().getFullYear();
 <meta name="twitter:site" content="@ijhammer">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Amatic+SC:wght@700&display=swap" rel="stylesheet">
 <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 <style is:global>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -60,7 +60,7 @@ a:focus-visible { outline: 2px solid var(--black); outline-offset: 2px; }
   backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid rgba(26,24,22,0.08);
 }
-.nav-logo { font-style: italic; font-weight: 500; font-size: 1.3rem; color: var(--black); text-decoration: none; direction: ltr; }
+.nav-logo { font-family: 'Amatic SC', 'Heebo', sans-serif; font-weight: 700; font-size: 2.1rem; line-height: 1; color: var(--black); text-decoration: none; }
 .nav-links { display: flex; gap: 2.3rem; list-style: none; align-items: center; }
 .nav-links a { font-size: 0.88rem; font-weight: 500; color: var(--black); text-decoration: none; transition: color .2s; }
 .nav-links a:hover, .nav-links a[aria-current] { color: var(--gray); }
@@ -72,7 +72,7 @@ main { padding-top: 72px; min-height: 70vh; }
 
 .footer { background: var(--black); color: rgba(255,255,255,0.45); padding: 4rem 3rem 2.5rem; margin-top: 6rem; }
 .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
-.footer-logo { font-style: italic; font-weight: 500; font-size: 1.4rem; color: var(--white); direction: ltr; display: inline-block; margin-bottom: .8rem; }
+.footer-logo { font-family: 'Amatic SC', 'Heebo', sans-serif; font-weight: 700; font-size: 2.4rem; line-height: 1; color: var(--white); display: inline-block; margin-bottom: .8rem; }
 .footer p { font-size: .85rem; line-height: 1.8; max-width: 340px; }
 .footer-links a { display: block; font-size: .85rem; color: rgba(255,255,255,0.55); text-decoration: none; margin-bottom: .55rem; }
 .footer-links a:hover { color: var(--white); }
@@ -83,7 +83,7 @@ main { padding-top: 72px; min-height: 70vh; }
 
 @media (max-width: 900px) {
   .nav { padding: 0 1.25rem; }
-  .nav-logo { white-space: nowrap; font-size: 1.1rem; }
+  .nav-logo { white-space: nowrap; font-size: 1.9rem; }
   .nav-links li.hide-sm { display: none; }
   .nav-links { gap: 1.2rem; }
   .footer { padding: 3rem 1.5rem 2rem; }
@@ -92,7 +92,7 @@ main { padding-top: 72px; min-height: 70vh; }
 </head>
 <body>
 <nav class="nav">
-  <a href="/" class="nav-logo">Yitzy Hammer</a>
+  <a href="/" class="nav-logo">יצי המר</a>
   <ul class="nav-links">
     <li class="hide-sm"><a href="/">בית</a></li>
     <li class="hide-sm"><a href="/about.html">אודות</a></li>
@@ -105,7 +105,7 @@ main { padding-top: 72px; min-height: 70vh; }
 <footer class="footer">
   <div class="footer-inner">
     <div>
-      <span class="footer-logo">Yitzy Hammer</span>
+      <span class="footer-logo">יצי המר</span>
       <p>ייעוץ משפטי אישי ליזמים ולמייסדים בהייטק ובטכנולוגיות מתקדמות, כולל בלוקצ'יין, קריפטו ובינה מלאכותית.</p>
     </div>
     <div class="footer-links">
