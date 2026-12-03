@@ -40,7 +40,7 @@ export const PERSON = {
 
 export async function lanePages() {
   const all = await getCollection('lanes');
-  const order = ['ai-governance', 'commercial-tech', 'fintech-regulation'];
+  const order = ['ai-governance', 'data-privacy', 'commercial-tech', 'fintech-regulation', 'eu-ai-act'];
   return all.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
 }
 

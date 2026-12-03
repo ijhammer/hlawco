@@ -1,13 +1,17 @@
 ---
-title: "Yitzy Hammer | AI Governance & Fractional GC"
-description: "Yitzy Hammer, AI governance lawyer and fractional GC in Israel: AI use policies, vendor reviews, EU AI Act readiness and legal support for founders and SMBs."
+title: "Yitzy Hammer | AI Governance"
+description: "Yitzy Hammer, AI governance lawyer in Israel: AI use policies, vendor and model reviews, EU AI Act readiness and privacy by design for founders and SMBs."
 slug: "ai-governance"
-h1: "AI Governance & Fractional GC"
-serviceType: "AI governance and fractional general counsel"
-answer: "Yitzy Hammer gives Israeli founders and SMBs senior in-house legal support without a full-time hire. As a fractional GC, he builds practical AI governance: AI use policies, vendor and model risk reviews, EU AI Act readiness and privacy by design under Israel's Amendment 13, alongside day-to-day commercial work."
+h1: "AI Governance"
+serviceType: "AI governance legal services"
+answer: "Yitzy Hammer helps Israeli founders and SMBs use and build AI with confidence. He puts practical AI governance in place: AI use policies, vendor and model risk reviews, EU AI Act readiness and privacy by design under Israeli law and the GDPR, either as a defined project or as part of a fractional GC role."
 updatedAt: 2026-12-03
 related:
-  - label: "Israeli privacy law, Amendment 13 and AI (Hebrew guide)"
+  - label: "The EU AI Act: a guide for Israeli companies"
+    href: "/eu-ai-act"
+  - label: "Data Privacy"
+    href: "/data-privacy"
+  - label: "Israeli privacy law, Amendments 13 and 15 and AI (Hebrew guide)"
     href: "/he/guides/amendment-13-ai"
     lang: "he"
   - label: "High-Tech & Commercial Counsel"
@@ -25,18 +29,6 @@ faqs:
     answer: "No. A fractional GC handles the steady flow of legal work and knows when a matter needs a specialist, such as litigation, tax or a regulatory licence. Part of the role is scoping that work and managing outside counsel so it stays focused and on budget."
 ---
 
-## What does a fractional GC do for a startup or SMB?
-
-Most growing companies need legal judgment every week but not a full-time lawyer. As a fractional general counsel, I sit close to the founders and the team and handle the legal side of running the business:
-
-- reviewing and negotiating customer, vendor and partnership agreements;
-- setting up and maintaining internal policies, including AI, privacy and information security;
-- flagging legal and regulatory risk before a product decision is locked in;
-- preparing for financing rounds and due diligence;
-- scoping and managing outside counsel when a matter needs a specialist.
-
-The value is continuity. One lawyer who already knows the product, the cap table and the customers can answer most questions quickly, and can tell you when something needs more attention.
-
 ## What does AI governance mean for a company that uses or builds AI?
 
 AI governance is the set of decisions, policies and controls that let a company use AI with confidence. In practice it covers a few questions:
@@ -53,13 +45,13 @@ For a small company this does not need to be heavy. A clear AI use policy, a ven
 
 It can. The EU AI Act entered into force in 2024 and applies in stages. It reaches companies outside the EU when their AI systems are placed on the EU market or their outputs are used in the EU, so Israeli companies with European customers should take it seriously.
 
-The Act sorts AI systems by risk. Some practices are prohibited, high-risk systems carry significant compliance obligations, and many other systems mainly carry transparency duties. The first step is a simple inventory: which AI systems you build or deploy, who uses them, and where. From there it is usually clear whether the Act is a paperwork exercise or a product question.
+The Act sorts AI systems by risk. Some practices are prohibited, high-risk systems carry significant compliance obligations, and many other systems mainly carry transparency duties. The first step is a simple inventory: which AI systems you build or deploy, who uses them, and where. From there it is usually clear whether the Act is a paperwork exercise or a product question. For more, see my guide to [the EU AI Act for Israeli companies](/eu-ai-act).
 
 ## How does Israeli privacy law affect AI projects?
 
-Israel's Protection of Privacy Law applies to personal data whether or not AI is involved, and Amendment 13 significantly strengthened the regulator's enforcement powers. For AI projects the key questions are purpose and permission: was the data collected for a purpose that covers training or running the model, and do your notices and agreements say so?
+Israel's Protection of Privacy Law applies to personal data whether or not AI is involved. Amendment 13 significantly strengthened the regulator's enforcement powers, and the draft Amendment 15, published for comment in December 2026, would add GDPR-style tools such as legitimate interest and privacy impact assessments. For AI projects the key questions are purpose and permission: was the data collected for a purpose that covers training or running the model, and do your notices and agreements say so?
 
-I cover this in detail, in Hebrew, in the guide on [Amendment 13 and artificial intelligence](/he/guides/amendment-13-ai). I am CIPP/E certified, so I also work with companies that need to align Israeli requirements with the GDPR.
+See the [Data Privacy](/data-privacy) page for Israel, the GDPR and US state laws, and the Hebrew guide on [Amendments 13 and 15 and artificial intelligence](/he/guides/amendment-13-ai) for the detail.
 
 ## When should a company put an AI policy in place?
 
@@ -71,6 +63,18 @@ Earlier than most do. Good moments are:
 - when an enterprise customer sends a security or AI questionnaire.
 
 A first version can be a few pages. It is easier to adjust a short policy that people actually follow than to retrofit governance after a problem.
+
+## Can I work with Yitzy as a fractional GC?
+
+Many companies need AI governance as part of a wider need: legal judgment every week, but not a full-time lawyer. As a fractional general counsel, I sit close to the founders and the team and handle the legal side of running the business:
+
+- reviewing and negotiating customer, vendor and partnership agreements;
+- setting up and maintaining internal policies, including AI, privacy and information security;
+- flagging legal and regulatory risk before a product decision is locked in;
+- preparing for financing rounds and due diligence;
+- scoping and managing outside counsel when a matter needs a specialist.
+
+The value is continuity. One lawyer who already knows the product, the cap table and the customers can answer most questions quickly, and can tell you when something needs more attention.
 
 ## How does working with Yitzy Hammer work?
 

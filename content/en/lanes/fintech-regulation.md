@@ -7,7 +7,7 @@ serviceType: "FinTech and financial regulatory advice"
 answer: "Yitzy Hammer has advised fintech, crypto and Web3 companies for years, as a Founding Partner at DLT LAW and in his own practice. That experience now helps founders building payments, lending, digital asset and other financial products understand their licensing, securities and anti-money laundering exposure before they launch, in Israel and abroad."
 updatedAt: 2026-12-03
 related:
-  - label: "AI Governance & Fractional GC"
+  - label: "AI Governance"
     href: "/ai-governance"
   - label: "High-Tech & Commercial Counsel"
     href: "/commercial-tech"

@@ -17,8 +17,10 @@ export async function GET() {
 - [Hebrew guides / מדריכים בעברית](${SITE}/he/guides): index of all guides
 
 ## Practice areas
-${lanes.map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}
-- [Israeli privacy law, Amendment 13 and AI (Hebrew)](${SITE}/he/guides/amendment-13-ai): how Amendment 13 to the Protection of Privacy Law applies to AI projects
+${lanes.filter((l) => l.data.kind === 'practice').map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}
+
+## Guides (English)
+${lanes.filter((l) => l.data.kind === 'guide').map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}
 
 ## Guides (Hebrew)
 ${guides.length ? guides.map((g) => `- [${g.data.title}](${guideUrl(g.id)}): ${g.data.description}`).join('\n') : '- (none published yet)'}

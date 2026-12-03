@@ -28,19 +28,33 @@ const jsonLd = {
       dateModified: updated,
       author: { '@id': PERSON['@id'] },
       publisher: { '@id': ORG['@id'] },
-      about: { '@id': `${canonical}#service` },
+      ...(d.kind === 'guide' ? { mainEntity: { '@id': `${canonical}#article` } } : { about: { '@id': `${canonical}#service` } }),
       isPartOf: { '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Yitzy Hammer' },
     },
-    {
-      '@type': 'Service',
-      '@id': `${canonical}#service`,
-      name: d.h1,
-      serviceType: d.serviceType,
-      description: d.answer,
-      provider: { '@id': ORG['@id'] },
-      areaServed: 'Israel',
-      url: canonical,
-    },
+    d.kind === 'guide'
+      ? {
+          '@type': 'Article',
+          '@id': `${canonical}#article`,
+          headline: d.h1,
+          description: d.description,
+          inLanguage: 'en',
+          url: canonical,
+          mainEntityOfPage: canonical,
+          dateModified: updated,
+          author: { '@id': PERSON['@id'] },
+          publisher: { '@id': ORG['@id'] },
+          image: `${SITE}/images/og-card.jpg`,
+        }
+      : {
+          '@type': 'Service',
+          '@id': `${canonical}#service`,
+          name: d.h1,
+          serviceType: d.serviceType,
+          description: d.answer,
+          provider: { '@id': ORG['@id'] },
+          areaServed: 'Israel',
+          url: canonical,
+        },
     {
       '@type': 'FAQPage',
       '@id': `${canonical}#faq`,
@@ -57,7 +71,7 @@ const jsonLd = {
 ---
 <PageLayout title={d.title} description={d.description} canonical={canonical} jsonLd={jsonLd}>
   <article class="wrap">
-    <p class="eyebrow">Yitzy Hammer · Practice area</p>
+    <p class="eyebrow">Yitzy Hammer · {d.kind === 'guide' ? 'Guide' : 'Practice area'}</p>
     <h1>{d.h1}</h1>
     <p class="meta">
       By <a href="/about.html" rel="author">Yitzy Hammer</a> ·

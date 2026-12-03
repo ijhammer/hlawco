@@ -34,6 +34,7 @@ const lanes = defineCollection({
     description: z.string(),
     slug: z.string(),
     h1: z.string(),
+    kind: z.enum(['practice', 'guide']).default('practice'),
     serviceType: z.string(),
     answer: z.string(),
     updatedAt: z.coerce.date(),
