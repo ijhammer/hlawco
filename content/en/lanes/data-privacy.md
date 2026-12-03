@@ -22,7 +22,7 @@ faqs:
   - question: "Can personal data be transferred from the EU to Israel?"
     answer: "Yes. The European Commission recognises Israel as providing an adequate level of data protection, so personal data can flow from the EU to Israel without extra transfer mechanisms such as standard contractual clauses. Transfers from Israel to other countries are governed by Israeli transfer regulations."
   - question: "What is Amendment 15 to the Israeli Privacy Protection Law?"
-    answer: "It is a draft bill the Ministry of Justice published for public comment on 1 December 2026, as the second stage of the reform that began with Amendment 13. It proposes GDPR-style tools such as legitimate interest as a legal basis, a right to be forgotten and privacy impact assessments. It is not yet law."
+    answer: "It is a draft bill the Ministry of Justice published for public comment on 30 November 2026, as the second stage of the reform that began with Amendment 13. It proposes GDPR-style tools such as legitimate interest as a legal basis, a right to be forgotten and privacy impact assessments. It is not yet law."
 ---
 
 ## Which privacy laws apply to an Israeli tech company?
@@ -39,7 +39,7 @@ The good news is that these regimes share a core: know what data you hold and wh
 
 **Amendment 13** took effect on 14 August 2025. It updated core definitions, such as personal data and information of special sensitivity, gave the Privacy Protection Authority broad supervision and investigation powers including significant administrative fines, and required certain organisations to appoint a privacy protection officer.
 
-**Amendment 15** is the next stage. On 1 December 2026 the Ministry of Justice published a [draft bill for public comment](https://www.gov.il/he/pages/amendment-15), prepared with the Privacy Protection Authority. It would bring Israeli law much closer to the GDPR, including:
+**Amendment 15** is the next stage. On 30 November 2026 the Ministry of Justice published a [draft bill for public comment](https://www.gov.il/he/pages/amendment-15), prepared with the Privacy Protection Authority. It would bring Israeli law much closer to the GDPR, including:
 
 - new legal bases for processing, such as performance of a contract and legitimate interest;
 - clearer informed consent and an easy way to withdraw it;

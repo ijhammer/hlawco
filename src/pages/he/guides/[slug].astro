@@ -102,11 +102,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
         ))}
       </section>
     )}
-    <aside class="cta">
+    {!d.bodyHeader && <aside class="cta">
       <p class="cta-title">רוצים להתייעץ?</p>
       <p>כתבו לי כמה שורות על מה שאתם בונים ובמה אתם צריכים עזרה.</p>
       <a class="btn" href="mailto:yitzy@hlawco.com" dir="ltr">← yitzy@hlawco.com</a>
-    </aside>
+    </aside>}
     <p class="disclaimer">המידע במדריך זה הוא כללי בלבד ואינו מהווה ייעוץ משפטי. לשאלות ספציפיות: <a href="mailto:yitzy@hlawco.com">yitzy@hlawco.com</a></p>
   </article>
 </GuideLayout>
