@@ -6,6 +6,7 @@ kind: "guide"
 h1: "Why Hourly Billing Is Broken in the AI Era"
 serviceType: "Fixed-fee legal counsel"
 answer: "Hourly billing ties a lawyer's income to time spent, not to problems solved. That makes clients hesitate before asking questions, and in the AI era it gets worse: the faster a lawyer works with AI, the less they earn. Fixed fees and global retainers reward speed, clarity and early involvement instead."
+publishedAt: 2026-12-03
 updatedAt: 2026-12-03
 heUrl: "https://www.hlawco.com/he/guides/fixed-fee-legal-counsel-ai-era"
 related:
@@ -24,7 +25,7 @@ faqs:
   - question: "What is a global retainer?"
     answer: "A fixed monthly fee for an agreed scope of ongoing legal work. You can call, email or message without counting minutes, and the lawyer is paid to keep you out of trouble rather than for each hour spent. What is in and out of scope is agreed at the start."
   - question: "Does AI make legal work cheaper?"
-    answer: "AI makes parts of legal work faster, such as first drafts, document review and research. Judgment, context and responsibility for the advice still sit with the lawyer. Under a fixed fee, the time AI saves turns into faster answers and more attention for the client. Under hourly billing, it mostly turns into a smaller invoice for the lawyer, which is a reason not to use it."
+    answer: "AI makes parts of legal work faster, such as first drafts, document review and research. Judgment, context and responsibility for the advice still sit with the lawyer. Under a fixed fee, the time AI saves turns into faster answers and more attention for the client. Under hourly billing, it mostly turns into a smaller invoice for the lawyer, which is a reason not to use AI."
 ---
 
 Not long ago I hired a lawyer. For once, I was the client.
@@ -59,7 +60,7 @@ AI has turned a slow-burning problem into an obvious one.
 
 A good lawyer using good AI tools can now produce a solid first draft, review a long contract or map a regulatory question in a fraction of the time it took a few years ago. That is great news for clients. Under hourly billing, it is terrible news for the lawyer. If a task that used to take five hours now takes one, the lawyer who adopts AI earns a fifth of what they used to for the same result.
 
-Hourly pricing does not just fail to reward efficiency. It actively punishes it. The faster and better your lawyer uses AI, the less they make, so the system quietly encourages them to use it less, or to use it without passing the savings on.
+Hourly pricing does not just fail to reward efficiency. It actively punishes it. The faster and better your lawyer uses AI, the less they make, so the system quietly encourages them to use it less, or to resist passing the savings on.
 
 Meanwhile, on the client side, something else is happening. Founders who hesitate to send a quick WhatsApp to their lawyer because the clock is ticking are pasting the contract into ChatGPT instead. I understand why. It is fast and it feels free. But a chatbot does not know your cap table, your biggest customer, what you promised your investors or what you agreed with your co-founder last year. It will give you a confident answer to the question you asked, not the one you should have asked. And depending on the plan you are on, you may have just shared a confidential document with a vendor on consumer terms.
 
@@ -96,7 +97,7 @@ In practice this usually takes one of two shapes:
 - **a fixed-fee project**, for work with a clear beginning and end, such as setting up an AI policy, a financing round or a set of customer terms;
 - **a monthly global retainer**, for ongoing counsel, where I work as your [fractional GC](/fractional-gc) and you can reach me by email or WhatsApp whenever something comes up.
 
-There is a real trade-off, and I want to be honest about it. A fixed fee does not remove uncertainty. It moves it. Under hourly billing, the client carries the risk of the final bill. Under a fixed fee, the lawyer carries the risk that the work takes longer than expected. That only works with careful scoping, which is why I scope every engagement from scratch, starting with a conversation about the business rather than a price list.
+There is a real trade-off, and I want to be honest about it. A fixed fee does not remove uncertainty. It moves it. Under hourly billing, the client carries the risk of the final bill. Under a fixed fee, the lawyer carries the risk that the work takes longer than expected. That only works with careful scoping, which is why I scope every engagement from scratch, starting with a conversation about the business rather than a price list. Ethics rules, including ABA Formal Opinion 512, expect a fee to stay reasonable when AI shortens the work, so I scope fixed fees with that in mind.
 
 I think that trade-off is worth it. The alternative is a client who hesitates to call, and that costs far more than any scoping mistake.
 

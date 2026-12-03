@@ -41,6 +41,7 @@ const jsonLd = {
           url: canonical,
           mainEntityOfPage: canonical,
           ...(d.heUrl && { workTranslation: { '@type': 'Article', inLanguage: 'he', url: d.heUrl } }),
+          datePublished: (d.publishedAt ?? d.updatedAt).toISOString().slice(0, 10),
           dateModified: updated,
           author: { '@id': PERSON['@id'] },
           publisher: { '@id': ORG['@id'] },

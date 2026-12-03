@@ -7,9 +7,10 @@ interface Props {
   canonical: string;
   ogType?: 'website' | 'article';
   englishUrl?: string;
+  xDefault?: string;
   jsonLd: object;
 }
-const { title, description, canonical, ogType = 'website', englishUrl, jsonLd } = Astro.props;
+const { title, description, canonical, ogType = 'website', englishUrl, xDefault, jsonLd } = Astro.props;
 const year = new Date().getFullYear();
 ---
 <!DOCTYPE html>
@@ -22,7 +23,7 @@ const year = new Date().getFullYear();
 {IS_PROD ? <meta name="robots" content="index,follow,max-snippet:-1"> : <meta name="robots" content="noindex, nofollow">}
 <link rel="alternate" hreflang="he" href={canonical}>
 {englishUrl && <link rel="alternate" hreflang="en" href={englishUrl}>}
-<link rel="alternate" hreflang="x-default" href={canonical}>
+<link rel="alternate" hreflang="x-default" href={xDefault ?? canonical}>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content={ogType}>

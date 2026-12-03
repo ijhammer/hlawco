@@ -67,7 +67,7 @@ if (faqs.length) {
 const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
 ---
 <GuideLayout title={d.seoTitle ?? `Yitzy Hammer | ${d.title}`} description={d.metaDescription ?? `יצי המר: ${d.description}`} canonical={canonical}
-  ogType="article" englishUrl={d.englishCanonicalUrl} jsonLd={jsonLd}>
+  ogType="article" englishUrl={d.englishCanonicalUrl} xDefault={d.englishCanonicalUrl?.startsWith(SITE) ? d.englishCanonicalUrl : undefined} jsonLd={jsonLd}>
   <article class="wrap">
     <nav class="crumbs"><a href="/he/guides">→ כל המדריכים</a></nav>
     {!d.bodyHeader && d.englishCanonicalUrl && (
