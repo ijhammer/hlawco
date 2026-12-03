@@ -395,13 +395,13 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .pod-show { display: flex; align-items: center; gap: 2.25rem; }
 .pod-badge {
   flex-shrink: 0; width: 170px; height: 170px; border-radius: 50%;
-  background: var(--black); border: 1px solid rgba(250,249,246,0.18);
+  overflow: hidden; border: 1px solid rgba(250,249,246,0.18);
   box-shadow: 0 0 0 8px rgba(250,249,246,0.04);
-  display: flex; align-items: center; justify-content: center;
+  display: block;
   transition: transform 0.3s, border-color 0.3s;
 }
 .pod-badge:hover { transform: rotate(-4deg) scale(1.03); border-color: rgba(250,249,246,0.4); }
-.pod-badge img { width: 72%; height: auto; }
+.pod-badge img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .pod-kicker { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 0.7rem; }
 .pod-line { font-size: 0.95rem; font-weight: 300; line-height: 1.8; color: rgba(255,255,255,0.7); margin-bottom: 1.5rem; max-width: 420px; }
 .pod-actions { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
@@ -409,14 +409,15 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .platform-icon-link { color: rgba(255,255,255,0.55); transition: color 0.2s, transform 0.2s; display: flex; }
 .platform-icon-link:hover { color: var(--white); transform: translateY(-2px); }
 .pod-brief {
-  display: block; text-decoration: none; color: var(--black);
-  background: var(--off); border-radius: 24px; padding: 2rem 2rem 1.75rem;
+  display: flex; align-items: center; gap: 2rem; text-decoration: none; color: var(--white);
+  background: rgba(250,249,246,0.04); border: 1px solid rgba(250,249,246,0.18);
+  border-radius: 24px; padding: 2rem;
   transition: transform 0.25s, box-shadow 0.25s;
 }
-.pod-brief:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0,0,0,0.35); }
-.pod-brief img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; margin-bottom: 1.25rem; }
-.pod-brief p { font-size: 0.88rem; font-weight: 300; line-height: 1.7; color: var(--gray); margin-bottom: 1rem; }
-.pod-brief-cta { font-size: 0.8rem; font-weight: 600; color: var(--black); }
+.pod-brief:hover { transform: translateY(-3px); border-color: rgba(250,249,246,0.4); }
+.pod-brief img { display: block; width: 44%; flex-shrink: 0; height: auto; }
+.pod-brief p { font-size: 0.88rem; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.6); margin-bottom: 1rem; }
+.pod-brief-cta { font-size: 0.8rem; font-weight: 600; color: var(--white); }
 
 /* ── CONTACT ── */
 .contact-section {
@@ -478,6 +479,8 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   .podcast-band { padding: 2.5rem 1.5rem; }
   .pod-show { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
   .pod-badge { width: 130px; height: 130px; }
+  .pod-brief { flex-direction: column; align-items: flex-start; gap: 1.25rem; }
+  .pod-brief img { width: 70%; }
   .about-strip-left, .services-header-left, .contact-left { padding: 3rem 1.5rem 0; }
   .about-strip-right, .services-header-right, .contact-right { padding: 0 1.5rem 3rem; }
   .services-header { padding: 3rem 1.5rem 0; }
@@ -635,7 +638,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 <!-- PODCAST -->
 <div class="podcast-band">
   <div class="pod-show reveal">
-    <a href="podcast.html" class="pod-badge" aria-label="Beyond the Code podcast"><img src="images/btc-logo-mark.png" alt="Beyond the Code"></a>
+    <a href="podcast.html" class="pod-badge" aria-label="Beyond the Code podcast"><img src="images/btc-cover.jpg" alt="Beyond the Code: a podcast with Yitzy Hammer"></a>
     <div class="pod-show-text">
       <p class="pod-kicker">The Podcast</p>
       <p class="pod-line">Conversations with founders, regulators, and legal minds, including SEC Commissioner Hester Peirce. 110+ episodes and counting.</p>
@@ -650,9 +653,11 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     </div>
   </div>
   <a href="https://byndthecode.substack.com/" target="_blank" class="pod-brief reveal d1">
-    <img src="images/substack-banner.png" alt="Beyond the Code Brief">
-    <p>The Brief: the newest updates on AI, crypto, and emerging tech, straight to your inbox.</p>
-    <span class="pod-brief-cta">Subscribe on Substack →</span>
+    <img src="images/brief-logo-white.png" alt="Beyond the Code Brief">
+    <div>
+      <p>The newest updates on AI, crypto, and emerging tech, straight to your inbox.</p>
+      <span class="pod-brief-cta">Subscribe on Substack →</span>
+    </div>
   </a>
 </div>
 
