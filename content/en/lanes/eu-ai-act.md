@@ -16,6 +16,8 @@ related:
     href: "/he/guides/amendment-13-ai"
     lang: "he"
 faqs:
+  - question: "When do the EU AI Act high-risk obligations apply?"
+    answer: "After the EU Digital Omnibus on AI, Regulation (EU) 2026/1744, high-risk obligations apply from 2 December 2027 for systems in the Annex III areas, such as employment and credit scoring, and from 2 August 2028 for AI in products regulated under Annex I. Prohibited practices and AI literacy duties have applied since February 2025, and general-purpose AI rules since August 2025."
   - question: "Does the EU AI Act apply to companies outside the EU?"
     answer: "Yes. It applies to providers that place AI systems or general-purpose AI models on the EU market wherever they are based, and to providers and deployers outside the EU when the output of their AI system is used in the EU."
   - question: "What are the fines under the EU AI Act?"
@@ -61,14 +63,15 @@ All providers and deployers, not only high-risk ones, must also take measures to
 
 ## When do the obligations apply?
 
-Under the timeline in the Act:
+The Act applies in stages. The EU Digital Omnibus on AI, Regulation (EU) 2026/1744, has been adopted and pushed back the deadlines for high-risk AI systems. The current timeline is:
 
-- **2 February 2025**: prohibited practices and AI literacy duties.
-- **2 August 2025**: rules for general-purpose AI models, governance and penalties.
-- **2 August 2026**: most remaining obligations, including high-risk systems in the listed areas and transparency duties.
-- **2 August 2027**: high-risk AI that is a safety component of regulated products.
+- **2 February 2025**: prohibited practices and AI literacy duties. Already in force.
+- **2 August 2025**: rules for general-purpose AI models, governance and penalties. Already in force.
+- **2 August 2026**: transparency duties and the other remaining provisions not covered by the later dates.
+- **2 December 2027**: high-risk AI systems in the areas listed in Annex III, such as employment, education, credit scoring and access to essential services. This was originally 2 August 2026.
+- **2 August 2028**: high-risk AI that is a safety component of products regulated under Annex I, such as machinery or medical devices. This was originally 2 August 2027.
 
-In November 2025 the European Commission proposed a "Digital Omnibus" package that would adjust parts of this timeline, including delaying some high-risk obligations. Check the current status for your specific systems before relying on any date.
+The extra time for high-risk systems is not a reason to wait. Classifying your systems, assigning provider and deployer roles, and building documentation take months, and enterprise customers in the EU are already asking about AI Act readiness in procurement.
 
 ## What are the penalties?
 
