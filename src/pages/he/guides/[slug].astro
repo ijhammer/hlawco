@@ -48,9 +48,7 @@ const graph: object[] = [
     author: { '@id': PERSON['@id'] },
     publisher: { '@id': ORG['@id'] },
     image: `${SITE}/images/yitzy-profile.jpg`,
-    ...(d.englishCanonicalUrl && (d.bodyHeader
-      ? { translationOfWork: { '@type': 'Article', inLanguage: 'en', url: d.englishCanonicalUrl } }
-      : { workTranslation: { '@type': 'Article', url: d.englishCanonicalUrl, inLanguage: 'en' } })),
+    ...(d.englishCanonicalUrl && { translationOfWork: { '@type': 'Article', inLanguage: 'en', url: d.englishCanonicalUrl } }),
     ...(d.license && { license: d.license }),
     ...(d.creditText && { creditText: d.creditText }),
   },
@@ -73,7 +71,9 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
   <article class="wrap">
     <nav class="crumbs"><a href="/he/guides">→ כל המדריכים</a></nav>
     {!d.bodyHeader && d.englishCanonicalUrl && (
-      <p class="en-link"><a href={d.englishCanonicalUrl} hreflang="en" lang="en" target="_blank" rel="noopener">Read in English on Beyond the Code ↗</a></p>
+      <p class="en-link">{d.englishCanonicalUrl.startsWith(SITE)
+        ? <a href={d.englishCanonicalUrl.slice(SITE.length)} hreflang="en" lang="en">Read in English →</a>
+        : <a href={d.englishCanonicalUrl} hreflang="en" lang="en" target="_blank" rel="noopener">Read in English on Beyond the Code ↗</a>}</p>
     )}
     {!d.bodyHeader && <>
     <h1>{d.title}</h1>

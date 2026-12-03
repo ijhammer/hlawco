@@ -8,8 +8,9 @@ interface Props {
   description: string;
   canonical: string;
   jsonLd: object;
+  heUrl?: string;
 }
-const { title, description, canonical, jsonLd } = Astro.props;
+const { title, description, canonical, jsonLd, heUrl } = Astro.props;
 const year = new Date().getFullYear();
 ---
 <!DOCTYPE html>
@@ -19,6 +20,7 @@ const year = new Date().getFullYear();
 <title>{title}</title>
 <meta name="description" content={description}>
 <link rel="canonical" href={canonical}>
+{heUrl && <><link rel="alternate" hreflang="en" href={canonical}><link rel="alternate" hreflang="he" href={heUrl}><link rel="alternate" hreflang="x-default" href={canonical}></>}
 {!IS_PROD && <meta name="robots" content="noindex, nofollow">}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Yitzy Hammer">

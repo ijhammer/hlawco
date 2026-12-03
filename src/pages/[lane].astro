@@ -40,6 +40,7 @@ const jsonLd = {
           inLanguage: 'en',
           url: canonical,
           mainEntityOfPage: canonical,
+          ...(d.heUrl && { workTranslation: { '@type': 'Article', inLanguage: 'he', url: d.heUrl } }),
           dateModified: updated,
           author: { '@id': PERSON['@id'] },
           publisher: { '@id': ORG['@id'] },
@@ -69,7 +70,7 @@ const jsonLd = {
   ],
 };
 ---
-<PageLayout title={d.title} description={d.description} canonical={canonical} jsonLd={jsonLd}>
+<PageLayout title={d.title} description={d.description} canonical={canonical} jsonLd={jsonLd} heUrl={d.heUrl}>
   <article class="wrap">
     <p class="eyebrow">Yitzy Hammer · {d.kind === 'guide' ? 'Guide' : 'Practice area'}</p>
     <h1>{d.h1}</h1>
