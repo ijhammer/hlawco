@@ -36,6 +36,12 @@ export const PERSON = {
   sameAs: SAME_AS,
 };
 
+export async function lanePages() {
+  const all = await getCollection('lanes');
+  const order = ['ai-governance', 'commercial-tech', 'fintech-regulation'];
+  return all.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
+}
+
 export const guideUrl = (slug: string) => `${SITE}/he/guides/${slug}`;
 
 export async function publishedGuides() {

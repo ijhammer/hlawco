@@ -1,7 +1,8 @@
-import { SITE, publishedGuides, guideUrl } from '../site';
+import { SITE, publishedGuides, guideUrl, lanePages } from '../site';
 
 export async function GET() {
   const guides = await publishedGuides();
+  const lanes = await lanePages();
   const body = `# Yitzy Hammer, Hammer & Co. (hlawco.com)
 
 > Yitzy Hammer is an Israeli emerging tech lawyer and fractional GC, advising founders and SMBs since 2013 on AI governance, high-tech and commercial work, and FinTech and Web3 financial regulation. He runs Hammer & Co. (${SITE}), is a Founding Partner at DLT Law (https://dltlaw.io), and hosts the Beyond the Code podcast (https://beyondthecode.fm) and newsletter (https://byndthecode.substack.com/).
@@ -14,6 +15,10 @@ export async function GET() {
 - [Podcast](${SITE}/podcast.html): Beyond the Code episodes
 - [Media](${SITE}/media.html): press and talks
 - [Hebrew guides / מדריכים בעברית](${SITE}/he/guides): index of all guides
+
+## Practice areas
+${lanes.map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}
+- [Israeli privacy law, Amendment 13 and AI (Hebrew)](${SITE}/he/guides/amendment-13-ai): how Amendment 13 to the Protection of Privacy Law applies to AI projects
 
 ## Guides (Hebrew)
 ${guides.length ? guides.map((g) => `- [${g.data.title}](${guideUrl(g.id)}): ${g.data.description}`).join('\n') : '- (none published yet)'}

@@ -1,4 +1,4 @@
-import { SITE, publishedGuides, guideUrl, lastMod } from '../site';
+import { SITE, publishedGuides, guideUrl, lastMod, lanePages } from '../site';
 
 // Bump the date when a page's content changes.
 const STATIC: Record<string, string> = {
@@ -12,9 +12,11 @@ const GUIDES_INDEX_FALLBACK = '2026-12-02';
 
 export async function GET() {
   const guides = await publishedGuides();
+  const lanes = await lanePages();
   const newest = guides[0] ? lastMod(guides[0]) : undefined;
   const urls = [
     ...Object.entries(STATIC).map(([p, d]) => ({ loc: SITE + p, lastmod: new Date(d) })),
+    ...lanes.map((l) => ({ loc: `${SITE}/${l.id}`, lastmod: l.data.updatedAt })),
     { loc: `${SITE}/he/guides`, lastmod: newest ?? new Date(GUIDES_INDEX_FALLBACK) },
     ...guides.map((g) => ({ loc: guideUrl(g.id), lastmod: lastMod(g) })),
   ];

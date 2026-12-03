@@ -1,0 +1,149 @@
+---
+// English layout for practice-area pages (/ai-governance, /commercial-tech, /fintech-regulation).
+// Visual language matches the static pages in public/: Montserrat, warm neutrals, pill buttons.
+import { SITE, IS_PROD } from '../site';
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  jsonLd: object;
+}
+const { title, description, canonical, jsonLd } = Astro.props;
+const year = new Date().getFullYear();
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+{!IS_PROD && <meta name="robots" content="noindex, nofollow">}
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hammer & Co.">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={`${SITE}/images/og-card.jpg`}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ijhammer">
+<meta name="twitter:title" content={title}>
+<meta name="twitter:description" content={description}>
+<meta name="twitter:image" content={`${SITE}/images/og-card.jpg`}>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+<style is:global>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --white: #FAF9F6; --black: #1A1816; --off: #EDEAE4;
+  --blue: #2B2925; --blue-bright: #55524A; --gray: #726F68;
+  --gray-light: #DAD6CE; --border: #E2DED5;
+  --font: 'Montserrat', sans-serif;
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--font); background: var(--white); color: var(--black); overflow-x: hidden; }
+::selection { background: var(--black); color: var(--white); }
+a:focus-visible { outline: 2px solid var(--black); outline-offset: 2px; }
+
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 500;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0 3rem; height: 72px;
+  background: rgba(250,249,246,0.7);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(26,24,22,0.08);
+}
+.nav-logo { font-style: italic; font-weight: 500; font-size: 1.3rem; color: var(--black); text-decoration: none; }
+.nav-links { display: flex; gap: 2.3rem; list-style: none; align-items: center; }
+.nav-links a { font-size: 0.82rem; font-weight: 500; color: var(--black); text-decoration: none; transition: color .2s; }
+.nav-links a:hover { color: var(--gray); }
+.nav-degen { font-size: 0.75rem; font-weight: 600; color: var(--white); background: var(--black);
+  padding: 0.6rem 1.3rem; border-radius: 999px; text-decoration: none; }
+.nav-burger { display: none; background: none; border: 0; padding: 10px; margin-left: 0.6rem; cursor: pointer; color: var(--black); }
+.nav-burger span { display: block; width: 22px; height: 2px; background: currentColor; border-radius: 2px; transition: transform .25s, opacity .2s; }
+.nav-burger span + span { margin-top: 5px; }
+.nav.open .nav-burger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav.open .nav-burger span:nth-child(2) { opacity: 0; }
+.nav.open .nav-burger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+main { padding-top: 72px; }
+
+.footer { background: var(--black); color: rgba(255,255,255,0.45); padding: 4rem 3rem 2.5rem; margin-top: 6rem; }
+.footer-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+.footer-logo { font-style: italic; font-weight: 500; font-size: 1.4rem; color: var(--white); display: inline-block; margin-bottom: .8rem; }
+.footer p { font-size: .85rem; line-height: 1.8; max-width: 340px; }
+.footer-links a { display: block; font-size: .85rem; color: rgba(255,255,255,0.55); text-decoration: none; margin-bottom: .55rem; }
+.footer-links a:hover { color: var(--white); }
+.footer-sites { max-width: 1200px; margin: 2.5rem auto 0; display: flex; flex-wrap: wrap; gap: .6rem 2rem; }
+.footer-sites a { font-size: .78rem; color: rgba(255,255,255,0.5); text-decoration: none; }
+.footer-sites a:hover { color: var(--white); }
+.footer-bottom { max-width: 1200px; margin: 1.75rem auto 0; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.08); font-size: .72rem; }
+
+@media (max-width: 900px) {
+  .nav { padding: 0 1.5rem; }
+  .nav-links { display: none; }
+  .nav-burger { display: block; }
+  .nav-degen { margin-left: auto; }
+  .nav.open { background: var(--white); }
+  .nav.open .nav-links {
+    display: flex; flex-direction: column; align-items: flex-start; gap: 1.4rem;
+    position: absolute; top: 72px; left: 0; right: 0;
+    padding: 1.75rem 1.5rem 2rem; background: var(--white);
+    border-bottom: 1px solid rgba(26,24,22,0.08); box-shadow: 0 12px 24px rgba(26,24,22,0.08);
+  }
+  .nav.open .nav-links a { font-size: 1.05rem; }
+  .footer { padding: 3rem 1.5rem 2rem; }
+}
+</style>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <a href="/" class="nav-logo">Hammer&amp;Co.</a>
+  <ul class="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/podcast.html">Podcast</a></li>
+    <li><a href="/media.html">Media</a></li>
+    <li><a href="/he/guides" lang="he" dir="rtl">מדריכים בעברית</a></li>
+  </ul>
+  <a href="/degen-mode.html" class="nav-degen">Degen Mode 🔥</a>
+  <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+<main><slot /></main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <span class="footer-logo">Hammer&amp;Co.</span>
+      <p>Personal legal advisory for founders and entrepreneurs across hi-tech and emerging technology.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/ai-governance">AI Governance &amp; Fractional GC</a>
+      <a href="/commercial-tech">High-Tech &amp; Commercial Counsel</a>
+      <a href="/he/guides/amendment-13-ai" lang="he" dir="rtl" style="text-align:left">תיקון 13 ובינה מלאכותית</a>
+      <a href="/fintech-regulation">FinTech, Web3 &amp; Financial Regulation</a>
+    </div>
+    <div class="footer-links">
+      <a href="/about.html">About</a>
+      <a href="https://www.linkedin.com/in/ijhammer/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="mailto:yitzy@hlawco.com">yitzy@hlawco.com</a>
+    </div>
+  </div>
+  <div class="footer-sites">
+    <a href="https://dltlaw.io" target="_blank" rel="noopener">DLT LAW ↗</a>
+    <a href="https://beyondthecode.fm" target="_blank" rel="noopener">Beyond the Code Podcast ↗</a>
+  </div>
+  <div class="footer-bottom">© {year} Hammer &amp; Co. Law Offices. This page is general information, not legal advice.</div>
+</footer>
+<script>
+  const n = document.getElementById('nav'), b = document.getElementById('navBurger');
+  b?.addEventListener('click', () => { const o = n!.classList.toggle('open'); b.setAttribute('aria-expanded', String(o)); });
+</script>
+</body>
+</html>

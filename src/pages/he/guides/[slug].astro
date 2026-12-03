@@ -58,10 +58,16 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
     <h1>{d.title}</h1>
     <p class="lede">{d.description}</p>
     <p class="meta">
-      מאת <a href="/about.html">עו"ד יצי המר</a> ·
+      מאת <a href="/about.html" rel="author">עו"ד יצי המר (<bdi lang="en">Yitzy Hammer</bdi>)</a> ·
       <time datetime={d.publishedAt.toISOString()}>{heDate(d.publishedAt)}</time>
-      {d.updatedAt && <> · עודכן <time datetime={updated.toISOString()}>{heDate(updated)}</time></>}
+      {d.updatedAt && <> · עודכן לאחרונה <time datetime={updated.toISOString()}>{heDate(updated)}</time></>}
     </p>
+    {d.answer && (
+      <div class="answer">
+        <p class="answer-label">התשובה הקצרה</p>
+        <p>{d.answer}</p>
+      </div>
+    )}
     <div class="prose"><Content /></div>
     {d.faqs.length > 0 && (
       <section class="faqs">
@@ -74,6 +80,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
         ))}
       </section>
     )}
+    <aside class="cta">
+      <p class="cta-title">רוצים להתייעץ?</p>
+      <p>כתבו לי כמה שורות על מה שאתם בונים ובמה אתם צריכים עזרה.</p>
+      <a class="btn" href="mailto:yitzy@hlawco.com" dir="ltr">← yitzy@hlawco.com</a>
+    </aside>
     <p class="disclaimer">המידע במדריך זה הוא כללי בלבד ואינו מהווה ייעוץ משפטי. לשאלות ספציפיות: <a href="mailto:yitzy@hlawco.com">yitzy@hlawco.com</a></p>
   </article>
 </GuideLayout>
@@ -91,6 +102,14 @@ h1 { margin-top: 1.6rem; font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 800; 
 .meta { margin-top: 1.2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); font-size: .85rem; color: var(--gray); }
 .meta a { color: inherit; }
 
+.answer { margin-top: 2rem; background: var(--off); border-radius: 20px; padding: 1.5rem 1.7rem; }
+.answer-label { font-size: .75rem; font-weight: 700; color: var(--gray); margin-bottom: .5rem; }
+.answer p:last-child { font-size: 1.08rem; line-height: 1.85; }
+.cta { margin-top: 3rem; background: var(--black); color: rgba(255,255,255,0.7); border-radius: 24px; padding: 2rem; }
+.cta-title { font-size: 1.35rem; font-weight: 700; color: var(--white); margin-bottom: .5rem; }
+.cta p { line-height: 1.75; }
+.btn { display: inline-block; margin-top: 1.3rem; font-size: .85rem; font-weight: 600; color: var(--black);
+  background: linear-gradient(120deg, var(--white), #DAD6CE); border-radius: 999px; padding: .95rem 1.9rem; text-decoration: none; }
 .prose { margin-top: 2.5rem; font-size: 1.08rem; line-height: 1.95; }
 .prose :global(h2) { font-size: 1.55rem; font-weight: 700; line-height: 1.35; margin: 2.8rem 0 1rem; }
 .prose :global(h3) { font-size: 1.2rem; font-weight: 700; margin: 2rem 0 .8rem; }
