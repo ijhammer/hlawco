@@ -7,6 +7,8 @@ serviceType: "High-tech corporate and commercial legal services"
 answer: "Yitzy Hammer advises Israeli tech founders and SMBs on the contracts and structures that carry a company from formation to exit: founder and shareholder agreements, SaaS and customer terms, IP assignment, employment and contractor agreements, option plans, financing rounds and M&A, drafted to match how the business actually works."
 updatedAt: 2026-12-03
 related:
+  - label: "What is a fractional GC?"
+    href: "/fractional-gc"
   - label: "AI Governance"
     href: "/ai-governance"
   - label: "How to prepare for a first meeting with a startup lawyer (Hebrew guide)"

@@ -1,32 +1,33 @@
 ---
 title: "Yitzy Hammer | AI Governance"
-description: "Yitzy Hammer, AI governance lawyer in Israel: AI use policies, vendor and model reviews, EU AI Act readiness and privacy by design for founders and SMBs."
+description: "Yitzy Hammer, AI governance lawyer in Israel: AI policies, AI inventories, vendor reviews, EU AI Act readiness, NIST AI RMF and ISO/IEC 42001 for companies."
 slug: "ai-governance"
 h1: "AI Governance"
 serviceType: "AI governance legal services"
-answer: "Yitzy Hammer helps Israeli founders and SMBs use and build AI with confidence. He puts practical AI governance in place: AI use policies, vendor and model risk reviews, EU AI Act readiness and privacy by design under Israeli law and the GDPR, either as a defined project or as part of a fractional GC role."
+answer: "Yitzy Hammer helps Israeli founders and SMBs use and build AI with confidence. He puts practical AI governance in place: an AI inventory, AI use policies, vendor and model risk reviews, EU AI Act readiness and privacy by design, mapped to recognised frameworks such as the NIST AI Risk Management Framework and ISO/IEC 42001."
 updatedAt: 2026-12-03
 related:
   - label: "The EU AI Act: a guide for Israeli companies"
     href: "/eu-ai-act"
   - label: "Data Privacy"
     href: "/data-privacy"
-  - label: "Israeli privacy law, Amendments 13 and 15 and AI (Hebrew guide)"
-    href: "/he/guides/amendment-13-ai"
+  - label: "How to set up AI governance in 90 days (Hebrew guide)"
+    href: "/he/guides/ai-governance-2026"
     lang: "he"
-  - label: "High-Tech & Commercial Counsel"
-    href: "/commercial-tech"
-  - label: "FinTech, Web3 & Financial Regulation Experience"
-    href: "/fintech-regulation"
+  - label: "Free AI usage policy template (Hebrew)"
+    href: "/he/guides/ai-usage-policy-template-2026"
+    lang: "he"
+  - label: "What is a fractional GC?"
+    href: "/fractional-gc"
 faqs:
-  - question: "What is a fractional general counsel?"
-    answer: "A fractional general counsel is a senior lawyer who works as part of your team on a part-time or retainer basis. You get one person who knows the business and handles contracts, policies, risk and outside counsel, without the cost of a full-time in-house hire."
   - question: "Does my company need an AI policy if we only use AI tools and do not build them?"
-    answer: "Usually yes. Employees paste customer data, code and confidential documents into AI tools every day. A short AI use policy sets which tools are approved, what data can go into them, and who signs off on new uses, which protects confidentiality, IP and privacy compliance."
+    answer: "Usually yes. Employees paste customer data, code and confidential documents into AI tools every day, and AI agents can now read and act on email, files and CRM systems. A short AI use policy sets which tools are approved, what data can go into them, what agents may do, and who signs off on new uses."
   - question: "Does the EU AI Act apply to Israeli companies?"
     answer: "It can. The EU AI Act reaches providers and deployers outside the EU when their AI systems are placed on the EU market or their outputs are used in the EU. An Israeli company selling AI features to European customers should map its systems against the Act's risk categories."
-  - question: "Is a fractional GC a replacement for specialist outside counsel?"
-    answer: "No. A fractional GC handles the steady flow of legal work and knows when a matter needs a specialist, such as litigation, tax or a regulatory licence. Part of the role is scoping that work and managing outside counsel so it stays focused and on budget."
+  - question: "Which AI governance framework should a company follow?"
+    answer: "Most companies do best with one backbone framework, usually the NIST AI Risk Management Framework or ISO/IEC 42001, and then map specific legal duties onto it, such as the EU AI Act and privacy law. NIST is free and flexible; ISO/IEC 42001 is certifiable, which some enterprise customers ask for."
+  - question: "Does Israel have an AI law?"
+    answer: "Not a dedicated one. Israel's policy, set by the Ministry of Innovation, Science and Technology, favours sector-specific and risk-based regulation over a single AI statute. In practice the Protection of Privacy Law, the Privacy Protection Authority's guidance on AI, and sector regulators set the rules for AI projects in Israel."
 ---
 
 ## What does AI governance mean for a company that uses or builds AI?
@@ -41,11 +42,47 @@ AI governance is the set of decisions, policies and controls that let a company 
 
 For a small company this does not need to be heavy. A clear AI use policy, a vendor review checklist and a short record of how each AI feature works go a long way, and they answer most of what enterprise customers now ask in security and procurement questionnaires.
 
+## What does a basic AI governance program include?
+
+For most companies, a working program has five parts:
+
+1. **An owner.** One named person who is accountable for AI risk and can say "not yet".
+2. **An inventory.** Every AI tool, agent, connector and AI feature inside existing software that touches company data, with the plan type and who approved it.
+3. **A short written policy** with a real approval path, covering what data can go where and what AI agents may do on their own.
+4. **Standard vendor terms**, such as no training on your data, defined retention, audit logs and admin controls.
+5. **Training and records** you can show a customer, investor or regulator.
+
+A small or mid-sized company can have a first version running in about 90 days. I set out the full plan, in Hebrew, in the guide on [setting up AI governance in 90 days](/he/guides/ai-governance-2026), with a free [AI usage policy template](/he/guides/ai-usage-policy-template-2026).
+
 ## Does the EU AI Act apply to Israeli companies?
 
-It can. The EU AI Act entered into force in 2024 and applies in stages. It reaches companies outside the EU when their AI systems are placed on the EU market or their outputs are used in the EU, so Israeli companies with European customers should take it seriously.
+It can. The EU AI Act, Regulation (EU) 2024/1689, reaches companies outside the EU when their AI systems are placed on the EU market or their outputs are used in the EU, so Israeli companies with European customers should take it seriously.
 
-The Act sorts AI systems by risk. Some practices are prohibited, high-risk systems carry significant compliance obligations, and many other systems mainly carry transparency duties. The first step is a simple inventory: which AI systems you build or deploy, who uses them, and where. From there it is usually clear whether the Act is a paperwork exercise or a product question. For more, see my guide to [the EU AI Act for Israeli companies](/eu-ai-act).
+The Act sorts AI systems by risk. Some practices are prohibited, high-risk systems carry significant compliance obligations, and many other systems mainly carry transparency duties. Obligations depend on your role: a **provider** develops an AI system and places it on the market, and a **deployer** uses one in its own business. Most Israeli companies are deployers of tools like chatbots and coding assistants, and some are also providers of AI features in their own products.
+
+After the Digital Omnibus on AI, Regulation (EU) 2026/1744, the main dates are:
+
+- prohibited practices and the duty to support AI literacy, since February 2025;
+- rules for general-purpose AI models, since August 2025;
+- transparency duties, such as telling people they are dealing with AI and marking AI-generated content, from August 2026;
+- new bans on AI that generates non-consensual intimate images or child sexual abuse material, from 2 December 2026;
+- high-risk systems in the Annex III areas, such as hiring, education and credit, from 2 December 2027;
+- high-risk AI in regulated products under Annex I, from 2 August 2028.
+
+The first step is a simple inventory: which AI systems you build or deploy, who uses them, and where. From there it is usually clear whether the Act is a paperwork exercise or a product question. For the detail, see my guide to [the EU AI Act for Israeli companies](/eu-ai-act).
+
+## Which other AI governance frameworks matter?
+
+The EU AI Act is law. Most other frameworks are voluntary, but customers, investors and regulators use them as the yardstick for what good AI governance looks like.
+
+- **NIST AI Risk Management Framework (AI RMF 1.0).** Published by the US National Institute of Standards and Technology in January 2023, with a Generative AI Profile added in July 2024. It is free, voluntary and organised around four functions: Govern, Map, Measure and Manage. US enterprise customers often use it as their reference point.
+- **ISO/IEC 42001:2023.** The international standard for an AI management system. Unlike NIST, it is certifiable, and it is built like ISO/IEC 27001, so a company that already holds 27001 can extend its existing system rather than start over.
+- **OECD AI Principles.** First adopted in 2019 and updated in 2024. Israel, as an OECD member, adheres to them, and Israeli government AI policy draws on them.
+- **Council of Europe Framework Convention on AI.** The first binding international treaty on AI and human rights, opened for signature in September 2024. Israel was among its first signatories.
+- **Israel.** There is no dedicated AI statute. The Ministry of Innovation, Science and Technology's AI policy favours sector-specific, risk-based regulation and soft tools. The Privacy Protection Authority has published draft guidance on applying privacy law to AI systems and recommendations on the use of AI agents, and sector regulators apply their own rules.
+- **United States.** There is no federal AI statute. Rules come from the states and cities, such as Colorado's law on high-risk AI systems and New York City's Local Law 144, which requires bias audits for automated hiring tools, and from the Federal Trade Commission, which acts against unfair or deceptive AI claims and practices.
+
+In practice I suggest picking one backbone, usually NIST AI RMF or ISO/IEC 42001, and mapping the legal duties that apply to you, such as the EU AI Act and privacy law, onto it. That gives you one program to run instead of a separate checklist for every framework.
 
 ## How does Israeli privacy law affect AI projects?
 
@@ -64,20 +101,8 @@ Earlier than most do. Good moments are:
 
 A first version can be a few pages. It is easier to adjust a short policy that people actually follow than to retrofit governance after a problem.
 
-## Can I work with Yitzy as a fractional GC?
+## How do I get started?
 
-Many companies need AI governance as part of a wider need: legal judgment every week, but not a full-time lawyer. As a fractional general counsel, I sit close to the founders and the team and handle the legal side of running the business:
-
-- reviewing and negotiating customer, vendor and partnership agreements;
-- setting up and maintaining internal policies, including AI, privacy and information security;
-- flagging legal and regulatory risk before a product decision is locked in;
-- preparing for financing rounds and due diligence;
-- scoping and managing outside counsel when a matter needs a specialist.
-
-The value is continuity. One lawyer who already knows the product, the cap table and the customers can answer most questions quickly, and can tell you when something needs more attention.
-
-## How does working with Yitzy Hammer work?
-
-I have advised founders since 2013, and I work with companies on generative AI governance and IP. An engagement can be an ongoing fractional GC arrangement or a defined project, such as an AI policy package or EU AI Act readiness review.
+Email me at [yitzy@hlawco.com](mailto:yitzy@hlawco.com) with a few lines on the company, the AI tools you use or build, and where your customers are. AI governance can be a defined project, such as an AI policy package or an EU AI Act readiness review, or part of ongoing support. If you are looking for broader ongoing legal support, see [what a fractional GC is and how it works](/fractional-gc).
 
 For blockchain and financial regulatory mandates, I also work through [DLT LAW](https://dltlaw.io), where I am a Partner. For ongoing updates on AI, crypto and emerging tech, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).
