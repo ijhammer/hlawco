@@ -19,6 +19,11 @@ const guides = defineCollection({
     answer: z.string().optional(), // 40-60 word direct answer shown at the top
     faqs: z.array(z.object({ question: z.string(), answer: z.string() })).default([]),
     draft: z.boolean().default(false),
+    seoTitle: z.string().optional(), // full <title>; default is "Yitzy Hammer | <title>"
+    metaDescription: z.string().optional(), // full meta description; default is "יצי המר: <description>"
+    bodyHeader: z.boolean().default(false), // markdown carries its own H1 + byline
+    license: z.string().url().optional(),
+    creditText: z.string().optional(),
   }),
 });
 

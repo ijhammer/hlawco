@@ -20,10 +20,11 @@ export const SAME_AS = [
 export const ORG = {
   '@type': 'LegalService',
   '@id': `${SITE}/#organization`,
-  name: 'Yitzy Hammer',
+  name: 'Hammer & Co.',
   legalName: 'Hammer & Co. Law Offices',
-  alternateName: ['Hammer & Co.', 'Hammer & Co. Law Offices', 'Yitzy Hammer Law Offices'],
+  alternateName: ['Yitzy Hammer', 'Hammer & Co. Law Offices', 'Yitzy Hammer Law Offices', 'המר ושות׳'],
   url: `${SITE}/`,
+  founder: { '@id': `${SITE}/#person` },
   sameAs: ['https://www.linkedin.com/company/hlawco'],
 };
 
@@ -33,8 +34,19 @@ export const PERSON = {
   name: 'Yitzy Hammer',
   alternateName: ['יצי המר', 'עו"ד יצי המר'],
   url: `${SITE}/`,
+  email: 'yitzy@hlawco.com',
   jobTitle: 'Emerging Technology Lawyer',
-  worksFor: { '@id': `${SITE}/#organization` },
+  worksFor: [
+    { '@id': `${SITE}/#organization` },
+    { '@type': 'LegalService', name: 'DLT Law', url: 'https://dltlaw.io' },
+  ],
+  knowsAbout: [
+    'AI governance',
+    'AI usage policy',
+    'EU AI Act',
+    'Israel Privacy Protection Law Amendment 13',
+    'Israel Privacy Protection Law Amendment 15 (draft)',
+  ],
   sameAs: SAME_AS,
 };
 
