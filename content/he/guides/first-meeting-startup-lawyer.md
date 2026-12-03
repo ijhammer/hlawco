@@ -6,7 +6,7 @@ publishedAt: 2026-12-02
 updatedAt: 2026-12-02
 lang: "he"
 # englishCanonicalUrl: "https://byndthecode.substack.com/p/<english-post-slug>"
-draft: true
+draft: false
 faqs:
   - question: "מתי כדאי לפנות לעורך דין בפעם הראשונה?"
     answer: "עדיף לפני שמתחילים לעבוד עם שותפים, לפני גיוס הכסף הראשון ולפני חתימה על הסכם משמעותי. תיקון של מבנה שגוי בדיעבד בדרך כלל יקר יותר מבנייה נכונה מההתחלה."

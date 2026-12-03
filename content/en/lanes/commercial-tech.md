@@ -9,6 +9,9 @@ updatedAt: 2026-12-03
 related:
   - label: "AI Governance & Fractional GC"
     href: "/ai-governance"
+  - label: "How to prepare for a first meeting with a startup lawyer (Hebrew guide)"
+    href: "/he/guides/first-meeting-startup-lawyer"
+    lang: "he"
   - label: "FinTech, Web3 & Financial Regulation Experience"
     href: "/fintech-regulation"
 faqs:
@@ -67,6 +70,6 @@ In a round, the work is the term sheet, the investment agreement, updated articl
 
 ## How do I get started?
 
-Email me at [yitzy@hlawco.com](mailto:yitzy@hlawco.com) with a short description of the company and what you need.
+Email me at [yitzy@hlawco.com](mailto:yitzy@hlawco.com) with a short description of the company and what you need. If you are preparing for a first meeting, my Hebrew guide on [preparing for a first meeting with a startup lawyer](/he/guides/first-meeting-startup-lawyer) has a short checklist.
 
 For blockchain and financial regulatory matters I also work through [DLT LAW](https://dltlaw.io), where I am a Founding Partner. For regular updates on AI, crypto and emerging tech, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).
