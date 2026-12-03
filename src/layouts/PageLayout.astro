@@ -21,7 +21,7 @@ const year = new Date().getFullYear();
 <link rel="canonical" href={canonical}>
 {!IS_PROD && <meta name="robots" content="noindex, nofollow">}
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Hammer & Co.">
+<meta property="og:site_name" content="Yitzy Hammer">
 <meta property="og:title" content={title}>
 <meta property="og:description" content={description}>
 <meta property="og:url" content={canonical}>
@@ -90,6 +90,8 @@ main { padding-top: 72px; }
   .nav { padding: 0 1.5rem; }
   .nav-links { display: none; }
   .nav-burger { display: block; }
+  .nav-logo { white-space: nowrap; font-size: 1.1rem; }
+  .nav-degen { white-space: nowrap; padding: 0.55rem 1rem; }
   .nav-degen { margin-left: auto; }
   .nav.open { background: var(--white); }
   .nav.open .nav-links {
@@ -105,7 +107,7 @@ main { padding-top: 72px; }
 </head>
 <body>
 <nav class="nav" id="nav">
-  <a href="/" class="nav-logo">Hammer&amp;Co.</a>
+  <a href="/" class="nav-logo">Yitzy Hammer</a>
   <ul class="nav-links">
     <li><a href="/">Home</a></li>
     <li><a href="/about.html">About</a></li>
@@ -120,7 +122,7 @@ main { padding-top: 72px; }
 <footer class="footer">
   <div class="footer-inner">
     <div>
-      <span class="footer-logo">Hammer&amp;Co.</span>
+      <span class="footer-logo">Yitzy Hammer</span>
       <p>Personal legal advisory for founders and entrepreneurs across hi-tech and emerging technology.</p>
     </div>
     <div class="footer-links">
@@ -139,7 +141,7 @@ main { padding-top: 72px; }
     <a href="https://dltlaw.io" target="_blank" rel="noopener">DLT LAW ↗</a>
     <a href="https://beyondthecode.fm" target="_blank" rel="noopener">Beyond the Code Podcast ↗</a>
   </div>
-  <div class="footer-bottom">© {year} Hammer &amp; Co. Law Offices. This page is general information, not legal advice.</div>
+  <div class="footer-bottom">© {year} Yitzy Hammer. Legal services through Hammer &amp; Co. Law Offices. This page is general information, not legal advice.</div>
 </footer>
 <script>
   const n = document.getElementById('nav'), b = document.getElementById('navBurger');

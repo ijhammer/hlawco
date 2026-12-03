@@ -1,6 +1,6 @@
 ---
-title: "AI Governance & Fractional GC for Founders and SMBs | Yitzy Hammer"
-description: "AI governance and fractional general counsel in Israel: AI use policies, vendor reviews, EU AI Act readiness and hands-on legal support for founders and SMBs."
+title: "Yitzy Hammer | AI Governance & Fractional GC"
+description: "Yitzy Hammer, AI governance lawyer and fractional GC in Israel: AI use policies, vendor reviews, EU AI Act readiness and legal support for founders and SMBs."
 slug: "ai-governance"
 h1: "AI Governance & Fractional GC"
 serviceType: "AI governance and fractional general counsel"

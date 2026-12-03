@@ -20,7 +20,9 @@ export const SAME_AS = [
 export const ORG = {
   '@type': 'LegalService',
   '@id': `${SITE}/#organization`,
-  name: 'Hammer & Co.',
+  name: 'Yitzy Hammer',
+  legalName: 'Hammer & Co. Law Offices',
+  alternateName: ['Hammer & Co.', 'Hammer & Co. Law Offices', 'Yitzy Hammer Law Offices'],
   url: `${SITE}/`,
   sameAs: ['https://www.linkedin.com/company/hlawco'],
 };
@@ -29,7 +31,7 @@ export const PERSON = {
   '@type': 'Person',
   '@id': `${SITE}/#person`,
   name: 'Yitzy Hammer',
-  alternateName: 'יצי המר',
+  alternateName: ['יצי המר', 'עו"ד יצי המר'],
   url: `${SITE}/`,
   jobTitle: 'Emerging Technology Lawyer',
   worksFor: { '@id': `${SITE}/#organization` },

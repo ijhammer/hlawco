@@ -1,6 +1,6 @@
 ---
-title: "FinTech, Web3 & Financial Regulation Experience | Yitzy Hammer"
-description: "Experience advising fintech, payments, crypto and Web3 companies on Israeli and international financial regulation: licensing, securities, AML and MiCA."
+title: "Yitzy Hammer | FinTech, Web3 & Financial Regulation"
+description: "Yitzy Hammer advises fintech, payments, crypto and Web3 companies on Israeli and international financial regulation: licensing, securities, AML and MiCA."
 slug: "fintech-regulation"
 h1: "FinTech, Web3 & Financial Regulation Experience"
 serviceType: "FinTech and financial regulatory advice"

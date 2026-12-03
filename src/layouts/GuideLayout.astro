@@ -30,7 +30,7 @@ const year = new Date().getFullYear();
 <meta property="og:description" content={description}>
 <meta property="og:url" content={canonical}>
 <meta property="og:locale" content="he_IL">
-<meta property="og:site_name" content="Hammer & Co.">
+<meta property="og:site_name" content="Yitzy Hammer">
 <meta property="og:image" content={`${SITE}/images/yitzy-profile.jpg`}>
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@ijhammer">
@@ -83,6 +83,7 @@ main { padding-top: 72px; min-height: 70vh; }
 
 @media (max-width: 900px) {
   .nav { padding: 0 1.25rem; }
+  .nav-logo { white-space: nowrap; font-size: 1.1rem; }
   .nav-links li.hide-sm { display: none; }
   .nav-links { gap: 1.2rem; }
   .footer { padding: 3rem 1.5rem 2rem; }
@@ -91,7 +92,7 @@ main { padding-top: 72px; min-height: 70vh; }
 </head>
 <body>
 <nav class="nav">
-  <a href="/" class="nav-logo">Hammer&amp;Co.</a>
+  <a href="/" class="nav-logo">Yitzy Hammer</a>
   <ul class="nav-links">
     <li class="hide-sm"><a href="/">בית</a></li>
     <li class="hide-sm"><a href="/about.html">אודות</a></li>
@@ -104,7 +105,7 @@ main { padding-top: 72px; min-height: 70vh; }
 <footer class="footer">
   <div class="footer-inner">
     <div>
-      <span class="footer-logo">Hammer&amp;Co.</span>
+      <span class="footer-logo">Yitzy Hammer</span>
       <p>ייעוץ משפטי אישי ליזמים ולמייסדים בהייטק ובטכנולוגיות מתקדמות, כולל בלוקצ'יין, קריפטו ובינה מלאכותית.</p>
     </div>
     <div class="footer-links">
@@ -119,7 +120,7 @@ main { padding-top: 72px; min-height: 70vh; }
     <a href="https://dltlaw.io" target="_blank" rel="noopener" lang="en">DLT LAW ↗</a>
     <a href="https://beyondthecode.fm" target="_blank" rel="noopener" lang="en">Beyond the Code Podcast ↗</a>
   </div>
-  <div class="footer-bottom">© {year} Hammer &amp; Co. Law Offices. המידע באתר אינו מהווה ייעוץ משפטי.</div>
+  <div class="footer-bottom">© {year} <bdi>Yitzy Hammer</bdi> · <bdi>Hammer &amp; Co. Law Offices</bdi>. המידע באתר אינו מהווה ייעוץ משפטי.</div>
 </footer>
 </body>
 </html>

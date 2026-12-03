@@ -4,8 +4,8 @@ import { SITE, PERSON, publishedGuides, guideUrl, heDate, lastMod } from '../../
 
 const guides = await publishedGuides();
 const canonical = `${SITE}/he/guides`;
-const title = 'מדריכים משפטיים בעברית | יצי המר – Hammer & Co.';
-const description = 'מדריכים בעברית על קריפטו, בלוקצ\'יין, בינה מלאכותית ומשפט טכנולוגי ליזמים ולמייסדים, מאת עו"ד יצי המר.';
+const title = 'Yitzy Hammer | מדריכים משפטיים בעברית מאת עו"ד יצי המר';
+const description = 'יצי המר: מדריכים בעברית על קריפטו, בלוקצ\'יין, בינה מלאכותית ומשפט טכנולוגי ליזמים ולמייסדים, מאת עו"ד יצי המר.';
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -30,7 +30,7 @@ const jsonLd = {
 ---
 <GuideLayout title={title} description={description} canonical={canonical} jsonLd={jsonLd}>
   <header class="wrap hero">
-    <p class="eyebrow"><bdi dir="ltr">Hammer &amp; Co.</bdi> · מדריכים</p>
+    <p class="eyebrow"><bdi dir="ltr">Yitzy Hammer</bdi> · מדריכים</p>
     <h1>מדריכים בעברית</h1>
     <p class="lede">{description}</p>
   </header>

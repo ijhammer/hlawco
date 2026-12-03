@@ -1,6 +1,6 @@
 ---
-title: "High-Tech & Commercial Counsel for Israeli Startups | Yitzy Hammer"
-description: "Commercial and corporate counsel for Israeli tech companies: founder agreements, SaaS and customer contracts, IP assignment, option plans, financing and M&A."
+title: "Yitzy Hammer | High-Tech & Commercial Counsel"
+description: "Yitzy Hammer, high-tech and commercial counsel in Israel: founder agreements, SaaS and customer contracts, IP assignment, option plans, financing and M&A."
 slug: "commercial-tech"
 h1: "High-Tech & Commercial Counsel"
 serviceType: "High-tech corporate and commercial legal services"
