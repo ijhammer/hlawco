@@ -20,7 +20,7 @@ faqs:
   - question: "Who is a fractional GC for?"
     answer: "Companies that need legal judgment every week but not a full-time lawyer: startups from seed to growth stage, SMBs, companies between general counsel hires, and in-house teams that need extra senior capacity for a period."
   - question: "How is a fractional GC priced?"
-    answer: "It depends on the lawyer. Yitzy Hammer does not bill by the hour. Each engagement is scoped from scratch, starting with a conversation about the business, what is coming up and where the legal risk sits, and the scope is agreed before work begins."
+    answer: "It depends on the lawyer. Yitzy Hammer does not bill by the hour. Each engagement is scoped from scratch, starting with a conversation about the business, what is coming up and where the legal risk sits, and the scope is agreed before work begins, usually as a fixed-fee project or a monthly global retainer."
   - question: "Is a fractional GC a replacement for specialist outside counsel?"
     answer: "No. A fractional GC handles the steady flow of legal work and knows when a matter needs a specialist, such as litigation, tax or a regulatory licence. Part of the role is scoping that work and managing outside counsel so it stays focused and on budget."
   - question: "When should a company hire a full-time general counsel instead?"
@@ -73,7 +73,7 @@ In practice the three work together. A fractional GC handles the day-to-day and 
 
 I have advised founders since 2013. I work as a fractional GC with Israeli founders and SMBs, and I also take on defined projects, such as an AI policy package or an EU AI Act readiness review.
 
-**I don't believe in hourly billing.** It rewards time spent rather than problems solved, and it makes clients think twice before picking up the phone, which is exactly when a lawyer is most useful. Instead, I scope every engagement from scratch. We start with a conversation about the business, what is coming up over the next months and where the legal risk sits, and we agree the scope before any work begins.
+**I don't believe in hourly billing.** It rewards time spent rather than problems solved, and it makes clients think twice before picking up the phone, which is exactly when a lawyer is most useful. Instead, I scope every engagement from scratch. We start with a conversation about the business, what is coming up over the next months and where the legal risk sits, and we agree the scope before any work begins. Depending on the work, that is usually a fixed-fee project or a monthly global retainer.
 
 ## How do I get started?
 

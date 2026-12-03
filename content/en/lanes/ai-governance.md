@@ -27,7 +27,7 @@ faqs:
   - question: "Which AI governance framework should a company follow?"
     answer: "Most companies do best with one backbone framework, usually the NIST AI Risk Management Framework or ISO/IEC 42001, and then map specific legal duties onto it, such as the EU AI Act and privacy law. NIST is free and flexible; ISO/IEC 42001 is certifiable, which some enterprise customers ask for."
   - question: "Does Israel have an AI law?"
-    answer: "Not a dedicated one. Israel's policy, set by the Ministry of Innovation, Science and Technology, favours sector-specific and risk-based regulation over a single AI statute. In practice the Protection of Privacy Law, the Privacy Protection Authority's guidance on AI, and sector regulators set the rules for AI projects in Israel."
+    answer: "Not a dedicated one. Israel's December 2023 AI policy, issued by the Ministry of Innovation, Science and Technology with the Ministry of Justice, favours sector-specific and risk-based regulation over a single AI statute. In practice the Protection of Privacy Law, the Privacy Protection Authority's draft guidance on AI, and sector regulators set the rules for AI projects in Israel."
 ---
 
 ## What does AI governance mean for a company that uses or builds AI?
@@ -62,7 +62,7 @@ The Act sorts AI systems by risk. Some practices are prohibited, high-risk syste
 
 After the Digital Omnibus on AI, Regulation (EU) 2026/1744, the main dates are:
 
-- prohibited practices and the duty to support AI literacy, since February 2025;
+- prohibited practices and AI literacy, since February 2025;
 - rules for general-purpose AI models, since August 2025;
 - transparency duties, such as telling people they are dealing with AI and marking AI-generated content, from August 2026;
 - new bans on AI that generates non-consensual intimate images or child sexual abuse material, from 2 December 2026;
@@ -78,9 +78,9 @@ The EU AI Act is law. Most other frameworks are voluntary, but customers, invest
 - **NIST AI Risk Management Framework (AI RMF 1.0).** Published by the US National Institute of Standards and Technology in January 2023, with a Generative AI Profile added in July 2024. It is free, voluntary and organised around four functions: Govern, Map, Measure and Manage. US enterprise customers often use it as their reference point.
 - **ISO/IEC 42001:2023.** The international standard for an AI management system. Unlike NIST, it is certifiable, and it is built like ISO/IEC 27001, so a company that already holds 27001 can extend its existing system rather than start over.
 - **OECD AI Principles.** First adopted in 2019 and updated in 2024. Israel, as an OECD member, adheres to them, and Israeli government AI policy draws on them.
-- **Council of Europe Framework Convention on AI.** The first binding international treaty on AI and human rights, opened for signature in September 2024. Israel was among its first signatories.
-- **Israel.** There is no dedicated AI statute. The Ministry of Innovation, Science and Technology's AI policy favours sector-specific, risk-based regulation and soft tools. The Privacy Protection Authority has published draft guidance on applying privacy law to AI systems and recommendations on the use of AI agents, and sector regulators apply their own rules.
-- **United States.** There is no federal AI statute. Rules come from the states and cities, such as Colorado's law on high-risk AI systems and New York City's Local Law 144, which requires bias audits for automated hiring tools, and from the Federal Trade Commission, which acts against unfair or deceptive AI claims and practices.
+- **Council of Europe Framework Convention on AI.** The first binding international treaty on AI and human rights, opened for signature in September 2024. Israel was among its first signatories. Israel has signed but not ratified it, and it is not yet in force.
+- **Israel.** There is no dedicated AI statute. Israel's December 2023 AI policy, issued by the Ministry of Innovation, Science and Technology with the Ministry of Justice, favours sector-specific, risk-based regulation and soft tools. The Privacy Protection Authority has published draft guidance on applying privacy law to AI systems and recommendations on the use of AI agents, and sector regulators apply their own rules.
+- **United States.** There is no comprehensive federal AI statute. Rules come from the states and cities, such as Colorado's law on automated decision-making in consequential decisions (SB 26-189, which replaced the 2024 Colorado AI Act and applies from 1 January 2027) and New York City's Local Law 144, which requires bias audits for automated hiring tools, and from the Federal Trade Commission, which acts against unfair or deceptive AI claims and practices.
 
 In practice I suggest picking one backbone, usually NIST AI RMF or ISO/IEC 42001, and mapping the legal duties that apply to you, such as the EU AI Act and privacy law, onto it. That gives you one program to run instead of a separate checklist for every framework.
 
