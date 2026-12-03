@@ -49,7 +49,7 @@ The Act sorts AI systems by risk. Some practices are prohibited, high-risk syste
 
 ## How does Israeli privacy law affect AI projects?
 
-Israel's Protection of Privacy Law applies to personal data whether or not AI is involved. Amendment 13 significantly strengthened the regulator's enforcement powers, and the draft Amendment 15, published for comment on 30 November 2026, would add GDPR-style tools such as legitimate interest and privacy impact assessments. For AI projects the key questions are purpose and permission: was the data collected for a purpose that covers training or running the model, and do your notices and agreements say so?
+Israel's Protection of Privacy Law applies to personal data whether or not AI is involved. Amendment 13 significantly strengthened the regulator's enforcement powers, and the draft Amendment 15, [published for comment on 30 November 2026](https://tazkirim.gov.il/s/legislativeworkactivity/a13Wn00000F3WSZIA3/), would add GDPR-style tools such as legitimate interest and privacy impact assessments. For AI projects the key questions are purpose and permission: was the data collected for a purpose that covers training or running the model, and do your notices and agreements say so?
 
 See the [Data Privacy](/data-privacy) page for Israel, the GDPR and US state laws, and the Hebrew guide on [Amendments 13 and 15 and artificial intelligence](/he/guides/amendment-13-ai) for the detail.
 
@@ -78,6 +78,6 @@ The value is continuity. One lawyer who already knows the product, the cap table
 
 ## How does working with Yitzy Hammer work?
 
-I have advised founders since 2013 and have spoken on generative AI governance and IP since the early days of the current wave of tools. An engagement can be an ongoing fractional GC arrangement or a defined project, such as an AI policy package or EU AI Act readiness review.
+I have advised founders since 2013, and I work with companies on generative AI governance and IP. An engagement can be an ongoing fractional GC arrangement or a defined project, such as an AI policy package or EU AI Act readiness review.
 
-For blockchain and financial regulatory mandates, I also work through [DLT LAW](https://dltlaw.io), where I am a Founding Partner. For ongoing updates on AI, crypto and emerging tech, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).
+For blockchain and financial regulatory mandates, I also work through [DLT LAW](https://dltlaw.io), where I am a Partner. For ongoing updates on AI, crypto and emerging tech, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).

@@ -46,7 +46,7 @@ So an Israeli company selling an AI-powered product to European customers, or wh
 
 The Act sorts AI into four broad levels:
 
-- **Prohibited practices**: uses considered unacceptable, such as social scoring, manipulative techniques that cause significant harm, untargeted scraping of facial images to build recognition databases, and emotion recognition in workplaces and schools, subject to narrow exceptions.
+- **Prohibited practices**: uses considered unacceptable, such as social scoring, manipulative techniques that cause significant harm, untargeted scraping of facial images to build recognition databases, and emotion recognition in workplaces and schools, subject to narrow exceptions. From 2 December 2026 the list also covers AI systems that generate non-consensual intimate images of identifiable people or child sexual abuse material.
 - **High-risk systems**: AI used in areas listed in the Act, such as employment and recruitment, education, access to essential private and public services including creditworthiness assessment, critical infrastructure, biometrics, law enforcement, migration and the administration of justice, as well as AI that is a safety component of regulated products.
 - **Transparency obligations**: for example, people must be told when they are interacting with a chatbot, and AI-generated or manipulated content such as deepfakes must be disclosed or marked.
 - **Minimal risk**: most other AI, such as spam filters or recommendation features, with no specific obligations beyond general law.
@@ -59,7 +59,7 @@ Providers of high-risk systems carry the heaviest load: a risk management system
 
 Deployers of high-risk systems must use them according to the instructions, assign competent human oversight, monitor operation, keep logs, inform affected people in certain cases, and in some cases carry out a fundamental rights impact assessment.
 
-All providers and deployers, not only high-risk ones, must also take measures to ensure a sufficient level of **AI literacy** among staff who deal with AI systems.
+All providers and deployers, not only high-risk ones, must also take measures to support the development of **AI literacy** among their staff and others who use AI systems on their behalf. Since the Digital Omnibus took effect on 27 July 2026, [Article 4](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4) says expressly that it does not require any specific level of AI literacy. In practice, keep a record of training that fits each role.
 
 ## When do the obligations apply?
 
@@ -68,6 +68,7 @@ The Act applies in stages. The EU Digital Omnibus on AI, Regulation (EU) 2026/17
 - **2 February 2025**: prohibited practices and AI literacy duties. Already in force.
 - **2 August 2025**: rules for general-purpose AI models, governance and penalties. Already in force.
 - **2 August 2026**: transparency duties and the other remaining provisions not covered by the later dates.
+- **2 December 2026**: new prohibitions added by the Digital Omnibus on AI systems that generate non-consensual intimate content or child sexual abuse material (Article 113(a)), and the end of the grace period for marking AI-generated content for generative AI systems already on the market before 2 August 2026 (Article 111(4)).
 - **2 December 2027**: high-risk AI systems in the areas listed in Annex III, such as employment, education, credit scoring and access to essential services. This was originally 2 August 2026.
 - **2 August 2028**: high-risk AI that is a safety component of products regulated under Annex I, such as machinery or medical devices. This was originally 2 August 2027.
 
@@ -89,4 +90,4 @@ They overlap but do different jobs. The AI Act governs the AI system itself, whi
 4. **Close the gaps**: for most companies this means transparency notices, AI literacy training and an internal AI policy. For high-risk systems it means a fuller compliance program.
 5. **Contracts**: make sure agreements with AI vendors and customers allocate AI Act responsibilities clearly.
 
-I help companies run this process as part of their [AI governance](/ai-governance). To discuss your systems, email [yitzy@hlawco.com](mailto:yitzy@hlawco.com). For regular updates, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/). For blockchain and financial regulatory matters, see [DLT LAW](https://dltlaw.io), where I am a Founding Partner.
+I help companies run this process as part of their [AI governance](/ai-governance). To discuss your systems, email [yitzy@hlawco.com](mailto:yitzy@hlawco.com). For regular updates, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/). For blockchain and financial regulatory matters, see [DLT LAW](https://dltlaw.io), where I am a Partner.

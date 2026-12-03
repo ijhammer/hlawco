@@ -18,7 +18,7 @@ faqs:
   - question: "What legal documents does an early-stage startup need first?"
     answer: "Typically a founders' or shareholders' agreement with vesting, IP assignment from every founder, employee and contractor agreements with confidentiality and invention clauses, and clear customer terms. Getting these right early is far cheaper than fixing them during a financing round or exit."
   - question: "Who owns code written by an employee in Israel?"
-    answer: "Under the Israeli Patents Law, inventions made by an employee as a result of their work generally belong to the employer, but the employee may be entitled to compensation for service inventions. Well-drafted Israeli employment agreements address ownership and include a waiver of that compensation right."
+    answer: "Under the Israeli Patents Law, inventions made by an employee as a result of their work generally belong to the employer, but the employee may be entitled to compensation for service inventions. Well-drafted Israeli employment agreements address ownership and include a waiver of that compensation right. For copyright, which covers software code, the Israeli Copyright Law, 5768-2007 gives the employer ownership of works an employee creates in the course of employment (Section 34), while an independent contractor keeps ownership of a commissioned work unless agreed otherwise (Section 35), so contractor agreements should assign IP in writing."
   - question: "What is a Section 102 option plan?"
     answer: "Section 102 of the Israeli Income Tax Ordinance gives Israeli employees favourable tax treatment on equity awards, most commonly through the capital gains route with a trustee and a minimum holding period. Contractors and controlling shareholders are generally granted options under Section 3(i) instead."
   - question: "Do I need a lawyer to review a SaaS or customer agreement?"
@@ -72,4 +72,4 @@ In a round, the work is the term sheet, the investment agreement, updated articl
 
 Email me at [yitzy@hlawco.com](mailto:yitzy@hlawco.com) with a short description of the company and what you need. If you are preparing for a first meeting, my Hebrew guide on [preparing for a first meeting with a startup lawyer](/he/guides/first-meeting-startup-lawyer) has a short checklist.
 
-For blockchain and financial regulatory matters I also work through [DLT LAW](https://dltlaw.io), where I am a Founding Partner. For regular updates on AI, crypto and emerging tech, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).
+For blockchain and financial regulatory matters I also work through [DLT LAW](https://dltlaw.io), where I am a Partner. For regular updates on AI, crypto and emerging tech, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).

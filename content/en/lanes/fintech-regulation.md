@@ -4,7 +4,7 @@ description: "Yitzy Hammer advises fintech, payments, crypto and Web3 companies 
 slug: "fintech-regulation"
 h1: "FinTech, Web3 & Financial Regulation Experience"
 serviceType: "FinTech and financial regulatory advice"
-answer: "Yitzy Hammer has advised fintech, crypto and Web3 companies for years, as a Founding Partner at DLT LAW and in his own practice. That experience now helps founders building payments, lending, digital asset and other financial products understand their licensing, securities and anti-money laundering exposure before they launch, in Israel and abroad."
+answer: "Yitzy Hammer has advised fintech, crypto and Web3 companies for years, as a Partner at DLT LAW and in his own practice. That experience now helps founders building payments, lending, digital asset and other financial products understand their licensing, securities and anti-money laundering exposure before they launch, in Israel and abroad."
 updatedAt: 2026-12-03
 related:
   - label: "AI Governance"
@@ -26,7 +26,7 @@ faqs:
 
 ## What is this experience based on?
 
-I have worked in blockchain and crypto law since the early days of the industry, and I am a Founding Partner, together with Yarden Noy, at [DLT LAW](https://dltlaw.io), a blockchain legal and regulatory advisory firm. Along the way I have spoken at conferences including EthCC and the LA Blockchain Summit, and hosted more than 110 episodes of the Beyond the Code podcast with founders, regulators and policymakers, including SEC Commissioner Hester Peirce.
+I have worked in blockchain and crypto law since the early days of the industry, and I am a Partner at [DLT LAW](https://dltlaw.io), a blockchain legal and regulatory advisory firm. Along the way I have spoken at conferences including EthCC and the LA Blockchain Summit, and hosted more than 100 episodes of the Beyond the Code podcast with founders, regulators and policymakers, including SEC Commissioner Hester Peirce.
 
 That background is useful well beyond crypto. Many fintech and AI products now touch payments, lending, investment or digital assets, and the regulatory questions look similar.
 

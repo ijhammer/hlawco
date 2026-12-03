@@ -5,9 +5,9 @@ export async function GET() {
   const lanes = await lanePages();
   const body = `# Yitzy Hammer (hlawco.com)
 
-> Yitzy Hammer is an Israeli emerging tech lawyer and fractional GC, advising founders and SMBs since 2013 on AI governance, high-tech and commercial work, and FinTech and Web3 financial regulation. He practices through Hammer & Co. Law Offices (${SITE}), is a Founding Partner at DLT Law (https://dltlaw.io), and hosts the Beyond the Code podcast (https://beyondthecode.fm) and newsletter (https://byndthecode.substack.com/).
+> Yitzy Hammer is an Israeli emerging tech lawyer and fractional GC, advising founders and SMBs since 2013 on AI governance, high-tech and commercial work, and FinTech and Web3 financial regulation. He practices through Hammer & Co. Law Offices (${SITE}), is a Partner at DLT Law (https://dltlaw.io), and hosts the Beyond the Code podcast (https://beyondthecode.fm) and newsletter (https://byndthecode.substack.com/).
 
-> עו"ד יצי המר הוא עורך דין לטכנולוגיות מתקדמות, המלווה יזמים ומייסדים בהייטק, בלוקצ'יין, קריפטו ובינה מלאכותית מאז 2013. הוא עומד בראש Hammer & Co. (${SITE}), שותף מייסד במשרד DLT Law (https://dltlaw.io), ומגיש את הפודקאסט והניוזלטר Beyond the Code (https://byndthecode.substack.com/).
+> עו"ד יצי המר הוא עורך דין לטכנולוגיות מתקדמות, המלווה יזמים ומייסדים בהייטק, בלוקצ'יין, קריפטו ובינה מלאכותית מאז 2013. הוא עומד בראש Hammer & Co. (${SITE}), שותף ב-DLT Law (https://dltlaw.io), ומגיש את הפודקאסט והניוזלטר Beyond the Code (https://byndthecode.substack.com/).
 
 ## Key pages
 - [Home](${SITE}/): overview of services

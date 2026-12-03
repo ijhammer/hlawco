@@ -27,7 +27,7 @@ creditText: "Yitzy Hammer, Beyond the Code (byndthecode.substack.com) and hlawco
 
 היא בנויה לאופן שבו משתמשים ב-AI בפועל בדצמבר 2026, וזה הרבה יותר מלהקליד בצ'אטבוט. רוב מדיניות ה-AI הסטנדרטיות מכסות רק את השאלה "מה מותר להדביק ב-ChatGPT". התבנית הזו מכסה גם סוכני AI, קונקטורים (כולל שרתי MCP), סוכני דפדפן וסוכני שימוש במחשב, בוטים לתיעוד פגישות, פיצ'רים של AI שמופיעים בתוך תוכנות שאתם כבר משתמשים בהן, וההבדל בין חבילות צרכניות, צוותיות, ארגוניות וחבילות API.
 
-היא מותאמת לחוק הגנת הפרטיות הישראלי כפי שתוקן בתיקון 13 (כן, אני יודע: תזכיר החוק פורסם ב-30 בנובמבר 2026, אבל עד שיתקבל, תיקון 13 הוא הדין), ל-GDPR ולחוק ה-AI האירופי (EU AI Act) כפי שתוקן ב-Digital Omnibus on AI (תקנה (EU) 2026/1744), וכוללת ניסוח אופציונלי למשרדי שירותים מקצועיים עם חובות סודיות. יש הערת ניסוח על תיקון 15 בסעיף 11.2.
+היא מותאמת לחוק הגנת הפרטיות הישראלי כפי שתוקן בתיקון 13 (כן, אני יודע: תזכיר תיקון 15 פורסם ב-30 בנובמבר 2026, אבל עד שיתקבל, תיקון 13 הוא הדין), ל-GDPR ולחוק ה-AI האירופי (EU AI Act) כפי שתוקן ב-Digital Omnibus on AI (תקנה (EU) 2026/1744), וכוללת ניסוח אופציונלי למשרדי שירותים מקצועיים עם חובות סודיות. יש הערת ניסוח על תיקון 15 בסעיף 11.2.
 
 את ההיגיון מאחורי המבנה תמצאו בפוסט המלווה: [איך מקימים ממשל AI בארגון: המדריך המעודכן לדצמבר 2026](/he/guides/ai-governance-2026). ואם אתם משרד עורכי דין אמריקאי שמחפש תבניות עם פוקוס על ארה״ב, החברים שלי ב-Falcon Rappaport & Berkman פרסמו [סט מעולה בנחלת הכלל ב-GitHub](https://github.com/frblaw/ai-policy-templates). שווה להציץ.
 
@@ -49,7 +49,7 @@ creditText: "Yitzy Hammer, Beyond the Code (byndthecode.substack.com) and hlawco
 6. לבקש מעורך דין בתחום השיפוט שלכם לעבור על זה לפני שמאמצים. דיני עבודה, פרטיות וכללי התנהגות מקצועית שונים ממקום למקום, ומדיניות שאי אפשר לאכוף לפי דיני העבודה המקומיים לא עוזרת לכם.  
 7. להדריך אנשים לפי המדיניות, ואז לשמור רישום של מי הודרך ומתי.
 
-**רישיון:** התבנית מוגשת ברישיון [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.he). מותר להעתיק, להתאים ולשתף בתנאי שמציינים את המקור: "מבוסס על תבנית מדיניות שימוש ב-AI (מהדורת דצמבר 2026\) מאת יצי המר (Yitzy Hammer), Beyond the Code (<span dir="ltr">byndthecode.substack.com</span>) ו-<span dir="ltr">hlawco.com</span>." בשימוש בגרסה האנגלית: <span dir="ltr" lang="en">"Adapted from the AI Usage Policy Template (December 2026 Edition) by Yitzy Hammer, Beyond the Code (byndthecode.substack.com) and hlawco.com."</span>
+**רישיון:** התבנית מוגשת ברישיון [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (באנגלית). מותר להעתיק, להתאים ולשתף בתנאי שמציינים את המקור: "מבוסס על תבנית מדיניות שימוש ב-AI (מהדורת דצמבר 2026\) מאת יצי המר (Yitzy Hammer), Beyond the Code (<span dir="ltr">byndthecode.substack.com</span>) ו-<span dir="ltr">hlawco.com</span>." בשימוש בגרסה האנגלית: <span dir="ltr" lang="en">"Adapted from the AI Usage Policy Template (December 2026 Edition) by Yitzy Hammer, Beyond the Code (byndthecode.substack.com) and hlawco.com."</span>
 
 ## מה המדיניות הזו מכסה מעבר לכללים בסיסיים לצ'אטבוטים
 
