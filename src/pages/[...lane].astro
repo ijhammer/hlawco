@@ -45,7 +45,7 @@ const jsonLd = {
           dateModified: updated,
           author: { '@id': PERSON['@id'] },
           publisher: { '@id': ORG['@id'] },
-          image: `${SITE}/images/og-card.jpg`,
+          image: d.image ? { '@type': 'ImageObject', url: `${SITE}/images/guides/${d.image}.jpg`, width: 1200, height: 675 } : `${SITE}/images/og-card.jpg`,
         }
       : {
           '@type': 'Service',
@@ -71,7 +71,7 @@ const jsonLd = {
   ],
 };
 ---
-<PageLayout title={d.title} description={d.description} canonical={canonical} jsonLd={jsonLd} heUrl={d.heUrl}>
+<PageLayout title={d.title} description={d.description} canonical={canonical} jsonLd={jsonLd} heUrl={d.heUrl} ogImage={d.image && `${SITE}/images/guides/${d.image}.jpg`}>
   <article class="wrap">
     <p class="eyebrow">Yitzy Hammer · {d.kind === 'guide' ? 'Guide' : 'Practice area'}</p>
     <h1>{d.h1}</h1>
@@ -79,6 +79,7 @@ const jsonLd = {
       By <a href="/about.html" rel="author">Yitzy Hammer</a> ·
       Last updated <time datetime={updated}>{updatedLabel}</time>
     </p>
+    {d.image && <figure class="hero-img"><picture><source srcset={`/images/guides/${d.image}.webp`} type="image/webp"><img src={`/images/guides/${d.image}.jpg`} alt={d.imageAlt} width="1280" height="720" loading="eager" decoding="async" fetchpriority="high"></picture></figure>}
     <div class="answer">
       <p class="answer-label">The short answer</p>
       <p>{d.answer}</p>
@@ -120,6 +121,9 @@ const jsonLd = {
 h1 { margin-top: 1rem; font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 700; line-height: 1.08; letter-spacing: -0.03em; }
 .meta { margin-top: 1.2rem; font-size: .82rem; color: var(--gray); }
 .meta a { color: inherit; }
+.hero-img { margin: 2rem 0 0; }
+.hero-img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--border); border-radius: 6px; background: var(--off); }
+
 .answer { margin-top: 2rem; background: var(--off); border-radius: 20px; padding: 1.6rem 1.8rem; }
 .answer-label { font-size: .68rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--gray); margin-bottom: .6rem; }
 .answer p:last-child { font-size: 1.05rem; line-height: 1.75; }

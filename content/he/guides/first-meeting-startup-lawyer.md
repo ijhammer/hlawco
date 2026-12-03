@@ -3,6 +3,8 @@ title: "איך להתכונן לפגישה הראשונה עם עורך דין �
 description: "רשימת הכנה קצרה למייסדים: אילו מסמכים להביא, אילו שאלות לשאול, ואיך להפיק את המקסימום מהפגישה הראשונה."
 slug: "first-meeting-startup-lawyer"
 publishedAt: 2026-12-02
+image: "first-meeting-startup-lawyer"
+imageAlt: "איור בשחור לבן: שני יזמים צעירים ונלהבים מציגים דגם של טיל לעורך דין מחייך ליד שולחן עם תרשים עוגה, ולצידם שעון ישן וקליפות בננה על הרצפה."
 updatedAt: 2026-12-02
 lang: "he"
 # englishCanonicalUrl: "https://byndthecode.substack.com/p/<english-post-slug>"

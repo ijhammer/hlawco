@@ -22,6 +22,8 @@ const guides = defineCollection({
     seoTitle: z.string().optional(), // full <title>; default is "Yitzy Hammer | <title>"
     metaDescription: z.string().optional(), // full meta description; default is "יצי המר: <description>"
     bodyHeader: z.boolean().default(false), // markdown carries its own H1 + byline
+    image: z.string().optional(), // base name in public/images/guides (.webp + .jpg)
+    imageAlt: z.string().optional(),
     license: z.string().url().optional(),
     creditText: z.string().optional(),
   }),
@@ -45,6 +47,8 @@ const lanes = defineCollection({
     serviceType: z.string(),
     answer: z.string(),
     updatedAt: z.coerce.date(),
+    image: z.string().optional(), // base name in public/images/guides (.webp + .jpg)
+    imageAlt: z.string().optional(),
     faqs: z.array(z.object({ question: z.string(), answer: z.string() })).min(1),
     related: z.array(z.object({ label: z.string(), href: z.string(), lang: z.string().default('en') })).default([]),
   }),

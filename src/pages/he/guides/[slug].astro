@@ -49,6 +49,7 @@ const graph: object[] = [
     publisher: { '@id': ORG['@id'] },
     image: `${SITE}/images/yitzy-profile.jpg`,
     ...(d.englishCanonicalUrl && { translationOfWork: { '@type': 'Article', inLanguage: 'en', url: d.englishCanonicalUrl } }),
+  ...(d.image && { image: { '@type': 'ImageObject', url: `${SITE}/images/guides/${d.image}.jpg`, width: 1200, height: 675 } }),
     ...(d.license && { license: d.license }),
     ...(d.creditText && { creditText: d.creditText }),
   },
@@ -67,7 +68,7 @@ if (faqs.length) {
 const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
 ---
 <GuideLayout title={d.seoTitle ?? `Yitzy Hammer | ${d.title}`} description={d.metaDescription ?? `יצי המר: ${d.description}`} canonical={canonical}
-  ogType="article" englishUrl={d.englishCanonicalUrl} xDefault={d.englishCanonicalUrl?.startsWith(SITE) ? d.englishCanonicalUrl : undefined} jsonLd={jsonLd}>
+  ogType="article" englishUrl={d.englishCanonicalUrl} xDefault={d.englishCanonicalUrl?.startsWith(SITE) ? d.englishCanonicalUrl : undefined} ogImage={d.image && `${SITE}/images/guides/${d.image}.jpg`} jsonLd={jsonLd}>
   <article class="wrap">
     <nav class="crumbs"><a href="/he/guides">→ כל המדריכים</a></nav>
     {!d.bodyHeader && d.englishCanonicalUrl && (
@@ -84,6 +85,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
       {d.updatedAt && <> · עודכן לאחרונה <time datetime={updated.toISOString()}>{heDate(updated)}</time></>}
     </p>
     </>}
+    {d.image && <figure class="hero-img"><picture><source srcset={`/images/guides/${d.image}.webp`} type="image/webp"><img src={`/images/guides/${d.image}.jpg`} alt={d.imageAlt} width="1280" height="720" loading="eager" decoding="async" fetchpriority="high"></picture></figure>}
     {d.answer && (
       <div class="answer">
         <p class="answer-label">התשובה הקצרה</p>
@@ -123,6 +125,9 @@ h1 { margin-top: 1.6rem; font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 800; 
 .lede { margin-top: 1rem; font-size: 1.15rem; line-height: 1.8; color: var(--gray); }
 .meta { margin-top: 1.2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); font-size: .85rem; color: var(--gray); }
 .meta a { color: inherit; }
+.hero-img { margin: 2rem 0 0; }
+.hero-img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--border); border-radius: 6px; background: var(--off); }
+
 
 .answer { margin-top: 2rem; background: var(--off); border-radius: 20px; padding: 1.5rem 1.7rem; }
 .answer-label { font-size: .75rem; font-weight: 700; color: var(--gray); margin-bottom: .5rem; }

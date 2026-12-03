@@ -7,6 +7,8 @@ h1: "MiCA in Practice (Late 2026): What Israeli FinTech and Web3 Companies Actua
 serviceType: "EU crypto-asset regulation guidance"
 answer: "MiCA is now fully in force and the national transitional periods ended on 1 July 2026. An Israeli company that offers crypto-asset services or stablecoins to people in the EU needs an EU authorisation, a licensed EU partner, or a real exit from the EU market. Reverse solicitation is read very narrowly and rarely helps."
 publishedAt: 2026-12-03
+image: "mica-guide"
+imageAlt: "Editorial ink illustration: a man hauls a sack of coins toward a turnstile crowned with the EU stars, while an official points him to the gate."
 updatedAt: 2026-12-03
 heUrl: "https://www.hlawco.com/he/guides/mica-israeli-companies"
 related:

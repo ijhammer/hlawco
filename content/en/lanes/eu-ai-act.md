@@ -6,6 +6,8 @@ kind: "guide"
 h1: "The EU AI Act: A Guide for Israeli Companies"
 serviceType: "EU AI Act guidance"
 answer: "The EU AI Act regulates AI systems by risk level and applies to Israeli companies whose AI systems are placed on the EU market or whose outputs are used in the EU. Some practices are banned, high-risk systems carry heavy compliance duties, and many others mainly require transparency. The first step is an inventory of your AI systems and roles."
+image: "eu-ai-act"
+imageAlt: "Editorial ink illustration: a founder carries a box holding a glowing brain across a bridge toward robed judges who hold up a stepped pyramid, beneath an arch crowned with the EU stars."
 updatedAt: 2026-12-03
 related:
   - label: "AI Governance"
