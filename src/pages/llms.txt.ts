@@ -14,7 +14,8 @@ export async function GET() {
 - [About](${SITE}/about.html): bio (English and Hebrew)
 - [Podcast](${SITE}/podcast.html): Beyond the Code episodes
 - [Media](${SITE}/media.html): press and talks
-- [Hebrew guides / מדריכים בעברית](${SITE}/he/guides): index of all guides
+- [Guides and updates](${SITE}/guides): one page linking every English guide, practice area, Hebrew guide and the Beyond the Code Brief newsletter
+- [Hebrew guides / מדריכים בעברית](${SITE}/he/guides): index of all Hebrew guides
 
 ## Practice areas
 ${lanes.filter((l) => l.data.kind === 'practice').map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}

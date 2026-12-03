@@ -1,0 +1,134 @@
+---
+// /guides: one entry point for every English guide and practice-area page, the Hebrew guides and the newsletter.
+import PageLayout from '../layouts/PageLayout.astro';
+import { SITE, PERSON, ORG, lanePages, publishedGuides, guideUrl, lastMod } from '../site';
+
+const lanes = await lanePages();
+const enGuides = lanes.filter((l) => l.data.kind === 'guide');
+const practice = lanes.filter((l) => l.data.kind === 'practice');
+const heGuides = await publishedGuides();
+
+const canonical = `${SITE}/guides`;
+const title = 'Yitzy Hammer | Guides and Updates';
+const description =
+  'Yitzy Hammer guides and updates: practical notes on AI governance, the EU AI Act, data privacy, high-tech counsel and FinTech regulation, in English and Hebrew.';
+
+const fmt = (d: Date) => d.toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Jerusalem' });
+
+const items = [
+  ...enGuides.map((l) => ({ url: `${SITE}/${l.id}`, name: l.data.h1 })),
+  ...practice.map((l) => ({ url: `${SITE}/${l.id}`, name: l.data.h1 })),
+  ...heGuides.map((g) => ({ url: guideUrl(g.id), name: g.data.title })),
+];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      '@id': `${canonical}#page`,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: 'en',
+      isPartOf: { '@type': 'WebSite', name: 'Yitzy Hammer', url: `${SITE}/` },
+      author: { '@id': PERSON['@id'] },
+      publisher: { '@id': ORG['@id'] },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, url: it.url, name: it.name })),
+      },
+    },
+    PERSON,
+    ORG,
+  ],
+};
+---
+<PageLayout title={title} description={description} canonical={canonical} jsonLd={jsonLd}>
+  <header class="wrap hero">
+    <p class="eyebrow">Yitzy Hammer · Guides/Updates</p>
+    <h1>Guides and Updates</h1>
+    <p class="lede">Practical notes for founders and companies working with AI, data and emerging technology. Start here for every guide on the site, in English and Hebrew, plus the newsletter for what changed this week.</p>
+  </header>
+
+  <section class="wrap block">
+    <h2>Guides</h2>
+    <div class="grid">
+      {enGuides.map((l) => (
+        <a href={`/${l.id}`} class="card">
+          <h3>{l.data.h1}</h3>
+          <p>{l.data.answer}</p>
+          <span class="date">Updated {fmt(l.data.updatedAt)}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap block">
+    <h2>Practice areas</h2>
+    <div class="grid two">
+      {practice.map((l) => (
+        <a href={`/${l.id}`} class="card">
+          <h3>{l.data.h1}</h3>
+          <p>{l.data.answer}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap block">
+    <h2>Hebrew guides <span lang="he" dir="rtl">מדריכים בעברית</span></h2>
+    <div class="grid two">
+      {heGuides.map((g) => (
+        <a href={`/he/guides/${g.id}`} class="card he" lang="he" dir="rtl">
+          <h3>{g.data.title}</h3>
+          <p>{g.data.description}</p>
+          <span class="date">{fmt(lastMod(g))}</span>
+        </a>
+      ))}
+    </div>
+    <p class="more"><a href="/he/guides">All Hebrew guides →</a></p>
+  </section>
+
+  <section class="wrap block">
+    <h2>Updates</h2>
+    <div class="grid two">
+      <a href="https://byndthecode.substack.com/" target="_blank" rel="noopener" class="card dark">
+        <h3>Beyond the Code Brief ↗</h3>
+        <p>The newsletter: short updates on AI, privacy, crypto and emerging tech regulation, as things change.</p>
+      </a>
+      <a href="/podcast.html" class="card">
+        <h3>Beyond the Code Podcast</h3>
+        <p>Conversations with the founders, regulators and legal minds shaping crypto and emerging tech.</p>
+      </a>
+    </div>
+  </section>
+</PageLayout>
+
+<style>
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 2rem; }
+.hero { padding-top: 4.5rem; padding-bottom: 1.5rem; }
+.eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gray); margin-bottom: 1rem; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
+.lede { margin-top: 1.2rem; font-size: 1.08rem; line-height: 1.8; color: var(--gray); max-width: 660px; }
+.block { margin-top: 3.2rem; }
+.block h2 { font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gray); margin-bottom: 1.1rem; }
+.block h2 span { letter-spacing: 0; text-transform: none; margin-inline-start: .5rem; font-family: 'Heebo', var(--font); }
+.grid { display: grid; gap: 1rem; }
+.grid.two { grid-template-columns: 1fr 1fr; }
+.card { display: block; background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 1.6rem 1.8rem;
+  text-decoration: none; color: inherit; transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(26,24,22,.07); }
+.card h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.4; }
+.card p { margin-top: .6rem; font-size: .92rem; line-height: 1.75; color: var(--gray); }
+.card .date { display: block; margin-top: .9rem; font-size: .75rem; color: var(--gray); }
+.card.he { font-family: 'Heebo', var(--font); text-align: right; }
+.card.dark { background: var(--black); border-color: var(--black); }
+.card.dark h3 { color: var(--white); }
+.card.dark p { color: rgba(255,255,255,0.6); }
+.more { margin-top: 1rem; font-size: .85rem; }
+.more a { color: var(--black); }
+@media (max-width: 760px) {
+  .grid.two { grid-template-columns: 1fr; }
+  .wrap { padding: 0 1.5rem; }
+}
+</style>
