@@ -1,7 +1,7 @@
 ---
 import { render } from 'astro:content';
 import GuideLayout from '../../../layouts/GuideLayout.astro';
-import { SITE, PERSON, publishedGuides, guideUrl, heDate, lastMod } from '../../../site';
+import { SITE, PERSON, ORG, publishedGuides, guideUrl, heDate, lastMod } from '../../../site';
 
 export async function getStaticPaths() {
   const guides = await publishedGuides();
@@ -16,6 +16,7 @@ const updated = lastMod(guide);
 
 const graph: object[] = [
   PERSON,
+  ORG,
   {
     '@type': 'Article',
     '@id': `${canonical}#article`,
@@ -27,7 +28,7 @@ const graph: object[] = [
     datePublished: d.publishedAt.toISOString(),
     dateModified: updated.toISOString(),
     author: { '@id': PERSON['@id'] },
-    publisher: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Hammer & Co.', url: `${SITE}/` },
+    publisher: { '@id': ORG['@id'] },
     image: `${SITE}/images/yitzy-profile.jpg`,
     ...(d.englishCanonicalUrl && {
       workTranslation: { '@type': 'Article', url: d.englishCanonicalUrl, inLanguage: 'en' },

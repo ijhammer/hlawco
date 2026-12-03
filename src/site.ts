@@ -5,14 +5,25 @@ export const SITE = 'https://www.hlawco.com';
 // Production indexing guard: noindex everywhere EXCEPT a Vercel production build.
 export const IS_PROD = process.env.VERCEL_ENV === 'production';
 
+// Personal profiles only. Firm profiles go on ORG.
 export const SAME_AS = [
-  SITE + '/',
-  'https://byndthecode.substack.com/',
-  'https://dltlaw.io',
   'https://www.linkedin.com/in/ijhammer/',
-  'https://twitter.com/ijhammer',
-  'https://chambers.com/lawyer/yitzy-hammer-fintech-49:27620898',
+  'https://x.com/ijhammer',
+  'https://dltlaw.io',
+  'https://byndthecode.substack.com/',
+  'https://beyondthecode.fm',
+  'https://www.youtube.com/@byndthecode',
+  'https://open.spotify.com/show/7x77TlOnI7BSz4fnIkhvVs',
+  'https://podcasts.apple.com/il/podcast/beyond-the-code/id1673598418',
 ];
+
+export const ORG = {
+  '@type': 'LegalService',
+  '@id': `${SITE}/#organization`,
+  name: 'Hammer & Co.',
+  url: `${SITE}/`,
+  sameAs: ['https://www.linkedin.com/company/hlawco'],
+};
 
 export const PERSON = {
   '@type': 'Person',

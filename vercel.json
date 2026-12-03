@@ -2,5 +2,31 @@
   "framework": "astro",
   "buildCommand": "astro build",
   "outputDirectory": "dist",
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/he",
+      "destination": "/he/guides",
+      "statusCode": 301
+    },
+    {
+      "source": "/he/",
+      "destination": "/he/guides",
+      "statusCode": 301
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/podcast",
+      "destination": "/podcast.html"
+    },
+    {
+      "source": "/media",
+      "destination": "/media.html"
+    }
+  ]
 }

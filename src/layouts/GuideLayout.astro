@@ -22,6 +22,9 @@ const year = new Date().getFullYear();
 {!IS_PROD && <meta name="robots" content="noindex, nofollow">}
 <link rel="alternate" hreflang="he" href={canonical}>
 {englishUrl && <link rel="alternate" hreflang="en" href={englishUrl}>}
+<link rel="alternate" hreflang="x-default" href={canonical}>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content={ogType}>
 <meta property="og:title" content={title}>
 <meta property="og:description" content={description}>
@@ -73,7 +76,10 @@ main { padding-top: 72px; min-height: 70vh; }
 .footer p { font-size: .85rem; line-height: 1.8; max-width: 340px; }
 .footer-links a { display: block; font-size: .85rem; color: rgba(255,255,255,0.55); text-decoration: none; margin-bottom: .55rem; }
 .footer-links a:hover { color: var(--white); }
-.footer-bottom { max-width: 1200px; margin: 2.5rem auto 0; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.08); font-size: .72rem; }
+.footer-sites { max-width: 1200px; margin: 2.5rem auto 0; display: flex; flex-wrap: wrap; gap: .6rem 2rem; }
+.footer-sites a { font-size: .78rem; color: rgba(255,255,255,0.5); text-decoration: none; }
+.footer-sites a:hover { color: var(--white); }
+.footer-bottom { max-width: 1200px; margin: 1.75rem auto 0; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.08); font-size: .72rem; }
 
 @media (max-width: 900px) {
   .nav { padding: 0 1.25rem; }
@@ -108,6 +114,10 @@ main { padding-top: 72px; min-height: 70vh; }
       <a href="https://www.linkedin.com/in/ijhammer/" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a href="mailto:yitzy@hlawco.com">yitzy@hlawco.com</a>
     </div>
+  </div>
+  <div class="footer-sites">
+    <a href="https://dltlaw.io" target="_blank" rel="noopener" lang="en">DLT LAW ↗</a>
+    <a href="https://beyondthecode.fm" target="_blank" rel="noopener" lang="en">Beyond the Code Podcast ↗</a>
   </div>
   <div class="footer-bottom">© {year} Hammer &amp; Co. Law Offices. המידע באתר אינו מהווה ייעוץ משפטי.</div>
 </footer>

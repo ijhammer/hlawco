@@ -1,17 +1,26 @@
 import { SITE, publishedGuides, guideUrl, lastMod } from '../site';
 
-const STATIC = ['/', '/about.html', '/podcast.html', '/media.html', '/degen-mode.html', '/he/guides'];
+// Bump the date when a page's content changes.
+const STATIC: Record<string, string> = {
+  '/': '2026-12-03',
+  '/about.html': '2026-12-03',
+  '/podcast.html': '2026-12-03',
+  '/media.html': '2026-12-03',
+  '/degen-mode.html': '2026-12-03',
+};
+const GUIDES_INDEX_FALLBACK = '2026-12-02';
 
 export async function GET() {
   const guides = await publishedGuides();
   const newest = guides[0] ? lastMod(guides[0]) : undefined;
   const urls = [
-    ...STATIC.map((p) => ({ loc: SITE + p, lastmod: p === '/he/guides' ? newest : undefined })),
+    ...Object.entries(STATIC).map(([p, d]) => ({ loc: SITE + p, lastmod: new Date(d) })),
+    { loc: `${SITE}/he/guides`, lastmod: newest ?? new Date(GUIDES_INDEX_FALLBACK) },
     ...guides.map((g) => ({ loc: guideUrl(g.id), lastmod: lastMod(g) })),
   ];
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod.toISOString().slice(0, 10)}</lastmod>` : ''}</url>`).join('\n')}
+${urls.map((u) => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod.toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}
 </urlset>
 `;
   return new Response(body, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });

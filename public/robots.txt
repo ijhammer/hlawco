@@ -1,4 +1,4 @@
-# hlawco.com — all crawlers welcome, including AI search.
+# hlawco.com: all crawlers welcome, including AI search.
 User-agent: GPTBot
 Allow: /
 
