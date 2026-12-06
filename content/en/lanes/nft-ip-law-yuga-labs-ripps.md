@@ -9,8 +9,12 @@ answer: "Buying an NFT gives you the token, not the copyright, unless the terms 
 publishedAt: 2026-12-06
 updatedAt: 2026-12-06
 image: "nft-ip-yuga-ripps"
+heUrl: "https://www.hlawco.com/he/guides/nft-ip-yuga-labs-ripps"
 imageAlt: "Editorial ink cartoon: a bored ape in a judge's wig presides over Yuga Labs v. Ripps, as an artist under an Appropriation Art sign shouts that he wanted 5 ETH to talk, and a lawyer for Yuga Labs points back at him."
 related:
+  - label: "Hebrew version: הוא רצה 5 אתריום כדי לדבר איתי"
+    href: "/he/guides/nft-ip-yuga-labs-ripps"
+    lang: "he"
   - label: "Degen Mode: legal services, minted as NFTs"
     href: "/degen-mode.html"
   - label: "Commercial, Technology & IP Experience"
