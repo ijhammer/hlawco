@@ -17,8 +17,8 @@ export async function GET() {
 - [Podcast](${SITE}/podcast.html): Beyond the Code episodes
 - [Media](${SITE}/media.html): press and talks
 - [Degen Mode](${SITE}/degen-mode.html): legal counsel for NFT projects, sold as NFTs (IP ownership and assignments, holder licences, securities and MiCA)
-- [Guides and updates](${SITE}/guides): one page linking every English guide, practice area, Hebrew guide and the Beyond the Code Brief newsletter
-- [Hebrew guides / מדריכים בעברית](${SITE}/he/guides): index of all Hebrew guides
+- [Guides & Articles](${SITE}/guides): one page linking every English guide, article, practice area, Hebrew guide and the Beyond the Code Brief newsletter
+- [Hebrew guides and articles / מדריכים וכתבות בעברית](${SITE}/he/guides): index of all Hebrew guides
 
 ## Practice areas
 ${lanes.filter((l) => l.data.kind === 'practice').map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}
@@ -26,7 +26,10 @@ ${lanes.filter((l) => l.data.kind === 'practice').map((l) => `- [${l.data.h1}]($
 ## Guides (English)
 ${lanes.filter((l) => l.data.kind === 'guide').map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}
 
-## Guides (Hebrew)
+## Articles (English)
+${lanes.filter((l) => l.data.kind === 'article').map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}
+
+## Guides and articles (Hebrew)
 ${guides.length ? guides.map((g) => `- [${g.data.title}](${guideUrl(g.id)}): ${g.data.description}`).join('\n') : '- (none published yet)'}
 
 ## Elsewhere

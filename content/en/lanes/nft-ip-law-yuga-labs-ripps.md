@@ -2,7 +2,7 @@
 title: "Yitzy Hammer | Yuga Labs v. Ripps and NFT IP Law in 2026: What the Cases Decided"
 description: "Yitzy Hammer on the artist who wanted 5 ETH to join his podcast, Yuga Labs v. Ripps, MetaBirkins, Nike v. StockX, and what NFT holders really own in 2026."
 slug: "guides/nft-ip-law-yuga-labs-ripps"
-kind: "guide"
+kind: "article"
 h1: "He Wanted 5 ETH to Talk to Me: Yuga Labs v. Ripps and NFT IP Law in 2026"
 serviceType: "NFT and digital asset intellectual property guidance"
 answer: "Buying an NFT gives you the token, not the copyright, unless the terms say otherwise. The Ninth Circuit held in 2025 that NFTs are goods under US trademark law, but Yuga Labs v. Ripps settled in April 2026 without a trial. The MetaBirkins appeal is still pending, and a 2025 ruling found Bored Apes are not securities."

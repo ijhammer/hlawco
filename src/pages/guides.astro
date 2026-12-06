@@ -1,22 +1,24 @@
 ---
-// /guides: one entry point for every English guide and practice-area page, the Hebrew guides and the newsletter.
+// /guides: one entry point for every English guide, article and practice-area page, the Hebrew guides and the newsletter.
 import PageLayout from '../layouts/PageLayout.astro';
 import { SITE, PERSON, ORG, lanePages, publishedGuides, guideUrl, lastMod } from '../site';
 
 const lanes = await lanePages();
 const enGuides = lanes.filter((l) => l.data.kind === 'guide');
+const articles = lanes.filter((l) => l.data.kind === 'article');
 const practice = lanes.filter((l) => l.data.kind === 'practice');
 const heGuides = await publishedGuides();
 
 const canonical = `${SITE}/guides`;
-const title = 'Yitzy Hammer | Guides and Updates';
+const title = 'Yitzy Hammer | Guides & Articles';
 const description =
-  'Yitzy Hammer guides and updates: practical notes on AI governance, the EU AI Act, data privacy, high-tech counsel and FinTech regulation, in English and Hebrew.';
+  'Yitzy Hammer guides and articles: practical notes on AI governance, the EU AI Act, data privacy, high-tech counsel and FinTech regulation, in English and Hebrew.';
 
 const fmt = (d: Date) => d.toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Jerusalem' });
 
 const items = [
   ...enGuides.map((l) => ({ url: `${SITE}/${l.id}`, name: l.data.h1 })),
+  ...articles.map((l) => ({ url: `${SITE}/${l.id}`, name: l.data.h1 })),
   ...practice.map((l) => ({ url: `${SITE}/${l.id}`, name: l.data.h1 })),
   ...heGuides.map((g) => ({ url: guideUrl(g.id), name: g.data.title })),
 ];
@@ -45,15 +47,28 @@ const jsonLd = {
 ---
 <PageLayout title={title} description={description} canonical={canonical} jsonLd={jsonLd} heUrl={`${SITE}/he/guides`}>
   <header class="wrap hero">
-    <p class="eyebrow">Guides/Updates</p>
-    <h1>Guides and Updates</h1>
-    <p class="lede">Practical notes for founders and companies working with AI, data and emerging technology. Start here for every guide on the site, in English and Hebrew, plus the newsletter for what changed this week.</p>
+    <p class="eyebrow">Guides &amp; Articles</p>
+    <h1>Guides &amp; Articles</h1>
+    <p class="lede">Practical notes for founders and companies working with AI, data and emerging technology. Start here for every guide and article on the site, in English and Hebrew, plus the newsletter for what changed this week.</p>
   </header>
 
   <section class="wrap block">
     <h2>Guides</h2>
     <div class="grid">
       {enGuides.map((l) => (
+        <a href={`/${l.id}`} class="card">
+          <h3>{l.data.h1}</h3>
+          <p>{l.data.answer}</p>
+          <span class="date">Updated {fmt(l.data.updatedAt)}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap block">
+    <h2>Articles</h2>
+    <div class="grid">
+      {articles.map((l) => (
         <a href={`/${l.id}`} class="card">
           <h3>{l.data.h1}</h3>
           <p>{l.data.answer}</p>
@@ -76,7 +91,7 @@ const jsonLd = {
   </section>
 
   <section class="wrap block">
-    <h2>Hebrew guides <span lang="he" dir="rtl">מדריכים בעברית</span></h2>
+    <h2>Hebrew guides and articles <span lang="he" dir="rtl">מדריכים וכתבות בעברית</span></h2>
     <div class="grid two">
       {heGuides.map((g) => (
         <a href={`/he/guides/${g.id}`} class="card he" lang="he" dir="rtl">
@@ -86,11 +101,11 @@ const jsonLd = {
         </a>
       ))}
     </div>
-    <p class="more"><a href="/he/guides">All Hebrew guides →</a></p>
+    <p class="more"><a href="/he/guides">All Hebrew guides and articles →</a></p>
   </section>
 
   <section class="wrap block">
-    <h2>Updates</h2>
+    <h2>Newsletter &amp; podcast</h2>
     <div class="grid two">
       <a href="https://byndthecode.substack.com/" target="_blank" rel="noopener" class="card dark">
         <h3>Beyond the Code Brief ↗</h3>

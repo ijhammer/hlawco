@@ -28,10 +28,10 @@ const jsonLd = {
       dateModified: updated,
       author: { '@id': PERSON['@id'] },
       publisher: { '@id': ORG['@id'] },
-      ...(d.kind === 'guide' ? { mainEntity: { '@id': `${canonical}#article` } } : { about: { '@id': `${canonical}#service` } }),
+      ...(d.kind !== 'practice' ? { mainEntity: { '@id': `${canonical}#article` } } : { about: { '@id': `${canonical}#service` } }),
       isPartOf: { '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Yitzy Hammer' },
     },
-    d.kind === 'guide'
+    d.kind !== 'practice'
       ? {
           '@type': 'Article',
           '@id': `${canonical}#article`,
@@ -73,7 +73,7 @@ const jsonLd = {
 ---
 <PageLayout title={d.title} description={d.description} canonical={canonical} jsonLd={jsonLd} heUrl={d.heUrl} ogImage={d.image && `${SITE}/images/guides/${d.image}.jpg`}>
   <article class="wrap">
-    <p class="eyebrow">{d.kind === 'guide' ? 'Guide' : 'Practice area'}</p>
+    <p class="eyebrow">{d.kind === 'guide' ? 'Guide' : d.kind === 'article' ? 'Article' : 'Practice area'}</p>
     <h1>{d.h1}</h1>
     <p class="meta">
       By <a href="/about.html" rel="author">Yitzy Hammer</a> ·

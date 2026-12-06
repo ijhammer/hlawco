@@ -41,7 +41,7 @@ const lanes = defineCollection({
     description: z.string(),
     slug: z.string(),
     h1: z.string(),
-    kind: z.enum(['practice', 'guide']).default('practice'),
+    kind: z.enum(['practice', 'guide', 'article']).default('practice'),
     heUrl: z.string().url().optional(), // Hebrew version, for hreflang
     publishedAt: z.coerce.date().optional(),
     serviceType: z.string(),

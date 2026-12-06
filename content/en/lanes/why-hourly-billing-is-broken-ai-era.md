@@ -2,7 +2,7 @@
 title: "Yitzy Hammer | Why Hourly Billing Is Broken in the AI Era"
 description: "Yitzy Hammer on why hourly legal billing fails founders and SMBs, why AI makes it worse, and how fixed-fee and fractional GC counsel align incentives."
 slug: "why-hourly-billing-is-broken-ai-era"
-kind: "guide"
+kind: "article"
 h1: "Why Hourly Billing Is Broken in the AI Era"
 serviceType: "Fixed-fee legal counsel"
 answer: "Hourly billing ties a lawyer's income to time spent, not to problems solved. That makes clients hesitate before asking questions, and in the AI era it gets worse: the faster a lawyer works with AI, the less they earn. Fixed fees and global retainers reward speed, clarity and early involvement instead."
