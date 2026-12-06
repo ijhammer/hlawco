@@ -75,7 +75,7 @@ In practice, projects landed on four models:
 - **A personal-use license.** The NBA Top Shot model. You can display your Moment and that is about it.
 - **CC0.** The creator gives up copyright as far as the law allows, so everyone can use the art, competitors included. I wrote at the time that [CC0 was the wrong move for brands](https://medium.com/dlt-law-fintech-blockchain-advisory-firm/cc0-what-is-it-and-what-does-it-mean-for-nft-creators-and-holders-589cff754611).
 
-To me, the thing that got me really excited about NFTs was how creative you could get around IP - I was especially interested in the Bored Ape model. Apparently I wasn't the only one.
+To me, the thing that got me really excited about NFTs was how creative you could get around IP. I was especially interested in the Bored Ape model. Apparently I wasn't the only one.
 
 ## How did Yuga Labs v. Ripps play out?
 
@@ -115,8 +115,6 @@ If Ripps was the story of copying a whole collection, Mason Rothschild was the s
 Rothschild appealed, arguing that his NFTs were art protected by the *Rogers* test, the way Warhol's soup cans are art about Campbell's. The Second Circuit heard argument on 23 October 2024, and reports described a divided panel, with Judge Leval openly worried about chilling artists who comment on brands.
 
 And then: nothing. As of early December 2026, more than two years after argument, I could not find a decision. When it comes, it will be one of the first appellate statements on how *Rogers* and *Jack Daniel's* fit together for digital art. Until then, the safe assumption is that a jury that thinks you were trading on a luxury brand will not be impressed by the word "art".
-
-<figure class="body-img"><picture><source srcset="/images/guides/nft-ip-cases-comic.webp" type="image/webp"><img src="/images/guides/nft-ip-cases-comic.jpg" alt="Four-panel cartoon of the big NFT cases: Yuga Labs v. Ripps, Hermès v. MetaBirkins, Nike v. StockX, and the question of whether NFTs are securities, each argued before a bored ape judge." loading="lazy" decoding="async"></picture><figcaption>The cases, as a bored ape judge might see them.</figcaption></figure>
 
 ## Did Nike v. StockX settle anything?
 
