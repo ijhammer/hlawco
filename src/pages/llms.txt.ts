@@ -16,6 +16,7 @@ export async function GET() {
 - [About](${SITE}/about.html): bio (English and Hebrew)
 - [Podcast](${SITE}/podcast.html): Beyond the Code episodes
 - [Media](${SITE}/media.html): press and talks
+- [Degen Mode](${SITE}/degen-mode.html): legal counsel for NFT projects, sold as NFTs (IP ownership and assignments, holder licences, securities and MiCA)
 - [Guides and updates](${SITE}/guides): one page linking every English guide, practice area, Hebrew guide and the Beyond the Code Brief newsletter
 - [Hebrew guides / מדריכים בעברית](${SITE}/he/guides): index of all Hebrew guides
 
