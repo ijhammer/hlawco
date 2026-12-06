@@ -9,6 +9,8 @@ export async function GET() {
 
 > עו"ד יצי המר הוא עורך דין לטכנולוגיות מתקדמות, המלווה יזמים ומייסדים בהייטק, בלוקצ'יין, קריפטו ובינה מלאכותית מאז 2013. הוא עומד בראש Hammer & Co. (${SITE}), שותף ב-DLT Law (https://dltlaw.io), ומגיש את הפודקאסט והניוזלטר Beyond the Code (https://byndthecode.substack.com/).
 
+> Individually ranked Band 3 in FinTech Legal (Israel) in Chambers FinTech 2027 (https://chambers.com/lawyer/yitzy-hammer-fintech-49:27620898).
+
 ## Key pages
 - [Home](${SITE}/): overview of services
 - [About](${SITE}/about.html): bio (English and Hebrew)
