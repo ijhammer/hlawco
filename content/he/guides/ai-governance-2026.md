@@ -9,19 +9,16 @@ image: "ai-governance-2026"
 imageAlt: "איור בשחור לבן: רובוטים שובבים מתפרצים מארון מלא כבלים, מנהל מודאג מחזיק רשימת בדיקה ומושיט יד למתג AI על הקיר, ושני מפקחים עם זכוכית מגדלת מציצים מבעד לחלון."
 updatedAt: 2026-12-03
 bodyHeader: true
-# EN_URL: swap in the live Substack post once published (slug ai-governance-playbook-2026)
-englishCanonicalUrl: "https://byndthecode.substack.com/"
+# No English translation yet. If one is published, add englishCanonicalUrl (it drives hreflang, translationOfWork and the English link).
 ---
 
 # איך מקימים ממשל AI בארגון: המדריך המעודכן לדצמבר 2026
 
-*מאת יצי המר (Yitzy Hammer), שותף ב-DLT Law ומנחה הפודקאסט [Beyond the Code](https://byndthecode.substack.com/). עודכן: 3 בדצמבר 2026\. מידע כללי, לא ייעוץ משפטי.*
+*מאת יצי המר, שותף ב-DLT Law ומנחה הפודקאסט [Beyond the Code](https://byndthecode.substack.com/). עודכן: 3 בדצמבר 2026\. מידע כללי, לא ייעוץ משפטי.*
 
-*הגרסה באנגלית של המדריך: [<span dir="ltr">Beyond the Code, byndthecode.substack.com</span>](https://byndthecode.substack.com/).*
+*עמוד קשור באנגלית: [<span dir="ltr">AI Governance</span>](/ai-governance).*
 
 <figure class="hero-img"><picture><source srcset="/images/guides/ai-governance-2026.webp" type="image/webp"><img src="/images/guides/ai-governance-2026.jpg" alt="איור בשחור לבן: רובוטים שובבים מתפרצים מארון מלא כבלים, מנהל מודאג מחזיק רשימת בדיקה ומושיט יד למתג AI על הקיר, ושני מפקחים עם זכוכית מגדלת מציצים מבעד לחלון." width="1280" height="720" loading="eager" decoding="async" fetchpriority="high"></picture></figure>
-
-## התשובה הקצרה
 
 ממשל AI בארגון הוא חמישה דברים: אדם אחד בשם שאחראי על סיכוני ה-AI ויכול להגיד "עוד לא"; מלאי חי של כל כלי AI, סוכן וקונקטור שנוגעים בדאטה שלכם; מדיניות כתובה וקצרה עם מסלול אישור אמיתי; סט דרישות קבוע להסכמים עם ספקים; והדרכות ולוגים שאפשר להניח על השולחן מול רגולטור או לקוח. ארגון קטן או בינוני יכול להרים גרסה עובדת תוך 90 יום.
 

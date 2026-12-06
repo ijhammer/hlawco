@@ -9,17 +9,16 @@ image: "ai-usage-policy-template-2026"
 imageAlt: "איור בשחור לבן: רובוטים עם תגי אישור עומדים בתור מאחורי חבל, שופט בוחן אותם בזכוכית מגדלת, ומנהל מחייך מחלק לעובדים את מסמך המדיניות ליד לוח שכתוב עליו AI RULES."
 updatedAt: 2026-12-03
 bodyHeader: true
-# EN_URL: swap in the live Substack post once published (slug ai-usage-policy-template-2026)
-englishCanonicalUrl: "https://byndthecode.substack.com/"
+# No English translation yet. If one is published, add englishCanonicalUrl (it drives hreflang, translationOfWork and the English link).
 license: "https://creativecommons.org/licenses/by/4.0/"
 creditText: "Yitzy Hammer, Beyond the Code (byndthecode.substack.com) and hlawco.com"
 ---
 
 # תבנית מדיניות שימוש ב-AI בקוד פתוח (מהדורת סוף 2026\)
 
-*מאת יצי המר (Yitzy Hammer), שותף ב-DLT Law ומנחה הפודקאסט [Beyond the Code](https://byndthecode.substack.com/). מהדורה: דצמבר 2026 (עודכן ב-3 בדצמבר 2026). מידע כללי, לא ייעוץ משפטי.*
+*מאת יצי המר, שותף ב-DLT Law ומנחה הפודקאסט [Beyond the Code](https://byndthecode.substack.com/). מהדורה: דצמבר 2026 (עודכן ב-3 בדצמבר 2026). מידע כללי, לא ייעוץ משפטי.*
 
-*הגרסה באנגלית של התבנית: [<span dir="ltr">Beyond the Code, byndthecode.substack.com</span>](https://byndthecode.substack.com/).*
+*עמוד קשור באנגלית: [<span dir="ltr">AI Governance</span>](/ai-governance).*
 
 <figure class="hero-img"><picture><source srcset="/images/guides/ai-usage-policy-template-2026.webp" type="image/webp"><img src="/images/guides/ai-usage-policy-template-2026.jpg" alt="איור בשחור לבן: רובוטים עם תגי אישור עומדים בתור מאחורי חבל, שופט בוחן אותם בזכוכית מגדלת, ומנהל מחייך מחלק לעובדים את מסמך המדיניות ליד לוח שכתוב עליו AI RULES." width="1280" height="720" loading="eager" decoding="async" fetchpriority="high"></picture></figure>
 
@@ -34,10 +33,6 @@ creditText: "Yitzy Hammer, Beyond the Code (byndthecode.substack.com) and hlawco
 היא מותאמת לחוק הגנת הפרטיות הישראלי כפי שתוקן בתיקון 13 (כן, אני יודע: תזכיר תיקון 15 פורסם ב-30 בנובמבר 2026, אבל עד שיתקבל, תיקון 13 הוא הדין), ל-GDPR ולחוק ה-AI האירופי (EU AI Act) כפי שתוקן ב-Digital Omnibus on AI (תקנה (EU) 2026/1744), וכוללת ניסוח אופציונלי למשרדי שירותים מקצועיים עם חובות סודיות. יש הערת ניסוח על תיקון 15 בסעיף 11.2.
 
 את ההיגיון מאחורי המבנה תמצאו בפוסט המלווה: [איך מקימים ממשל AI בארגון: המדריך המעודכן לדצמבר 2026](/he/guides/ai-governance-2026). ואם אתם משרד עורכי דין אמריקאי שמחפש תבניות עם פוקוס על ארה״ב, החברים שלי ב-Falcon Rappaport & Berkman פרסמו [סט מעולה בנחלת הכלל ב-GitHub](https://github.com/frblaw/ai-policy-templates). שווה להציץ.
-
-אם נוח לכם להתחיל ממסמך שאפשר להעתיק, הנה גרסת Google Doc ציבורית: \[להכניס קישור להעתקת Google Doc ציבורי\].
-
-## תשובה מהירה: מה כתוב במדיניות AI טובה
 
 מדיניות AI טובה אומרת לאנשים באילו כלי AI מותר להשתמש, איזה מידע מותר להכניס אליהם, מה סוכני AI וקונקטורים רשאים לעשות, מתי אדם חייב לבדוק או לאשר, איך מבקשים כלי חדש, ומה עושים כשמשהו משתבש. היא צריכה להיכנס בפחות מעשרה עמודים, להיות כתובה בשפה פשוטה, ולהיות עם אחראי שיכול לאכוף אותה.
 

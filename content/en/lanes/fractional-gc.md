@@ -5,7 +5,7 @@ slug: "fractional-gc"
 kind: "guide"
 h1: "What Is a Fractional General Counsel?"
 serviceType: "Fractional general counsel"
-answer: "A fractional general counsel is a senior lawyer who works as part of your team on an ongoing, part-time basis. Yitzy Hammer acts as fractional GC for Israeli founders and SMBs, handling contracts, policies, AI governance and legal risk. He does not bill by the hour: each engagement is scoped from scratch around what the company actually needs."
+answer: "A fractional general counsel is a senior lawyer who works as part of your team on an ongoing, part-time basis. Yitzy Hammer acts as fractional GC for Israeli founders and SMBs, handling contracts, policies, AI governance and legal risk. Yitzy Hammer does not bill by the hour: each engagement is scoped from scratch around what the company actually needs."
 image: "fractional-gc"
 imageAlt: "Editorial ink illustration: a mountain of paperwork piled against a classical law firm building, while two young founders and their lawyer work together on a machine of gears."
 updatedAt: 2026-12-03
@@ -22,7 +22,7 @@ faqs:
   - question: "Who is a fractional GC for?"
     answer: "Companies that need legal judgment every week but not a full-time lawyer: startups from seed to growth stage, SMBs, companies between general counsel hires, and in-house teams that need extra senior capacity for a period."
   - question: "How is a fractional GC priced?"
-    answer: "It depends on the lawyer. Yitzy Hammer does not bill by the hour. Each engagement is scoped from scratch, starting with a conversation about the business, what is coming up and where the legal risk sits, and the scope is agreed before work begins, usually as a fixed-fee project or a monthly global retainer."
+    answer: "It depends on the lawyer. I do not bill by the hour. I scope each engagement from scratch, starting with a conversation about the business, what is coming up and where the legal risk sits, and we agree the scope before work begins, usually as a fixed-fee project or a monthly global retainer."
   - question: "Is a fractional GC a replacement for specialist outside counsel?"
     answer: "No. A fractional GC handles the steady flow of legal work and knows when a matter needs a specialist, such as litigation, tax or a regulatory licence. Part of the role is scoping that work and managing outside counsel so it stays focused and on budget."
   - question: "When should a company hire a full-time general counsel instead?"
@@ -71,7 +71,7 @@ It is a weaker fit for companies whose legal workload already fills a full worki
 
 In practice the three work together. A fractional GC handles the day-to-day and brings in specialist firms when needed, and can later help hire and onboard a full-time general counsel.
 
-## How does working with Yitzy Hammer work?
+## How does working with me work?
 
 I have advised founders since 2013. I work as a fractional GC with Israeli founders and SMBs, and I also take on defined projects, such as an AI policy package or an EU AI Act readiness review.
 

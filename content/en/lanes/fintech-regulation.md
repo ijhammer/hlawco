@@ -22,8 +22,8 @@ faqs:
     answer: "It depends on the substance, not the label. Regulators in Israel, the US and the EU look at how the token is sold, what buyers expect, and whether value depends on the efforts of a team. The same token can raise different questions in different jurisdictions."
   - question: "What is MiCA and does it affect non-EU crypto companies?"
     answer: "MiCA is the EU's Markets in Crypto-Assets Regulation. It sets rules for crypto-asset issuers and crypto-asset service providers in the EU. A non-EU company that wants to actively serve EU customers generally needs to work through an authorised EU entity or partner. Since 1 July 2026, the national transitional periods have ended."
-  - question: "Does Yitzy Hammer only work with crypto companies?"
-    answer: "No. Crypto and Web3 are a large part of Yitzy Hammer's experience, but the practice is broader: AI governance, privacy, fractional GC and high-tech commercial work. The financial regulation background is most useful where a product touches payments, lending, investment or digital assets."
+  - question: "Do you only work with crypto companies?"
+    answer: "No. Crypto and Web3 are a large part of my experience, but my practice is broader: AI governance, privacy, fractional GC and high-tech commercial work. My financial regulation background is most useful where a product touches payments, lending, investment or digital assets."
 ---
 
 ## What is this experience based on?

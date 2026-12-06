@@ -5,6 +5,8 @@
 <title>Yitzy Hammer | Emerging Technology Lawyer</title>
 <meta name="description" content="Yitzy Hammer, emerging tech lawyer and fractional GC in Israel, advising founders and SMBs on AI governance, high-tech, commercial and FinTech regulation.">
 <link rel="canonical" href="https://www.hlawco.com/">
+<link rel="alternate" hreflang="en" href="https://www.hlawco.com/">
+<link rel="alternate" hreflang="x-default" href="https://www.hlawco.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yitzy Hammer">
 <meta property="og:title" content="Yitzy Hammer | Emerging Technology Lawyer">
@@ -309,6 +311,16 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .marquee-wrap {
   overflow: hidden; padding: 1.1rem 0;
   background: var(--off);
+  max-width: 100vw;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+}
+@media (max-width: 600px) {
+  .marquee-wrap {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 78%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 78%, transparent 100%);
+  }
+  .marquee-track span { padding: 0 1.4rem; }
 }
 .marquee-track {
   display: flex; width: max-content;
@@ -341,6 +353,8 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   color: var(--black);
 }
 .big-heading em { font-style: italic; font-weight: 500; color: var(--blue); }
+.bio-link { color: inherit; text-decoration: underline; text-decoration-color: rgba(26,24,22,0.3); text-underline-offset: 3px; transition: text-decoration-color 0.2s; }
+.bio-link:hover { text-decoration-color: currentColor; }
 .body-text {
   font-size: 0.94rem; font-weight: 300; line-height: 1.9;
   color: var(--gray); margin-bottom: 1.2rem;
@@ -559,6 +573,7 @@ a.bubble { text-decoration: none; }
 .footer-sites { max-width: 1200px; margin: 0 auto; padding-bottom: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.6rem 2rem; }
 .footer-sites a { font-size: 0.78rem; color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.2s; }
 .footer-sites a:hover { color: var(--white); }
+.footer p.footer-split, .footer-split { flex-basis: 100%; margin: 0; max-width: none; font-size: .74rem; line-height: 1.6; color: rgba(255,255,255,0.4); }
 </style>
 <style>
 </style>
@@ -566,9 +581,9 @@ a.bubble { text-decoration: none; }
 <body>
 
 <nav class="nav" id="nav">
-  <a href="index.html" class="nav-logo">Hammer<span>&amp;</span>Co.</a>
+  <a href="/" class="nav-logo">Hammer<span>&amp;</span>Co.</a>
   <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
+    <li><a href="/">Home</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="podcast.html">Podcast</a></li>
     <li><a href="media.html">Media</a></li>
@@ -646,7 +661,7 @@ a.bubble { text-decoration: none; }
     </div>
   </div>
   <div class="about-strip-right">
-    <p class="body-text reveal d1">Yitzy has been working with tech founders since 2013 and practicing law since 2015. His practice focuses on “emerging tech,” which he defines simply as any technology the law is still trying to figure out, where both the tech and the rules around it are evolving in real time. As a podcast host and frequent media contributor, he stays right on the front lines of what's next. He loves working with founders at every stage and is known for being hands-on and genuinely responsive.</p>
+    <p class="body-text reveal d1">Yitzy has been working with tech founders since 2013 and practicing law since 2015. His practice focuses on “emerging tech,” which he defines simply as any technology the law is still trying to figure out, where both the tech and the rules around it are evolving in real time. As a podcast host and frequent media contributor, he stays right on the front lines of what's next. He loves working with founders at every stage and is known for being hands-on and genuinely responsive. He is a Partner at <a href="https://dltlaw.io" target="_blank" rel="noopener" class="bio-link">DLT LAW</a>, the dedicated crypto firm.</p>
   </div>
 </div>
 
@@ -763,7 +778,7 @@ a.bubble { text-decoration: none; }
     </div>
     <div class="footer-col">
       <h4>Navigate</h4>
-      <a href="index.html">Home</a>
+      <a href="/">Home</a>
       <a href="about.html">About</a>
       <a href="podcast.html">Podcast</a>
       <a href="media.html">Media</a>
@@ -787,6 +802,7 @@ a.bubble { text-decoration: none; }
   <div class="footer-sites">
     <a href="https://dltlaw.io" target="_blank" rel="noopener">DLT LAW ↗</a>
     <a href="https://beyondthecode.fm" target="_blank" rel="noopener">Beyond the Code Podcast ↗</a>
+    <p class="footer-split">Hammer &amp; Co. is the front door for all emerging tech work, crypto included. DLT LAW is the dedicated crypto firm.</p>
   </div>
   <div class="footer-bottom">
     <span>© 2026 Yitzy Hammer. Legal services through Hammer &amp; Co. Law Offices.</span>
