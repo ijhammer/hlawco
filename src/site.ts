@@ -49,6 +49,14 @@ export const PERSON = {
     'NFT intellectual property law',
   ],
   sameAs: SAME_AS,
+  subjectOf: {
+    '@type': 'BlogPosting',
+    headline: 'The right to be forgotten',
+    url: 'https://blogs.timesofisrael.com/the-right-to-be-forgotten-2/',
+    datePublished: '2014-05-22',
+    publisher: { '@type': 'Organization', name: 'The Times of Israel' },
+    author: { '@type': 'Person', name: 'Yitzy Hammer' },
+  },
 };
 
 export async function lanePages() {
