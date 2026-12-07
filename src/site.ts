@@ -47,6 +47,7 @@ export const PERSON = {
     'Israel Privacy Protection Law Amendment 13',
     'Israel Privacy Protection Law Amendment 15 (draft)',
     'NFT intellectual property law',
+    'Post-quantum cryptography and Bitcoin',
   ],
   sameAs: SAME_AS,
   subjectOf: {
@@ -61,7 +62,7 @@ export const PERSON = {
 
 export async function lanePages() {
   const all = await getCollection('lanes');
-  const order = ['ai-governance', 'data-privacy', 'commercial-tech', 'fintech-regulation', 'eu-ai-act', 'fractional-gc', 'why-hourly-billing-is-broken-ai-era', 'guides/mica-guide-israeli-companies', 'guides/nft-ip-law-yuga-labs-ripps', 'guides/dpia-ai-first-eu-customer'];
+  const order = ['ai-governance', 'data-privacy', 'commercial-tech', 'fintech-regulation', 'eu-ai-act', 'fractional-gc', 'why-hourly-billing-is-broken-ai-era', 'guides/mica-guide-israeli-companies', 'guides/nft-ip-law-yuga-labs-ripps', 'guides/dpia-ai-first-eu-customer', 'guides/bitcoin-quantum-risk-explained'];
   return all.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
 }
 
