@@ -53,7 +53,7 @@ export const PERSON = {
 
 export async function lanePages() {
   const all = await getCollection('lanes');
-  const order = ['ai-governance', 'data-privacy', 'commercial-tech', 'fintech-regulation', 'eu-ai-act', 'fractional-gc', 'why-hourly-billing-is-broken-ai-era', 'guides/mica-guide-israeli-companies', 'guides/nft-ip-law-yuga-labs-ripps'];
+  const order = ['ai-governance', 'data-privacy', 'commercial-tech', 'fintech-regulation', 'eu-ai-act', 'fractional-gc', 'why-hourly-billing-is-broken-ai-era', 'guides/mica-guide-israeli-companies', 'guides/nft-ip-law-yuga-labs-ripps', 'guides/dpia-ai-first-eu-customer'];
   return all.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
 }
 
