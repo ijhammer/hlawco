@@ -20,7 +20,7 @@ related:
   - label: "The EU AI Act: a guide for companies outside the EU"
     href: "/eu-ai-act"
 faqs:
-  - question: "Does MiCA apply to an Israeli company with no EU entity?"
+  - question: "Does MiCA apply to a company outside the EU with no EU entity?"
     answer: "It can. MiCA applies to crypto-asset services provided to clients in the EU and to crypto-assets offered to the public or admitted to trading in the EU. Where the company is based does not decide the question. If you serve EU users, you need an EU authorisation, a licensed EU partner or a real exit from the EU market."
   - question: "Can we rely on reverse solicitation if EU users found us on their own?"
     answer: "Only in narrow cases. Under Article 61 of MiCA and ESMA's guidelines, which apply from 27 April 2025, the client must be the exclusive initiator of the specific service. Almost any marketing that reaches EU users, including through influencers or affiliates, counts as solicitation, and you cannot use that contact to market other products to the client."
@@ -30,7 +30,7 @@ faqs:
     answer: "Not through an authorised EU CASP. In an opinion of 8 October 2026, ESMA said CASPs should not provide any crypto-asset services in relation to stablecoins that do not comply with MiCA, and asked national regulators to require remediation within three months, with only limited sell-only or withdrawal services allowed during a wind-down."
   - question: "Do we need a payment licence as well as a CASP licence?"
     answer: "Possibly. E-money tokens are also electronic money, so some services involving them, such as transfers on behalf of clients, can be payment services under PSD2. The EBA asked national regulators to give CASPs a transition period that ran until early March 2026, so firms in this position should now hold the right authorisation or act through a licensed payment provider."
-  - question: "What is the fastest way for an Israeli company to serve EU users lawfully?"
+  - question: "What is the fastest way for a company outside the EU to serve EU users lawfully?"
     answer: "Usually a partnership with an authorised EU CASP, where the partner provides the regulated service to EU clients and you provide technology or other services under a proper agreement. It is faster than getting your own licence, but it gives the partner control over the client relationship, so the commercial terms matter as much as the legal ones."
 ---
 
