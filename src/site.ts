@@ -15,6 +15,7 @@ export const SAME_AS = [
   'https://www.youtube.com/@byndthecode',
   'https://open.spotify.com/show/7x77TlOnI7BSz4fnIkhvVs',
   'https://podcasts.apple.com/il/podcast/beyond-the-code/id1673598418',
+  'https://chambers.com/lawyer/yitzy-hammer-fintech-49:27620898',
 ];
 
 export const ORG = {
@@ -36,6 +37,7 @@ export const PERSON = {
   url: `${SITE}/`,
   email: 'yitzy@hlawco.com',
   jobTitle: 'Emerging Technology Lawyer',
+  award: 'Individually ranked Band 3 in FinTech Legal (Israel) in Chambers FinTech 2027',
   worksFor: [
     { '@id': `${SITE}/#organization` },
     { '@type': 'LegalService', name: 'DLT Law', url: 'https://dltlaw.io' },
@@ -44,6 +46,9 @@ export const PERSON = {
     'AI governance',
     'AI usage policy',
     'EU AI Act',
+    'GDPR and cross-border data protection',
+    'Fractional general counsel',
+    'FinTech and crypto regulation',
     'Israel Privacy Protection Law Amendment 13',
     'Israel Privacy Protection Law Amendment 15 (draft)',
     'NFT intellectual property law',

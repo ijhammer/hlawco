@@ -1,10 +1,10 @@
 ---
-title: "Yitzy Hammer | Data Privacy: Israel, GDPR, CCPA"
-description: "Yitzy Hammer, CIPP/E certified privacy lawyer in Israel: Amendment 13 and the draft Amendment 15, GDPR, CCPA and US state laws for tech companies and SMBs."
+title: "Yitzy Hammer | Data Privacy: GDPR, CCPA and Israeli Privacy Law"
+description: "Yitzy Hammer, CIPP/E certified privacy lawyer: GDPR, CCPA and US state laws, and Israel's Amendment 13 and draft Amendment 15, for tech companies and SMBs."
 slug: "data-privacy"
 h1: "Data Privacy"
 serviceType: "Data privacy and data protection legal services"
-answer: "Yitzy Hammer advises Israeli tech companies and SMBs on data privacy across the markets they sell into: Israel's Protection of Privacy Law, including Amendment 13 and the draft Amendment 15, the EU and UK GDPR, and the CCPA and other US state laws. He is CIPP/E certified and builds one compliance program that works across all of them."
+answer: "I advise tech companies and SMBs on data privacy across the markets they sell into: Israel's Protection of Privacy Law, including Amendment 13 and the draft Amendment 15, the EU and UK GDPR, and the CCPA and other US state laws. I am CIPP/E certified and build one compliance program that works across all of them."
 updatedAt: 2026-12-03
 related:
   - label: "Israeli privacy law, Amendments 13 and 15 and AI (Hebrew guide)"
@@ -12,7 +12,7 @@ related:
     lang: "he"
   - label: "AI Governance"
     href: "/ai-governance"
-  - label: "The EU AI Act: a guide for Israeli companies"
+  - label: "The EU AI Act: a guide for companies outside the EU"
     href: "/eu-ai-act"
 faqs:
   - question: "Does the GDPR apply to an Israeli company?"
@@ -25,9 +25,9 @@ faqs:
     answer: "It is a draft bill the Ministry of Justice published for public comment on 30 November 2026, as the second stage of the reform that began with Amendment 13. Comments are open until 30 March 2027. It proposes GDPR-style tools such as legitimate interest as a legal basis, a right to be forgotten and privacy impact assessments. It is not yet law."
 ---
 
-## Which privacy laws apply to an Israeli tech company?
+## Which privacy laws apply to a tech company selling across borders?
 
-Usually more than one. Privacy law follows the people whose data you process, not only where the company is based. A typical Israeli startup selling software abroad deals with:
+Usually more than one. Privacy law follows the people whose data you process, not only where the company is based. A typical startup selling software across borders often deals with several at once:
 
 - **Israel**: the Protection of Privacy Law, 1981, as amended by Amendment 13, together with the Information Security Regulations of 2017.
 - **The EU and the UK**: the GDPR and the UK GDPR, if you offer services to people there or monitor their behaviour.

@@ -1,11 +1,11 @@
 ---
-title: "Yitzy Hammer | MiCA in Practice (Late 2026): A Guide for Israeli FinTech and Web3"
-description: "Yitzy Hammer on MiCA in late 2026 for Israeli FinTech and Web3 companies: scope, reverse solicitation, stablecoins, and license vs partner vs geo-block."
+title: "Yitzy Hammer | MiCA in Practice (Late 2026): For Crypto and FinTech Companies Outside the EU"
+description: "Yitzy Hammer on MiCA in late 2026 for crypto and FinTech companies outside the EU: scope, reverse solicitation, stablecoins, and license vs partner vs geo-block."
 slug: "guides/mica-guide-israeli-companies"
 kind: "guide"
-h1: "MiCA in Practice (Late 2026): What Israeli FinTech and Web3 Companies Actually Need to Know"
+h1: "MiCA in Practice (Late 2026): What Crypto and FinTech Companies Outside the EU Actually Need to Know"
 serviceType: "EU crypto-asset regulation guidance"
-answer: "MiCA is now fully in force and the national transitional periods ended on 1 July 2026. An Israeli company that offers crypto-asset services or stablecoins to people in the EU needs an EU authorisation, a licensed EU partner, or a real exit from the EU market. Reverse solicitation is read very narrowly and rarely helps."
+answer: "MiCA is now fully in force and the national transitional periods ended on 1 July 2026. A company outside the EU that offers crypto-asset services or stablecoins to people in the EU needs an EU authorisation, a licensed EU partner, or a real exit from the EU market. Reverse solicitation is read very narrowly and rarely helps."
 publishedAt: 2026-12-03
 image: "mica-guide"
 imageAlt: "Editorial ink illustration: a man hauls a sack of coins toward a turnstile crowned with the EU stars, while an official points him to the gate."
@@ -17,10 +17,10 @@ related:
   - label: "Hebrew version: MiCA לחברות ישראליות"
     href: "/he/guides/mica-israeli-companies"
     lang: "he"
-  - label: "The EU AI Act: a guide for Israeli companies"
+  - label: "The EU AI Act: a guide for companies outside the EU"
     href: "/eu-ai-act"
 faqs:
-  - question: "Does MiCA apply to an Israeli company with no EU entity?"
+  - question: "Does MiCA apply to a company outside the EU with no EU entity?"
     answer: "It can. MiCA applies to crypto-asset services provided to clients in the EU and to crypto-assets offered to the public or admitted to trading in the EU. Where the company is based does not decide the question. If you serve EU users, you need an EU authorisation, a licensed EU partner or a real exit from the EU market."
   - question: "Can we rely on reverse solicitation if EU users found us on their own?"
     answer: "Only in narrow cases. Under Article 61 of MiCA and ESMA's guidelines, which apply from 27 April 2025, the client must be the exclusive initiator of the specific service. Almost any marketing that reaches EU users, including through influencers or affiliates, counts as solicitation, and you cannot use that contact to market other products to the client."
@@ -30,11 +30,11 @@ faqs:
     answer: "Not through an authorised EU CASP. In an opinion of 8 October 2026, ESMA said CASPs should not provide any crypto-asset services in relation to stablecoins that do not comply with MiCA, and asked national regulators to require remediation within three months, with only limited sell-only or withdrawal services allowed during a wind-down."
   - question: "Do we need a payment licence as well as a CASP licence?"
     answer: "Possibly. E-money tokens are also electronic money, so some services involving them, such as transfers on behalf of clients, can be payment services under PSD2. The EBA asked national regulators to give CASPs a transition period that ran until early March 2026, so firms in this position should now hold the right authorisation or act through a licensed payment provider."
-  - question: "What is the fastest way for an Israeli company to serve EU users lawfully?"
+  - question: "What is the fastest way for a company outside the EU to serve EU users lawfully?"
     answer: "Usually a partnership with an authorised EU CASP, where the partner provides the regulated service to EU clients and you provide technology or other services under a proper agreement. It is faster than getting your own licence, but it gives the partner control over the client relationship, so the commercial terms matter as much as the legal ones."
 ---
 
-Every few weeks a founder tells me some version of the same sentence: "We're an Israeli company, our servers are not in Europe, and EU users come to us on their own. MiCA doesn't really apply to us, right?"
+Every few weeks a founder tells me some version of the same sentence: "We're based outside the EU, our servers are not in Europe, and EU users come to us on their own. MiCA doesn't really apply to us, right?"
 
 In late 2026, the honest answer is usually "it does, and the grace period is over". This guide is what I tell founders over coffee when that conversation starts: what MiCA actually covers, why the usual workarounds do not work, and what the realistic options are.
 
@@ -53,7 +53,7 @@ Two things are still moving. The Commission has proposed giving ESMA direct supe
 
 ## Who is actually in scope?
 
-MiCA catches more Israeli companies than most founders expect. The main categories are:
+MiCA catches more companies outside the EU than most founders expect. The main categories are:
 
 - **Crypto-asset service providers (CASPs).** Custody, operating a trading platform, exchange for money or other crypto, executing or receiving and transmitting orders, placing, transfer services, advice and portfolio management. If you do any of these for clients in the EU, you are a CASP for MiCA purposes and need authorisation (or, for some regulated financial firms, a notification under Article 60).
 - **Stablecoin issuers.** An EMT references a single official currency and can only be issued by a credit institution or an electronic money institution. An ART references something else, such as a basket of currencies or commodities, and needs authorisation under MiCA (or, for some regulated financial firms, a notification under Articles 16 and 17). Both must meet strict reserve, redemption and governance rules, and neither may pay interest to holders.
@@ -90,7 +90,7 @@ This is where MiCA reaches companies that do not think of themselves as crypto c
 
 ## Should we get a licence, partner or geo-block?
 
-For an Israeli company with real EU demand, there are three realistic paths.
+For a company outside the EU with real EU demand, there are three realistic paths.
 
 | | Own CASP licence | Partner with a licensed EU CASP | Geo-block the EU |
 | --- | --- | --- | --- |
@@ -107,7 +107,7 @@ A few practical notes from the files I see:
 
 Whichever route you take, remember that MiCA does not replace Israeli rules. If you also serve customers in Israel, Israeli licensing and anti-money laundering requirements still apply in parallel.
 
-## Where should an Israeli company start?
+## Where should you start?
 
 1. **Map your EU exposure.** How many EU users you have, how they found you, and which of your activities are crypto-asset services.
 2. **Check your stablecoins.** Which ones your product, treasury and payouts rely on, and whether each issuer is authorised under MiCA.

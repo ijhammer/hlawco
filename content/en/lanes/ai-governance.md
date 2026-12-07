@@ -1,13 +1,13 @@
 ---
 title: "Yitzy Hammer | AI Governance"
-description: "Yitzy Hammer, AI governance lawyer in Israel: AI policies, AI inventories, vendor reviews, EU AI Act readiness, NIST AI RMF and ISO/IEC 42001 for companies."
+description: "Yitzy Hammer, AI governance lawyer: AI policies, AI inventories, vendor reviews, EU AI Act readiness, NIST AI RMF and ISO/IEC 42001 for companies."
 slug: "ai-governance"
 h1: "AI Governance"
 serviceType: "AI governance legal services"
-answer: "Yitzy Hammer helps Israeli founders and SMBs use and build AI with confidence. He puts practical AI governance in place: an AI inventory, AI use policies, vendor and model risk reviews, EU AI Act readiness and privacy by design, mapped to recognised frameworks such as the NIST AI Risk Management Framework and ISO/IEC 42001."
+answer: "I help founders and SMBs use and build AI with confidence. I put practical AI governance in place: an AI inventory, AI use policies, vendor and model risk reviews, EU AI Act readiness and privacy by design, mapped to recognised frameworks such as the NIST AI Risk Management Framework and ISO/IEC 42001."
 updatedAt: 2026-12-03
 related:
-  - label: "The EU AI Act: a guide for Israeli companies"
+  - label: "The EU AI Act: a guide for companies outside the EU"
     href: "/eu-ai-act"
   - label: "Data Privacy"
     href: "/data-privacy"
@@ -22,8 +22,8 @@ related:
 faqs:
   - question: "Does my company need an AI policy if we only use AI tools and do not build them?"
     answer: "Usually yes. Employees paste customer data, code and confidential documents into AI tools every day, and AI agents can now read and act on email, files and CRM systems. A short AI use policy sets which tools are approved, what data can go into them, what agents may do, and who signs off on new uses."
-  - question: "Does the EU AI Act apply to Israeli companies?"
-    answer: "It can. The EU AI Act reaches providers and deployers outside the EU when their AI systems are placed on the EU market or their outputs are used in the EU. An Israeli company selling AI features to European customers should map its systems against the Act's risk categories."
+  - question: "Does the EU AI Act apply to companies outside the EU?"
+    answer: "It can. The EU AI Act reaches providers and deployers outside the EU when their AI systems are placed on the EU market or their outputs are used in the EU. A company outside the EU that sells AI features to European customers should map its systems against the Act's risk categories."
   - question: "Which AI governance framework should a company follow?"
     answer: "Most companies do best with one backbone framework, usually the NIST AI Risk Management Framework or ISO/IEC 42001, and then map specific legal duties onto it, such as the EU AI Act and privacy law. NIST is free and flexible; ISO/IEC 42001 is certifiable, which some enterprise customers ask for."
   - question: "Does Israel have an AI law?"
@@ -54,11 +54,11 @@ For most companies, a working program has five parts:
 
 A small or mid-sized company can have a first version running in about 90 days. I set out the full plan, in Hebrew, in the guide on [setting up AI governance in 90 days](/he/guides/ai-governance-2026), with a free [AI usage policy template](/he/guides/ai-usage-policy-template-2026).
 
-## Does the EU AI Act apply to Israeli companies?
+## Does the EU AI Act apply to companies outside the EU?
 
-It can. The EU AI Act, Regulation (EU) 2024/1689, reaches companies outside the EU when their AI systems are placed on the EU market or their outputs are used in the EU, so Israeli companies with European customers should take it seriously.
+It can. The EU AI Act, Regulation (EU) 2024/1689, reaches companies outside the EU when their AI systems are placed on the EU market or their outputs are used in the EU, so companies outside the EU with European customers should take it seriously.
 
-The Act sorts AI systems by risk. Some practices are prohibited, high-risk systems carry significant compliance obligations, and many other systems mainly carry transparency duties. Obligations depend on your role: a **provider** develops an AI system and places it on the market, and a **deployer** uses one in its own business. Most Israeli companies are deployers of tools like chatbots and coding assistants, and some are also providers of AI features in their own products.
+The Act sorts AI systems by risk. Some practices are prohibited, high-risk systems carry significant compliance obligations, and many other systems mainly carry transparency duties. Obligations depend on your role: a **provider** develops an AI system and places it on the market, and a **deployer** uses one in its own business. Most small and mid-sized companies are deployers of tools like chatbots and coding assistants, and some are also providers of AI features in their own products.
 
 After the Digital Omnibus on AI, Regulation (EU) 2026/1744, the main dates are:
 
@@ -69,7 +69,7 @@ After the Digital Omnibus on AI, Regulation (EU) 2026/1744, the main dates are:
 - high-risk systems in the Annex III areas, such as hiring, education and credit, from 2 December 2027;
 - high-risk AI in regulated products under Annex I, from 2 August 2028.
 
-The first step is a simple inventory: which AI systems you build or deploy, who uses them, and where. From there it is usually clear whether the Act is a paperwork exercise or a product question. For the detail, see my guide to [the EU AI Act for Israeli companies](/eu-ai-act).
+The first step is a simple inventory: which AI systems you build or deploy, who uses them, and where. From there it is usually clear whether the Act is a paperwork exercise or a product question. For the detail, see my guide to [the EU AI Act for companies outside the EU](/eu-ai-act).
 
 ## Which other AI governance frameworks matter?
 

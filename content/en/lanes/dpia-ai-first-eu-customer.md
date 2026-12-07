@@ -1,11 +1,11 @@
 ---
-title: "Yitzy Hammer | DPIA for AI Systems: When Israeli Founders Need One"
+title: "Yitzy Hammer | DPIA for AI Systems: Do You Need One Before Your First EU Customer?"
 description: "Yitzy Hammer explains when a DPIA for an AI system is required or only recommended in Israel and the EU, plus a checklist for your first EU customer."
 slug: "guides/dpia-ai-first-eu-customer"
 kind: "guide"
-h1: "DPIA for AI: When Israeli Founders Need One, and What to Close Before Your First EU Customer"
+h1: "DPIA for AI: Do You Need One, and What to Close Before Your First EU Customer"
 serviceType: "Data privacy and AI governance guidance"
-answer: "Israeli law has no general duty to carry out a privacy impact assessment (DPIA) before using an AI system, but the Privacy Protection Authority recommends one, especially for high-risk AI, and it overlaps with the database definition document that the Data Security Regulations require. Under GDPR Article 35 a DPIA is mandatory before processing that is likely to result in high risk, which covers many AI systems. In a typical SaaS deal the EU customer owes the DPIA and the Israeli vendor supplies the inputs. Yitzy Hammer's guide sets out the tests for each case and a checklist for closing a first EU customer."
+answer: "Israeli law has no general duty to carry out a privacy impact assessment (DPIA) before using an AI system, but the Privacy Protection Authority recommends one, especially for high-risk AI, and it overlaps with the database definition document that the Data Security Regulations require. Under GDPR Article 35 a DPIA is mandatory before processing that is likely to result in high risk, which covers many AI systems. In a typical SaaS deal the EU customer owes the DPIA and the non-EU vendor supplies the inputs. Yitzy Hammer's guide sets out the tests for each case and a checklist for closing a first EU customer."
 publishedAt: 2026-12-07
 updatedAt: 2026-12-07
 image: "dpia-ai-first-eu-customer"
@@ -16,7 +16,7 @@ related:
     href: "/data-privacy"
   - label: "AI Governance"
     href: "/ai-governance"
-  - label: "The EU AI Act: A Guide for Israeli Companies"
+  - label: "The EU AI Act: A Guide for Companies Outside the EU"
     href: "/eu-ai-act"
   - label: "Israeli privacy law, Amendments 13 and 15 and AI (Hebrew guide)"
     href: "/he/guides/amendment-13-ai"
@@ -29,13 +29,13 @@ faqs:
     answer: "Not as a general rule. In its April 2025 draft AI guidance, the Israeli Privacy Protection Authority states that Israeli law has no duty to carry out a privacy impact assessment before processing personal data, but it recommends one before using AI systems on personal data, especially high-risk systems. What is mandatory is the database definition document under regulation 2 of the Data Security Regulations, and a DPIA is a natural way to prepare it."
   - question: "When does the GDPR require a DPIA for an AI system?"
     answer: "Article 35 GDPR requires a DPIA before processing that is likely to result in a high risk to people's rights and freedoms. It is expressly required for systematic and extensive profiling that leads to decisions with legal or similarly significant effects, for large-scale processing of sensitive data, and for large-scale systematic monitoring of public areas. The EDPB-endorsed guidelines add that meeting two or more of nine criteria usually means a DPIA is needed."
-  - question: "We are an Israeli SaaS vendor selling to an EU company. Do we have to carry out the DPIA ourselves?"
+  - question: "We are a non-EU SaaS vendor selling to an EU company. Do we have to carry out the DPIA ourselves?"
     answer: "Usually not. The DPIA duty sits with the controller, which in a standard SaaS deal is your customer. As processor you must assist the controller under Article 28(3)(f) GDPR, so expect to provide a description of the processing, the data flows, your sub-processors, your security measures and the known risks. If you use customer data for your own purposes, such as training your own models, you become a controller for that use and the DPIA is yours."
   - question: "What is the difference between a DPIA and a FRIA under the EU AI Act?"
     answer: "A DPIA under GDPR Article 35 assesses the risk to people from processing personal data. A FRIA under Article 27 of the EU AI Act assesses the impact of a high-risk AI system on fundamental rights, and only certain deployers must do one: public bodies, private entities providing public services, and deployers of credit scoring and life and health insurance pricing systems. Where a DPIA already covers part of it, the FRIA complements it. The high-risk rules for Annex III systems apply from 2 December 2027."
   - question: "Do Israel's 2023 regulations on data transferred from the EEA apply to small startups?"
     answer: "Yes, if you are the database owner, with no exemption for small companies. If you only process data for your customer, the duties usually reach you through the contract, so check which role you hold."
-  - question: "What should an Israeli startup have ready before signing its first EU customer?"
+  - question: "What should a startup outside the EU have ready before signing its first EU customer?"
     answer: "Five things: a data map showing which personal data flows where, a data processing agreement checked against what the company can actually meet, a plan for the 2023 Israeli regulations on data from the EEA, a check of whether the EU AI Act applies to the product, and security documentation under the Israeli Data Security Regulations, including the database definition document and an incident procedure. A short DPIA support pack for the customer speeds up procurement."
 ---
 
@@ -47,7 +47,7 @@ A DPIA is a data protection impact assessment. In Hebrew, the Privacy Protection
 
 So where do things stand? In Israel, no statute requires one before you use an AI system, but the Privacy Protection Authority recommends it, and a good part of it overlaps with a document you must keep anyway. Under the GDPR, a DPIA is mandatory when processing is likely to be high risk, and many AI uses are. And in most vendor deals, the DPIA is your customer's job. Your job is to give them what they need to do it.
 
-The rest of this guide shows how to tell which case you are in, then gives you a checklist for closing the first EU customer without a scramble. I hold the CIPP/E certification in European data protection law, and I help Israeli companies build one privacy program that works for both the Israeli and the European rules. More on that on my [data privacy page](/data-privacy).
+The rest of this guide shows how to tell which case you are in, then gives you a checklist for closing the first EU customer without a scramble. I hold the CIPP/E certification in European data protection law, and I help companies build one privacy program that works across the GDPR, Israeli privacy law and the other rules they sell into. More on that on my [data privacy page](/data-privacy).
 
 ## First question: whose DPIA is it?
 

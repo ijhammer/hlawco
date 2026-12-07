@@ -1,10 +1,10 @@
 ---
 title: "Yitzy Hammer | High-Tech & Commercial Counsel"
-description: "Yitzy Hammer, high-tech and commercial counsel in Israel: founder agreements, SaaS and customer contracts, IP assignment, option plans, financing and M&A."
+description: "Yitzy Hammer, high-tech and commercial counsel: founder agreements, SaaS and customer contracts, IP assignment, option plans, financing and M&A."
 slug: "commercial-tech"
 h1: "High-Tech & Commercial Counsel"
 serviceType: "High-tech corporate and commercial legal services"
-answer: "Yitzy Hammer advises Israeli tech founders and SMBs on the contracts and structures that carry a company from formation to exit: founder and shareholder agreements, SaaS and customer terms, IP assignment, employment and contractor agreements, option plans, financing rounds and M&A, drafted to match how the business actually works."
+answer: "I advise tech founders and SMBs on the contracts and structures that carry a company from formation to exit: founder and shareholder agreements, SaaS and customer terms, IP assignment, employment and contractor agreements, option plans, financing rounds and M&A, drafted to match how the business actually works."
 updatedAt: 2026-12-03
 related:
   - label: "What is a fractional GC?"
@@ -33,12 +33,12 @@ Early legal work is about decisions that are hard to change later. Before or soo
 
 - **A founders' or shareholders' agreement** covering equity split, vesting, decision-making and what happens if a founder leaves.
 - **IP assignment** from every founder, so the company owns what it is building.
-- **Employment and contractor agreements** with confidentiality, invention assignment and non-solicitation terms suited to Israeli law.
+- **Employment and contractor agreements** with confidentiality, invention assignment and non-solicitation terms suited to the law that governs them.
 - **Customer-facing terms**, such as SaaS terms, a privacy policy and, where needed, a data processing agreement.
 
 I have worked with founders on these foundations since 2013. Each of them is far cheaper to put in place early than to repair during a financing round or an exit.
 
-## How should Israeli startups protect their IP?
+## How should startups protect their IP?
 
 Investors and acquirers will ask one question first: does the company own its technology? To answer yes:
 

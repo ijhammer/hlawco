@@ -1,13 +1,13 @@
 ---
 title: "Yitzy Hammer | FinTech, Web3 & Financial Regulation"
-description: "Yitzy Hammer advises fintech, payments, crypto and Web3 companies on Israeli and international financial regulation: licensing, securities, AML and MiCA."
+description: "Yitzy Hammer advises fintech, payments, crypto and Web3 companies on financial regulation in the US, the EU and Israel: licensing, securities, AML and MiCA."
 slug: "fintech-regulation"
 h1: "FinTech, Web3 & Financial Regulation Experience"
 serviceType: "FinTech and financial regulatory advice"
-answer: "Yitzy Hammer has advised fintech, crypto and Web3 companies for years, as a Partner at DLT LAW and in his own practice. That experience now helps founders building payments, lending, digital asset and other financial products understand their licensing, securities and anti-money laundering exposure before they launch, in Israel and abroad."
+answer: "Yitzy Hammer has advised fintech, crypto and Web3 companies for years, as a Partner at DLT LAW and in his own practice. That experience now helps founders building payments, lending, digital asset and other financial products understand their licensing, securities and anti-money laundering exposure before they launch, wherever they operate."
 updatedAt: 2026-12-03
 related:
-  - label: "MiCA in practice: a guide for Israeli FinTech and Web3 companies"
+  - label: "MiCA in practice: for crypto and FinTech companies outside the EU"
     href: "/guides/mica-guide-israeli-companies"
   - label: "AI Governance"
     href: "/ai-governance"
@@ -49,7 +49,7 @@ There is no single test that works everywhere. Regulators look at substance: how
 
 ## What does MiCA mean for crypto businesses serving Europe?
 
-The EU's Markets in Crypto-Assets Regulation (MiCA) created a single licensing framework for crypto-asset issuers and service providers across the EU. For Israeli companies, MiCA mostly matters in two ways: if you want to actively serve EU customers, and if you issue a token or stablecoin that will be offered in the EU. Both usually require an EU-authorised entity or partner. For the full late 2026 picture, including reverse solicitation, stablecoins and the licence vs partner vs geo-blocking choice, see my guide [MiCA in practice for Israeli FinTech and Web3 companies](/guides/mica-guide-israeli-companies).
+The EU's Markets in Crypto-Assets Regulation (MiCA) created a single licensing framework for crypto-asset issuers and service providers across the EU. For companies outside the EU, MiCA mostly matters in two ways: if you want to actively serve EU customers, and if you issue a token or stablecoin that will be offered in the EU. Both usually require an EU-authorised entity or partner. For the full late 2026 picture, including reverse solicitation, stablecoins and the licence vs partner vs geo-blocking choice, see my guide [MiCA in practice for crypto and FinTech companies outside the EU](/guides/mica-guide-israeli-companies).
 
 ## What anti-money laundering obligations apply?
 
