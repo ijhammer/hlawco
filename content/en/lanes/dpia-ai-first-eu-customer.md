@@ -41,6 +41,8 @@ faqs:
 
 Picture the moment. Your first EU customer has said yes. Then their procurement team sends over a security and privacy questionnaire, and one line asks: "Have you carried out a DPIA for this AI system?"
 
+A quick personal note. My first piece on EU privacy law came out in May 2014, when I was a law student at IDC Herzliya. The EU's top court had just ruled in Google v. Spain that people can ask search engines to delist outdated or irrelevant results about them. I wrote about it on my Times of Israel blog in [The right to be forgotten](https://blogs.timesofisrael.com/the-right-to-be-forgotten-2/). Back then I thought the ruling threatened free speech and predicted not much would change in practice. Four years later GDPR wrote that right into law, and a lot changed. Today I help founders work through that same EU regime, and a DPIA is where it gets practical.
+
 A DPIA is a data protection impact assessment. In Hebrew, the Privacy Protection Authority calls it תסקיר השפעה על הפרטיות. It is a working document, not a form: what your system does with personal data, what could go wrong for the people involved, and what you do about it, before the system goes live.
 
 So where do things stand? In Israel, no statute requires one before you use an AI system, but the Privacy Protection Authority recommends it, and a good part of it overlaps with a document you must keep anyway. Under the GDPR, a DPIA is mandatory when processing is likely to be high risk, and many AI uses are. And in most vendor deals, the DPIA is your customer's job. Your job is to give them what they need to do it.
