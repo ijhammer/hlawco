@@ -1,11 +1,11 @@
 ---
-title: "Yitzy Hammer | The EU AI Act: A Guide for Israeli Companies"
-description: "Yitzy Hammer explains the EU AI Act for Israeli companies: who it applies to, risk categories, provider and deployer duties, timelines, fines and first steps."
+title: "Yitzy Hammer | The EU AI Act: A Guide for Companies Outside the EU"
+description: "Yitzy Hammer explains the EU AI Act for companies outside the EU: who it applies to, risk categories, provider and deployer duties, timelines, fines and first steps."
 slug: "eu-ai-act"
 kind: "guide"
-h1: "The EU AI Act: A Guide for Israeli Companies"
+h1: "The EU AI Act: A Guide for Companies Outside the EU"
 serviceType: "EU AI Act guidance"
-answer: "The EU AI Act regulates AI systems by risk level and applies to Israeli companies whose AI systems are placed on the EU market or whose outputs are used in the EU. Some practices are banned, high-risk systems carry heavy compliance duties, and many others mainly require transparency. The first step is an inventory of your AI systems and roles."
+answer: "The EU AI Act regulates AI systems by risk level and applies to companies outside the EU whose AI systems are placed on the EU market or whose outputs are used in the EU. Some practices are banned, high-risk systems carry heavy compliance duties, and many others mainly require transparency. The first step is an inventory of your AI systems and roles."
 image: "eu-ai-act"
 imageAlt: "Editorial ink illustration: a founder carries a box holding a glowing brain across a bridge toward robed judges who hold up a stepped pyramid, beneath an arch crowned with the EU stars."
 updatedAt: 2026-12-03
@@ -34,7 +34,7 @@ faqs:
 
 The EU AI Act, Regulation (EU) 2024/1689, is the first comprehensive law regulating artificial intelligence. It entered into force on 1 August 2024 and applies in stages. Rather than regulating AI as a technology, it regulates uses of AI according to the risk they pose to health, safety and fundamental rights.
 
-## Does the EU AI Act apply to Israeli companies?
+## Does the EU AI Act apply to companies outside the EU?
 
 Often, yes. The Act applies to:
 
@@ -42,7 +42,7 @@ Often, yes. The Act applies to:
 - **deployers** of AI systems located in the EU;
 - **providers and deployers outside the EU** when the output of their AI system is used in the EU.
 
-So an Israeli company selling an AI-powered product to European customers, or whose AI outputs are used in Europe, should assume the Act is relevant until it has checked.
+So a company outside the EU selling an AI-powered product to European customers, or whose AI outputs are used in Europe, should assume the Act is relevant until it has checked.
 
 ## How does the Act classify AI systems?
 
@@ -84,7 +84,7 @@ Fines can reach 35 million euros or 7% of worldwide annual turnover for prohibit
 
 They overlap but do different jobs. The AI Act governs the AI system itself, while the GDPR and Israel's Protection of Privacy Law govern the personal data that goes into and comes out of it. An AI product used in Europe will often need to meet both. For the privacy side, see [Data Privacy](/data-privacy) and, in Hebrew, the guide on [Amendments 13 and 15 and AI](/he/guides/amendment-13-ai).
 
-## Where should an Israeli company start?
+## Where should you start?
 
 1. **Inventory**: list the AI systems you build, buy and use, and where their outputs are used.
 2. **Roles**: for each system, decide whether you are a provider, a deployer, or both.

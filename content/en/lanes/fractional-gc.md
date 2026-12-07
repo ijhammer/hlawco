@@ -5,7 +5,7 @@ slug: "fractional-gc"
 kind: "guide"
 h1: "What Is a Fractional General Counsel?"
 serviceType: "Fractional general counsel"
-answer: "A fractional general counsel is a senior lawyer who works as part of your team on an ongoing, part-time basis. Yitzy Hammer acts as fractional GC for Israeli founders and SMBs, handling contracts, policies, AI governance and legal risk. Yitzy Hammer does not bill by the hour: each engagement is scoped from scratch around what the company actually needs."
+answer: "A fractional general counsel is a senior lawyer who works as part of your team on an ongoing, part-time basis. I act as fractional GC for founders and SMBs, handling contracts, policies, AI governance and legal risk. I do not bill by the hour: each engagement is scoped from scratch around what the company actually needs."
 image: "fractional-gc"
 imageAlt: "Editorial ink illustration: a mountain of paperwork piled against a classical law firm building, while two young founders and their lawyer work together on a machine of gears."
 updatedAt: 2026-12-03
@@ -73,7 +73,7 @@ In practice the three work together. A fractional GC handles the day-to-day and 
 
 ## How does working with me work?
 
-I have advised founders since 2013. I work as a fractional GC with Israeli founders and SMBs, and I also take on defined projects, such as an AI policy package or an EU AI Act readiness review.
+I have advised founders since 2013. I work as a fractional GC with founders and SMBs, and I also take on defined projects, such as an AI policy package or an EU AI Act readiness review.
 
 **I don't believe in hourly billing.** It rewards time spent rather than problems solved, and it makes clients think twice before picking up the phone, which is exactly when a lawyer is most useful. Instead, I scope every engagement from scratch. We start with a conversation about the business, what is coming up over the next months and where the legal risk sits, and we agree the scope before any work begins. Depending on the work, that is usually a fixed-fee project or a monthly global retainer.
 

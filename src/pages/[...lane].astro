@@ -54,7 +54,12 @@ const jsonLd = {
           serviceType: d.serviceType,
           description: d.answer,
           provider: { '@id': ORG['@id'] },
-          areaServed: 'Israel',
+          areaServed: [
+            { '@type': 'Country', name: 'Israel' },
+            { '@type': 'Place', name: 'European Union' },
+            { '@type': 'Country', name: 'United States' },
+            { '@type': 'Place', name: 'Worldwide' },
+          ],
           url: canonical,
         },
     {
