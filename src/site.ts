@@ -15,6 +15,7 @@ export const SAME_AS = [
   'https://www.youtube.com/@byndthecode',
   'https://open.spotify.com/show/7x77TlOnI7BSz4fnIkhvVs',
   'https://podcasts.apple.com/il/podcast/beyond-the-code/id1673598418',
+  'https://chambers.com/lawyer/yitzy-hammer-fintech-49:27620898',
 ];
 
 export const ORG = {
@@ -48,6 +49,7 @@ export const PERSON = {
     'Israel Privacy Protection Law Amendment 15 (draft)',
     'NFT intellectual property law',
   ],
+  award: "Individually ranked Band 3 in FinTech Legal (Israel) in Chambers FinTech 2027",
   sameAs: SAME_AS,
 };
 

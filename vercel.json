@@ -13,6 +13,11 @@
       "source": "/he/",
       "destination": "/he/guides",
       "statusCode": 301
+    },
+    {
+      "source": "/he/guides/nft-ip-law-yuga-labs-ripps",
+      "destination": "/he/guides/nft-ip-yuga-labs-ripps",
+      "statusCode": 301
     }
   ],
   "rewrites": [

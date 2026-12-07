@@ -26,6 +26,8 @@ const guides = defineCollection({
     imageAlt: z.string().optional(),
     license: z.string().url().optional(),
     creditText: z.string().optional(),
+    kind: z.enum(['guide', 'article']).optional(),
+    related: z.array(z.object({ label: z.string(), href: z.string() })).default([]),
   }),
 });
 
