@@ -6,7 +6,7 @@ description: "תבנית חינמית להעתקה של מדיניות שימו�
 slug: "ai-usage-policy-template-2026"
 publishedAt: 2026-12-03
 image: "ai-usage-policy-template-2026"
-imageAlt: "איור בשחור לבן: רובוטים עם תגי אישור עומדים בתור מאחורי חבל, שופט בוחן אותם בזכוכית מגדלת, ומנהל מחייך מחלק לעובדים את מסמך המדיניות ליד לוח שכתוב עליו AI RULES."
+imageAlt: "קריקטורה בשחור לבן: קוף שופט בפאת עורך דין חותך במספריים הר של קלסרים משפטיים נפוחים עד לרשימת בדיקה של עמוד אחד, ומייסד מחייך מחזיק את הדף."
 updatedAt: 2026-12-03
 bodyHeader: true
 # No English translation yet. If one is published, add englishCanonicalUrl (it drives hreflang, translationOfWork and the English link).
@@ -20,7 +20,7 @@ creditText: "Yitzy Hammer, Beyond the Code (byndthecode.substack.com) and hlawco
 
 *עמוד קשור באנגלית: [<span dir="ltr">AI Governance</span>](/ai-governance).*
 
-<figure class="hero-img"><picture><source srcset="/images/guides/ai-usage-policy-template-2026.webp" type="image/webp"><img src="/images/guides/ai-usage-policy-template-2026.jpg" alt="איור בשחור לבן: רובוטים עם תגי אישור עומדים בתור מאחורי חבל, שופט בוחן אותם בזכוכית מגדלת, ומנהל מחייך מחלק לעובדים את מסמך המדיניות ליד לוח שכתוב עליו AI RULES." width="1280" height="720" loading="eager" decoding="async" fetchpriority="high"></picture></figure>
+<figure class="hero-img"><picture><source srcset="/images/guides/ai-usage-policy-template-2026.webp" type="image/webp"><img src="/images/guides/ai-usage-policy-template-2026.jpg" alt="קריקטורה בשחור לבן: קוף שופט בפאת עורך דין חותך במספריים הר של קלסרים משפטיים נפוחים עד לרשימת בדיקה של עמוד אחד, ומייסד מחייך מחזיק את הדף." width="1280" height="720" loading="eager" decoding="async" fetchpriority="high"></picture></figure>
 
 ## מה זה
 

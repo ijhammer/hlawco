@@ -9,7 +9,7 @@ answer: "Israeli law has no general duty to carry out a privacy impact assessmen
 publishedAt: 2026-12-07
 updatedAt: 2026-12-07
 image: "dpia-ai-first-eu-customer"
-imageAlt: "Editorial ink cartoon: a stern examiner holds up an X-ray of an AI chatbot packed with faces, passports and medical files, labeled DPIA, while a sweaty founder stares in horror and the AI lies on an exam table in a hospital gown."
+imageAlt: "Editorial cartoon: a judge ape in a barrister wig hits a red stop button at an airport X-ray, and the screen shows a mess of documents inside an AI cube, while a worried founder watches and a plane waits outside."
 heUrl: "https://www.hlawco.com/he/guides/dpia-ai-first-eu-customer"
 related:
   - label: "Data Privacy"

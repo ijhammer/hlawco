@@ -7,7 +7,7 @@ h1: "What Is a Fractional General Counsel?"
 serviceType: "Fractional general counsel"
 answer: "A fractional general counsel is a senior lawyer who works as part of your team on an ongoing, part-time basis. I act as fractional GC for founders and SMBs, handling contracts, policies, AI governance and legal risk. I do not bill by the hour: each engagement is scoped from scratch around what the company actually needs."
 image: "fractional-gc"
-imageAlt: "Editorial ink illustration: a mountain of paperwork piled against a classical law firm building, while two young founders and their lawyer work together on a machine of gears."
+imageAlt: "Editorial cartoon: a judge ape in a barrister wig works at a startup desk with two founders on a machine of gears, while outside a classical BigLaw building overflows with paperwork and hourglasses."
 updatedAt: 2026-12-03
 related:
   - label: "AI Governance"
