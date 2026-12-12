@@ -1,6 +1,7 @@
 ---
 // /guides: one entry point for every English guide, article and practice-area page, the Hebrew guides and the newsletter.
 import PageLayout from '../layouts/PageLayout.astro';
+import PdfSpotlight from '../components/PdfSpotlight.astro';
 import { SITE, PERSON, ORG, lanePages, publishedGuides, guideUrl, lastMod } from '../site';
 
 const lanes = await lanePages();
@@ -51,6 +52,20 @@ const jsonLd = {
     <h1>Guides &amp; Articles</h1>
     <p class="lede">Practical notes for founders and companies working with AI, data and emerging technology. Start here for every guide and article on the site, in English and Hebrew, plus the newsletter for what changed this week.</p>
   </header>
+
+  <section class="wrap pdf-spotlight" aria-labelledby="pdf-spotlight-title">
+    <PdfSpotlight
+      kicker="FREE ONE-PAGE PDF"
+      title="AI for Israeli Lawyers: Do's & Don'ts"
+      copy="A practical one-page reference on confidentiality, Israel Bar ethics, Amendment 13 privacy rules, and safe daily AI habits for Israeli law firms. Free to download, print, or share."
+      image="/downloads/ai-for-israeli-lawyers-en-preview.webp"
+      imageAlt="Page 1 of the free one-page PDF, AI for Israeli Lawyers: Do's & Don'ts"
+      pdf="/downloads/hlawco-ai-for-israeli-lawyers-en.pdf"
+      downloadName="hlawco-ai-for-israeli-lawyers-en.pdf"
+      cta="Download PDF (1 page, A4)"
+      openLabel="Open in browser"
+    />
+  </section>
 
   <section class="wrap block">
     <h2>Guides</h2>
@@ -137,6 +152,7 @@ const jsonLd = {
 .eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gray); margin-bottom: 1rem; }
 h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
 .lede { margin-top: 1.2rem; font-size: 1.08rem; line-height: 1.8; color: var(--gray); max-width: 660px; }
+.pdf-spotlight { margin-top: 2.4rem; }
 .block { margin-top: 3.2rem; }
 .block h2 { font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gray); margin-bottom: 1.1rem; }
 .block h2 span { letter-spacing: 0; text-transform: none; margin-inline-start: .5rem; font-family: 'Heebo', var(--font); }

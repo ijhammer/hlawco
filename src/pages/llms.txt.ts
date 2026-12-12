@@ -20,6 +20,10 @@ export async function GET() {
 - [Guides & Articles](${SITE}/guides): one page linking every English guide, article, practice area, Hebrew guide and the Beyond the Code Brief newsletter
 - [Hebrew guides and articles / מדריכים וכתבות בעברית](${SITE}/he/guides): index of all Hebrew guides
 
+## Free downloads
+- [AI for Israeli Lawyers: Do's & Don'ts](${SITE}/downloads/hlawco-ai-for-israeli-lawyers-en.pdf): a practical one-page A4 reference on confidentiality, Israel Bar ethics, Amendment 13 privacy rules, and safe daily AI habits for Israeli law firms. Free to download, print, or share.
+- [AI לעורכי דין בישראל: עשה ואל תעשה](${SITE}/downloads/hlawco-ai-for-israeli-lawyers-he.pdf): מדריך מרוכז בעמוד אחד (A4) על חיסיון, אתיקה של לשכת עורכי הדין, תיקון 13 לחוק הגנת הפרטיות והרגלי עבודה בטוחים עם AI במשרדי עורכי דין. חופשי להורדה, הדפסה ושיתוף.
+
 ## Practice areas
 ${lanes.filter((l) => l.data.kind === 'practice').map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}
 
