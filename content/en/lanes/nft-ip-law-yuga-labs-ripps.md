@@ -15,6 +15,8 @@ related:
   - label: "Hebrew version: הוא רצה 5 אתריום כדי לדבר איתי"
     href: "/he/guides/nft-ip-yuga-labs-ripps"
     lang: "he"
+  - label: "Bitcoin and quantum computing: what is real, what is hype"
+    href: "/guides/bitcoin-quantum-risk-explained"
   - label: "Degen Mode: legal services, minted as NFTs"
     href: "/degen-mode.html"
   - label: "Commercial, Technology & IP Experience"
