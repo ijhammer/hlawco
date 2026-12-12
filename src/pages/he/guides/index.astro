@@ -41,8 +41,8 @@ const jsonLd = {
       <PdfSpotlight
         title="AI לעורכי דין בישראל: עשה ואל תעשה"
         copy="חיסיון, אתיקה של לשכת עורכי הדין, תיקון 13 והרגלי עבודה בטוחים עם AI בעמוד אחד להדפסה."
-        image="/downloads/ai-for-israeli-lawyers-cover.webp"
-        imageAlt="איור שער לדף העזר AI לעורכי דין בישראל: עשה ואל תעשה"
+        image="/downloads/ai-for-israeli-lawyers-cover-he.webp"
+        imageAlt="שער מדריך מעשי, AI לעורכי דין בישראל: עשה ואל תעשה"
         pdf="/downloads/hlawco-ai-for-israeli-lawyers-he.pdf"
         downloadName="hlawco-ai-for-israeli-lawyers-he.pdf"
         cta="להורדת ה-PDF"
@@ -51,8 +51,8 @@ const jsonLd = {
       <PdfSpotlight
         title="AI לרואי חשבון ויועצי מס בישראל"
         copy="חובת סודיות, כללי שע״ם, תיקון 13 ואיזה כלי AI מתאים לאיזה מידע של לקוחות בעמוד אחד להדפסה."
-        image="/downloads/ai-for-israeli-accountants-cover.webp"
-        imageAlt="איור דיו של שופט קוף ליד שולחן עם פנקסים ומחשבון, שעוצר יד רובוטית היוצאת ממחשב נייד"
+        image="/downloads/ai-for-israeli-accountants-cover-he.webp"
+        imageAlt="שער מדריך מעשי, AI לרואי חשבון ויועצי מס בישראל"
         pdf="/downloads/hlawco-ai-for-israeli-accountants-he.pdf"
         downloadName="hlawco-ai-for-israeli-accountants-he.pdf"
         cta="להורדת ה-PDF"
@@ -90,7 +90,7 @@ h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.15;
 .lede { margin-top: 1.2rem; font-size: 1.1rem; line-height: 1.8; color: var(--gray); max-width: 600px; }
 .pdf-spotlight { margin-bottom: 1.35rem; }
 .pdf-label { font-size: .72rem; font-weight: 700; letter-spacing: .12em; color: var(--gray); margin-bottom: .65rem; }
-.pdf-stack { display: grid; gap: 14px; }
+.pdf-stack { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: stretch; }
 .list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: stretch; }
 .list li { display: flex; }
 .card { display: block; flex: 1; width: 100%; background: #fff; border: 1px solid var(--border); border-radius: 18px;
@@ -103,6 +103,7 @@ h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.15;
 .card time { display: block; margin-top: 1rem; font-size: .78rem; color: var(--gray); }
 .empty { color: var(--gray); }
 @media (max-width: 760px) {
+  .pdf-stack { grid-template-columns: 1fr; }
   .list { grid-template-columns: 1fr; }
   .wrap { padding: 0 1.5rem; }
 }
