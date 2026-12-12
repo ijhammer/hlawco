@@ -76,10 +76,8 @@ a:focus-visible { outline: 2px solid var(--black); outline-offset: 2px; }
 .nav-logo { font-family: var(--font); font-style: italic; font-weight: 500; font-size: 1.3rem; letter-spacing: -0.01em; color: var(--black); text-decoration: none; }
 .nav-logo span { color: var(--blue); }
 .nav-links { display: flex; gap: 2.3rem; list-style: none; align-items: center; }
-.nav-links a { font-size: 0.82rem; font-weight: 500; color: var(--black); text-decoration: none; transition: color .2s; }
+.nav-links a { font-size: 0.82rem; font-weight: 500; color: var(--black); text-decoration: none; white-space: nowrap; transition: color .2s; }
 .nav-links a:hover { color: var(--gray); }
-.nav-degen { font-size: 0.75rem; font-weight: 600; color: var(--white); background: var(--black);
-  padding: 0.6rem 1.3rem; border-radius: 999px; text-decoration: none; }
 .nav-burger { display: none; background: none; border: 0; padding: 10px; margin-left: 0.6rem; cursor: pointer; color: var(--black); }
 .nav-burger span { display: block; width: 22px; height: 2px; background: currentColor; border-radius: 2px; transition: transform .25s, opacity .2s; }
 .nav-burger span + span { margin-top: 5px; }
@@ -106,13 +104,11 @@ main { padding-top: 72px; }
 .footer-sites a:hover { color: var(--white); }
 .footer-bottom { max-width: 1200px; margin: 1.75rem auto 0; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.08); font-size: .72rem; }
 
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   .nav { padding: 0 1.5rem; }
   .nav-links { display: none; }
   .nav-burger { display: block; }
   .nav-logo { white-space: nowrap; font-size: 1.1rem; }
-  .nav-degen { white-space: nowrap; padding: 0.55rem 1rem; }
-  .nav-degen { margin-left: auto; }
   .nav.open { background: var(--white); }
   .nav.open .nav-links {
     display: flex; flex-direction: column; align-items: flex-start; gap: 1.4rem;
@@ -121,6 +117,8 @@ main { padding-top: 72px; }
     border-bottom: 1px solid rgba(26,24,22,0.08); box-shadow: 0 12px 24px rgba(26,24,22,0.08);
   }
   .nav.open .nav-links a { font-size: 1.05rem; }
+}
+@media (max-width: 900px) {
   .footer { padding: 3rem 1.5rem 2rem; }
 }
 </style>
@@ -134,9 +132,9 @@ main { padding-top: 72px; }
     <li><a href="/podcast.html">Podcast</a></li>
     <li><a href="/media.html">Media</a></li>
     <li><a href="/guides">Guides &amp; Articles</a></li>
+    <li><a href="/degen-mode.html">Degen Mode</a></li>
     <li><a href="/he/guides" lang="he" dir="rtl">עברית</a></li>
   </ul>
-  <a href="/degen-mode.html" class="nav-degen">Degen Mode 🔥</a>
   <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav>
 <main><slot /></main>
@@ -151,6 +149,7 @@ main { padding-top: 72px; }
       <p class="footer-h">Connect</p>
       <a href="/about.html">About</a>
       <a href="/guides">Guides &amp; Articles</a>
+      <a href="/degen-mode.html">Degen Mode</a>
       <a href="https://www.linkedin.com/in/ijhammer/" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a href="mailto:yitzy@hlawco.com">yitzy@hlawco.com</a>
     </div>
