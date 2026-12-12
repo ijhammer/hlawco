@@ -33,7 +33,7 @@ export const PERSON = {
   '@type': 'Person',
   '@id': `${SITE}/#person`,
   name: 'Yitzy Hammer',
-  alternateName: ['יצי המר', 'עו"ד יצי המר'],
+  alternateName: ['יצי המר', 'עו״ד יצי המר'],
   url: `${SITE}/`,
   email: 'yitzy@hlawco.com',
   jobTitle: 'Emerging Technology Lawyer',
@@ -67,7 +67,7 @@ export const PERSON = {
 
 export async function lanePages() {
   const all = await getCollection('lanes');
-  const order = ['ai-governance', 'data-privacy', 'commercial-tech', 'fintech-regulation', 'eu-ai-act', 'fractional-gc', 'why-hourly-billing-is-broken-ai-era', 'guides/mica-guide-israeli-companies', 'guides/nft-ip-law-yuga-labs-ripps', 'guides/dpia-ai-first-eu-customer', 'guides/bitcoin-quantum-risk-explained'];
+  const order = ['ai-governance', 'data-privacy', 'commercial-tech', 'fintech-regulation', 'eu-ai-act', 'fractional-gc', 'why-hourly-billing-is-broken-ai-era', 'guides/mica-guide-israeli-companies', 'guides/nft-ip-law-yuga-labs-ripps', 'guides/dpia-ai-first-eu-customer', 'guides/bitcoin-quantum-risk-explained', 'guides/israel-privacy-enforcement-ai-amendment-13'];
   return all.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
 }
 

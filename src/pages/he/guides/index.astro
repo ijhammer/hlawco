@@ -40,6 +40,12 @@ const jsonLd = {
       {guides.map((g) => (
         <li>
           <a href={`/he/guides/${g.id}`} class="card">
+            {g.data.image && (
+              <picture class="thumb">
+                <source srcset={`/images/guides/${g.data.image}.webp`} type="image/webp" />
+                <img src={`/images/guides/${g.data.image}.jpg`} alt={g.data.imageAlt ?? ''} width="1200" height="675" loading="lazy" decoding="async" />
+              </picture>
+            )}
             <h2>{g.data.title}</h2>
             <p>{g.data.description}</p>
             <time datetime={lastMod(g).toISOString()}>{heDate(lastMod(g))}</time>
@@ -51,16 +57,24 @@ const jsonLd = {
 </GuideLayout>
 
 <style>
+.wrap { max-width: 1000px; padding: 0 2rem; }
 .hero { padding-top: 5rem; padding-bottom: 3rem; }
 .eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .12em; color: var(--gray); margin-bottom: 1rem; }
 h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
 .lede { margin-top: 1.2rem; font-size: 1.1rem; line-height: 1.8; color: var(--gray); max-width: 600px; }
-.list { list-style: none; display: grid; gap: 1rem; }
-.card { display: block; background: #fff; border: 1px solid var(--border); border-radius: 18px;
+.list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: stretch; }
+.list li { display: flex; }
+.card { display: block; flex: 1; width: 100%; background: #fff; border: 1px solid var(--border); border-radius: 18px;
   padding: 1.8rem 2rem; text-decoration: none; color: inherit; transition: transform .2s, box-shadow .2s; }
+.thumb { display: block; margin-bottom: 1.15rem; line-height: 0; }
+.thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--border); border-radius: 6px; background: var(--off); }
 .card:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(26,24,22,.07); }
 .card h2 { font-size: 1.3rem; font-weight: 700; line-height: 1.4; }
 .card p { margin-top: .6rem; line-height: 1.75; color: var(--gray); }
 .card time { display: block; margin-top: 1rem; font-size: .78rem; color: var(--gray); }
 .empty { color: var(--gray); }
+@media (max-width: 760px) {
+  .list { grid-template-columns: 1fr; }
+  .wrap { padding: 0 1.5rem; }
+}
 </style>
