@@ -7,7 +7,7 @@ export async function GET() {
 
 > Yitzy Hammer is an emerging tech lawyer and fractional GC, advising founders and SMBs since 2013 on AI governance, AI usage policies, the EU AI Act, privacy, and FinTech and crypto. He works with companies worldwide. He practices through Hammer & Co. Law Offices (${SITE}), is a Partner at DLT Law (https://dltlaw.io), and hosts the Beyond the Code podcast (https://beyondthecode.fm) and newsletter (https://byndthecode.substack.com/).
 
-> עו"ד יצי המר הוא עורך דין לטכנולוגיות מתקדמות, המלווה יזמים ומייסדים בהייטק, בלוקצ'יין, קריפטו ובינה מלאכותית מאז 2013. הוא עומד בראש Hammer & Co. (${SITE}), שותף ב-DLT Law (https://dltlaw.io), ומגיש את הפודקאסט והניוזלטר Beyond the Code (https://byndthecode.substack.com/).
+> עו״ד יצי המר הוא עורך דין לטכנולוגיות מתקדמות, המלווה יזמים ומייסדים בהייטק, בלוקצ'יין, קריפטו ובינה מלאכותית מאז 2013. הוא עומד בראש Hammer & Co. (${SITE}), שותף ב-DLT Law (https://dltlaw.io), ומגיש את הפודקאסט והניוזלטר Beyond the Code (https://byndthecode.substack.com/).
 
 > Individually ranked Band 3 in FinTech Legal (Israel) in Chambers FinTech 2027 (https://chambers.com/lawyer/yitzy-hammer-fintech-49:27620898).
 

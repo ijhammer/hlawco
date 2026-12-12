@@ -65,6 +65,15 @@ if (faqs.length) {
     })),
   });
 }
+graph.push({
+  '@type': 'BreadcrumbList',
+  '@id': `${canonical}#breadcrumb`,
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'ראשי', item: `${SITE}/` },
+    { '@type': 'ListItem', position: 2, name: 'מדריכים וכתבות', item: `${SITE}/he/guides` },
+    { '@type': 'ListItem', position: 3, name: d.title, item: canonical },
+  ],
+});
 const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
 ---
 <GuideLayout title={d.seoTitle ?? `Yitzy Hammer | ${d.title}`} description={d.metaDescription ?? `יצי המר: ${d.description}`} canonical={canonical}
@@ -77,15 +86,16 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
         : <a href={d.englishCanonicalUrl} hreflang="en" lang="en" target="_blank" rel="noopener">Read in English on Beyond the Code ↗</a>}</p>
     )}
     {!d.bodyHeader && <>
+    {d.kind === 'article' && <p class="eyebrow">כתבה</p>}
     <h1>{d.title}</h1>
     <p class="lede">{d.description}</p>
     <p class="meta">
-      מאת <a href="/about.html" rel="author">עו"ד יצי המר</a> ·
+      מאת <a href="/about.html" rel="author">עו״ד יצי המר</a> ·
       <time datetime={d.publishedAt.toISOString()}>{heDate(d.publishedAt)}</time>
       {d.updatedAt && <> · עודכן לאחרונה <time datetime={updated.toISOString()}>{heDate(updated)}</time></>}
     </p>
     </>}
-    {d.image && !d.bodyHeader && <figure class="hero-img"><picture><source srcset={`/images/guides/${d.image}.webp`} type="image/webp"><img src={`/images/guides/${d.image}.jpg`} alt={d.imageAlt} width="1280" height="720" loading="eager" decoding="async" fetchpriority="high"></picture></figure>}
+    {d.image && !d.bodyHeader && <figure class="hero-img"><picture><source srcset={`/images/guides/${d.image}.webp`} type="image/webp"><img src={`/images/guides/${d.image}.jpg`} alt={d.imageAlt} width="1200" height="675" loading="eager" decoding="async" fetchpriority="high"></picture></figure>}
     <div class:list={['prose', { 'body-header': d.bodyHeader }]}><Content /></div>
     {d.faqs.length > 0 && (
       <section class="faqs">
@@ -103,6 +113,14 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
       <p>כתבו לי כמה שורות על מה שאתם בונים ובמה אתם צריכים עזרה.</p>
       <a class="btn" href="mailto:yitzy@hlawco.com" dir="ltr">← yitzy@hlawco.com</a>
     </aside>}
+    {d.related.length > 0 && (
+      <nav class="related" aria-label="קשור">
+        <p class="related-title">קשור</p>
+        <ul>
+          {d.related.map((r) => <li><a href={r.href}><bdi>{r.label}</bdi></a></li>)}
+        </ul>
+      </nav>
+    )}
     <p class="disclaimer">המידע במדריך זה הוא כללי בלבד ואינו מהווה ייעוץ משפטי. לשאלות ספציפיות: <a href="mailto:yitzy@hlawco.com">yitzy@hlawco.com</a></p>
   </article>
 </GuideLayout>
@@ -156,6 +174,15 @@ h1 { margin-top: 1.6rem; font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 800; 
 .prose :global(em.draft-note) { font-style: normal; display: block; background: #FFF8E6; border: 1px solid #EEDFB5; border-inline-start: 4px solid #C9A227;
   border-radius: 10px; padding: .8rem 1.1rem; margin: .9rem 0 1.25rem; font-size: .95rem; line-height: 1.8; color: #5A4A1A; }
 @media (max-width: 700px) { .prose :global(table) { font-size: .88rem; } }
+
+.eyebrow { margin-top: 1.6rem; font-size: .72rem; font-weight: 700; color: var(--gray); }
+.eyebrow + h1 { margin-top: .45rem; }
+.related { margin-top: 2.5rem; }
+.related-title { font-size: .72rem; font-weight: 700; color: var(--gray); margin-bottom: .8rem; }
+.related ul { list-style: none; padding: 0; }
+.related li { border-top: 1px solid var(--border); }
+.related a { display: block; padding: .85rem 0; font-size: .92rem; line-height: 1.55; color: var(--black); text-decoration: none; }
+.related a:hover { color: var(--gray); }
 
 .faqs { margin-top: 3.5rem; }
 .faqs h2 { font-size: 1.55rem; font-weight: 700; margin-bottom: 1.2rem; }
