@@ -23,6 +23,8 @@ export async function GET() {
 ## Free downloads
 - [AI for Israeli Lawyers: Do's & Don'ts](${SITE}/downloads/hlawco-ai-for-israeli-lawyers-en.pdf): a practical one-page A4 reference on confidentiality, Israel Bar ethics, Amendment 13 privacy rules, and safe daily AI habits for Israeli law firms. Free to download, print, or share.
 - [AI לעורכי דין בישראל: עשה ואל תעשה](${SITE}/downloads/hlawco-ai-for-israeli-lawyers-he.pdf): מדריך מרוכז בעמוד אחד (A4) על חיסיון, אתיקה של לשכת עורכי הדין, תיקון 13 לחוק הגנת הפרטיות והרגלי עבודה בטוחים עם AI במשרדי עורכי דין. חופשי להורדה, הדפסה ושיתוף.
+- [AI for Israeli Accountants & Tax Advisors](${SITE}/downloads/hlawco-ai-for-israeli-accountants-en.pdf): a one-page A4 reference on statutory confidentiality, Shaam rules, Amendment 13, and which AI tool fits which client data. Free to download, print, or share.
+- [AI לרואי חשבון ויועצי מס בישראל](${SITE}/downloads/hlawco-ai-for-israeli-accountants-he.pdf): דף עזר בעמוד אחד (A4) על חובת סודיות, כללי שע״ם, תיקון 13 ואיזה כלי AI מתאים לאיזה מידע של לקוחות. חופשי להורדה, הדפסה ושיתוף.
 
 ## Practice areas
 ${lanes.filter((l) => l.data.kind === 'practice').map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}

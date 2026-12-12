@@ -1,7 +1,6 @@
 ---
 // Compact free one-page PDF strip. Ungated. Sits above the guide grid on /guides and /he/guides.
 interface Props {
-  kicker: string;
   title: string;
   copy: string;
   image: string;
@@ -11,15 +10,14 @@ interface Props {
   cta: string;
   openLabel: string;
 }
-const { kicker, title, copy, image, imageAlt, pdf, downloadName, cta, openLabel } = Astro.props;
+const { title, copy, image, imageAlt, pdf, downloadName, cta, openLabel } = Astro.props;
 ---
 <article class="pdf-card">
   <a class="pdf-preview" href={pdf} target="_blank" rel="noopener">
     <img src={image} alt={imageAlt} width="800" height="450" loading="eager" decoding="async" />
   </a>
   <div class="pdf-copy">
-    <p class="pdf-kicker">{kicker}</p>
-    <h2 id="pdf-spotlight-title">{title}</h2>
+    <h2>{title}</h2>
     <p class="pdf-lede">{copy}</p>
     <div class="pdf-actions">
       <a class="pdf-btn" href={pdf} download={downloadName}>{cta}</a>
@@ -56,14 +54,6 @@ const { kicker, title, copy, image, imageAlt, pdf, downloadName, cta, openLabel 
   background: var(--off);
 }
 .pdf-preview:hover img { border-color: var(--black); }
-.pdf-kicker {
-  font-size: .68rem;
-  font-weight: 700;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: var(--gray);
-  margin-bottom: .28rem;
-}
 .pdf-card h2 {
   font-size: 1.22rem;
   font-weight: 800;
@@ -105,7 +95,6 @@ const { kicker, title, copy, image, imageAlt, pdf, downloadName, cta, openLabel 
   text-underline-offset: 3px;
 }
 .pdf-open:hover { color: var(--black); text-decoration: underline; }
-:global(html[dir="rtl"]) .pdf-kicker { letter-spacing: .08em; text-transform: none; }
 :global(html[dir="rtl"]) .pdf-card h2 { letter-spacing: -0.01em; }
 @media (max-width: 760px) {
   .pdf-card {

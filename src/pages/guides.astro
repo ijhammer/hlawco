@@ -53,18 +53,30 @@ const jsonLd = {
     <p class="lede">Practical notes for founders and companies working with AI, data and emerging technology. Start here for every guide and article on the site, in English and Hebrew, plus the newsletter for what changed this week.</p>
   </header>
 
-  <section class="wrap pdf-spotlight" aria-labelledby="pdf-spotlight-title">
-    <PdfSpotlight
-      kicker="FREE ONE-PAGE PDF"
-      title="AI for Israeli Lawyers: Do's & Don'ts"
-      copy="Confidentiality, Israel Bar ethics, Amendment 13, and safe daily AI habits on one printable page."
-      image="/downloads/ai-for-israeli-lawyers-cover.webp"
-      imageAlt="Cover illustration for AI for Israeli Lawyers: Do's & Don'ts"
-      pdf="/downloads/hlawco-ai-for-israeli-lawyers-en.pdf"
-      downloadName="hlawco-ai-for-israeli-lawyers-en.pdf"
-      cta="Download PDF"
-      openLabel="Open in browser"
-    />
+  <section class="wrap pdf-spotlight" aria-labelledby="pdf-downloads-label">
+    <p class="pdf-label" id="pdf-downloads-label">FREE ONE-PAGE PDFS</p>
+    <div class="pdf-stack">
+      <PdfSpotlight
+        title="AI for Israeli Lawyers: Do's & Don'ts"
+        copy="Confidentiality, Israel Bar ethics, Amendment 13, and safe daily AI habits on one printable page."
+        image="/downloads/ai-for-israeli-lawyers-cover.webp"
+        imageAlt="Cover illustration for AI for Israeli Lawyers: Do's & Don'ts"
+        pdf="/downloads/hlawco-ai-for-israeli-lawyers-en.pdf"
+        downloadName="hlawco-ai-for-israeli-lawyers-en.pdf"
+        cta="Download PDF"
+        openLabel="Open in browser"
+      />
+      <PdfSpotlight
+        title="AI for Israeli Accountants & Tax Advisors"
+        copy="Statutory confidentiality, Shaam rules, Amendment 13, and which AI tool fits which client data on one printable page."
+        image="/downloads/ai-for-israeli-accountants-cover.webp"
+        imageAlt="Editorial ink illustration of an ape judge at a desk with ledgers and a calculator stopping a robot hand from reaching out of a laptop"
+        pdf="/downloads/hlawco-ai-for-israeli-accountants-en.pdf"
+        downloadName="hlawco-ai-for-israeli-accountants-en.pdf"
+        cta="Download PDF"
+        openLabel="Open in browser"
+      />
+    </div>
   </section>
 
   <section class="wrap block">
@@ -153,6 +165,8 @@ const jsonLd = {
 h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
 .lede { margin-top: 1.2rem; font-size: 1.08rem; line-height: 1.8; color: var(--gray); max-width: 660px; }
 .pdf-spotlight { margin-top: .35rem; }
+.pdf-label { font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gray); margin-bottom: .65rem; }
+.pdf-stack { display: grid; gap: 14px; }
 .pdf-spotlight + .block { margin-top: 1.35rem; }
 .block { margin-top: 3.2rem; }
 .block h2 { font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gray); margin-bottom: 1.1rem; }
