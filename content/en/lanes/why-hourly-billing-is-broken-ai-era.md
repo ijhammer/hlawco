@@ -8,7 +8,7 @@ serviceType: "Fixed-fee legal counsel"
 answer: "Hourly billing ties a lawyer's income to time spent, not to problems solved. That makes clients hesitate before asking questions, and in the AI era it gets worse: the faster a lawyer works with AI, the less they earn. Fixed fees and global retainers reward speed, clarity and early involvement instead."
 publishedAt: 2026-12-03
 image: "hourly-billing"
-imageAlt: "Editorial ink illustration: frantic lawyers chained to an hourglass and a stopwatch amid piles of invoices, while one man calmly taps the hull of a giant ship with a hammer."
+imageAlt: "Editorial cartoon: a judge ape in a barrister wig smashes a grandfather clock marked with dollar signs using a gavel, while two top-hatted lawyers wrestle a giant hourglass and invoices fly."
 updatedAt: 2026-12-03
 heUrl: "https://www.hlawco.com/he/guides/fixed-fee-legal-counsel-ai-era"
 related:

@@ -5,7 +5,7 @@ description: "רשימת הכנה קצרה למייסדים: אילו מסמכי
 slug: "first-meeting-startup-lawyer"
 publishedAt: 2026-12-02
 image: "first-meeting-startup-lawyer"
-imageAlt: "איור בשחור לבן: שני יזמים צעירים ונלהבים מציגים דגם של טיל לעורך דין מחייך ליד שולחן עם תרשים עוגה, ולצידם שעון ישן וקליפות בננה על הרצפה."
+imageAlt: "קריקטורה בדיו: מייסד מוצף בניירות שעפים יושב מול קוף שופט רגוע בפאת עורך דין, ושתי כוסות קפה על שולחן בית קפה ביניהם."
 updatedAt: 2026-12-02
 lang: "he"
 # englishCanonicalUrl: "https://byndthecode.substack.com/p/<english-post-slug>"
