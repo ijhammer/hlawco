@@ -1,5 +1,6 @@
 ---
 import GuideLayout from '../../../layouts/GuideLayout.astro';
+import PdfSpotlight from '../../../components/PdfSpotlight.astro';
 import { SITE, PERSON, publishedGuides, guideUrl, heDate, lastMod } from '../../../site';
 
 const guides = await publishedGuides();
@@ -34,6 +35,31 @@ const jsonLd = {
     <h1>מדריכים וכתבות בעברית</h1>
     <p class="lede">{description}</p>
   </header>
+  <section class="wrap pdf-spotlight" aria-labelledby="pdf-downloads-label">
+    <p class="pdf-label" id="pdf-downloads-label">דפי עזר חינמיים להורדה</p>
+    <div class="pdf-stack">
+      <PdfSpotlight
+        title="AI לעורכי דין בישראל: עשה ואל תעשה"
+        copy="חיסיון, אתיקה של לשכת עורכי הדין, תיקון 13 והרגלי עבודה בטוחים עם AI בעמוד אחד להדפסה."
+        image="/downloads/ai-for-israeli-lawyers-cover-he.webp"
+        imageAlt="שער מדריך מעשי, AI לעורכי דין בישראל: עשה ואל תעשה"
+        pdf="/downloads/hlawco-ai-for-israeli-lawyers-he.pdf"
+        downloadName="hlawco-ai-for-israeli-lawyers-he.pdf"
+        cta="להורדת ה-PDF"
+        openLabel="פתיחה בדפדפן"
+      />
+      <PdfSpotlight
+        title="AI לרואי חשבון ויועצי מס בישראל"
+        copy="חובת סודיות, כללי שע״ם, תיקון 13 ואיזה כלי AI מתאים לאיזה מידע של לקוחות בעמוד אחד להדפסה."
+        image="/downloads/ai-for-israeli-accountants-cover-he.webp"
+        imageAlt="שער מדריך מעשי, AI לרואי חשבון ויועצי מס בישראל"
+        pdf="/downloads/hlawco-ai-for-israeli-accountants-he.pdf"
+        downloadName="hlawco-ai-for-israeli-accountants-he.pdf"
+        cta="להורדת ה-PDF"
+        openLabel="פתיחה בדפדפן"
+      />
+    </div>
+  </section>
   <section class="wrap">
     {guides.length === 0 && <p class="empty">מדריכים חדשים בדרך.</p>}
     <ul class="list">
@@ -58,10 +84,13 @@ const jsonLd = {
 
 <style>
 .wrap { max-width: 1000px; padding: 0 2rem; }
-.hero { padding-top: 5rem; padding-bottom: 3rem; }
+.hero { padding-top: 5rem; padding-bottom: 1.15rem; }
 .eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .12em; color: var(--gray); margin-bottom: 1rem; }
 h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
 .lede { margin-top: 1.2rem; font-size: 1.1rem; line-height: 1.8; color: var(--gray); max-width: 600px; }
+.pdf-spotlight { margin-bottom: 1.35rem; }
+.pdf-label { font-size: .72rem; font-weight: 700; letter-spacing: .12em; color: var(--gray); margin-bottom: .65rem; }
+.pdf-stack { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: stretch; }
 .list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: stretch; }
 .list li { display: flex; }
 .card { display: block; flex: 1; width: 100%; background: #fff; border: 1px solid var(--border); border-radius: 18px;
@@ -74,6 +103,7 @@ h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.15;
 .card time { display: block; margin-top: 1rem; font-size: .78rem; color: var(--gray); }
 .empty { color: var(--gray); }
 @media (max-width: 760px) {
+  .pdf-stack { grid-template-columns: 1fr; }
   .list { grid-template-columns: 1fr; }
   .wrap { padding: 0 1.5rem; }
 }

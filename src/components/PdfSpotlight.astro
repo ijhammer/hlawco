@@ -1,0 +1,105 @@
+---
+// Compact free one-page PDF strip. Ungated. Sits above the guide grid on /guides and /he/guides.
+interface Props {
+  title: string;
+  copy: string;
+  image: string;
+  imageAlt: string;
+  pdf: string;
+  downloadName: string;
+  cta: string;
+  openLabel: string;
+}
+const { title, copy, image, imageAlt, pdf, downloadName, cta, openLabel } = Astro.props;
+---
+<article class="pdf-card">
+  <a class="pdf-preview" href={pdf} target="_blank" rel="noopener">
+    <img src={image} alt={imageAlt} width="420" height="594" loading="eager" decoding="async" />
+  </a>
+  <div class="pdf-copy">
+    <h2>{title}</h2>
+    <p class="pdf-lede">{copy}</p>
+    <div class="pdf-actions">
+      <a class="pdf-btn" href={pdf} download={downloadName}>{cta}</a>
+      <a class="pdf-open" href={pdf} target="_blank" rel="noopener">{openLabel}</a>
+    </div>
+  </div>
+</article>
+
+<style>
+.pdf-card {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 0 .9rem;
+  align-items: center;
+  height: 100%;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 16px;
+}
+.pdf-preview {
+  display: block;
+  width: 112px;
+  line-height: 0;
+}
+.pdf-preview img {
+  display: block;
+  width: 112px;
+  height: auto;
+  aspect-ratio: 420 / 594;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #1a1816;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+}
+.pdf-preview:hover img { transform: translateY(-1px); }
+.pdf-card h2 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+.pdf-lede {
+  margin-top: .3rem;
+  font-size: .8rem;
+  line-height: 1.45;
+  color: var(--gray);
+}
+.pdf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem .9rem;
+  margin-top: .6rem;
+}
+.pdf-btn {
+  display: inline-block;
+  font-size: .75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--white);
+  background: var(--black);
+  border-radius: 999px;
+  padding: .48rem .9rem;
+  text-decoration: none;
+  text-align: center;
+  white-space: nowrap;
+  transition: transform .2s;
+}
+.pdf-btn:hover { transform: translateY(-1px); }
+.pdf-open {
+  font-size: .75rem;
+  font-weight: 500;
+  color: var(--gray);
+  text-decoration: none;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.pdf-open:hover { color: var(--black); text-decoration: underline; }
+:global(html[dir="rtl"]) .pdf-card h2 { letter-spacing: -0.01em; }
+@media (max-width: 760px) {
+  .pdf-card { grid-template-columns: 108px minmax(0, 1fr); padding: 14px; }
+  .pdf-preview, .pdf-preview img { width: 108px; }
+}
+</style>
