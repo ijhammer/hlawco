@@ -9,6 +9,13 @@ updatedAt: 2026-12-03
 related:
   - label: "MiCA in practice: for crypto and FinTech companies outside the EU"
     href: "/guides/mica-guide-israeli-companies"
+  - label: "Bitcoin and quantum computing: what is real, what is hype"
+    href: "/guides/bitcoin-quantum-risk-explained"
+  - label: "ביטקוין ומחשוב קוונטי (מדריך בעברית)"
+    href: "/he/guides/bitcoin-quantum-risk-explained"
+    lang: "he"
+  - label: "DPIA for AI systems: do you need one before your first EU customer?"
+    href: "/guides/dpia-ai-first-eu-customer"
   - label: "AI Governance"
     href: "/ai-governance"
   - label: "High-Tech & Commercial Counsel"
@@ -49,7 +56,7 @@ There is no single test that works everywhere. Regulators look at substance: how
 
 ## What does MiCA mean for crypto businesses serving Europe?
 
-The EU's Markets in Crypto-Assets Regulation (MiCA) created a single licensing framework for crypto-asset issuers and service providers across the EU. For companies outside the EU, MiCA mostly matters in two ways: if you want to actively serve EU customers, and if you issue a token or stablecoin that will be offered in the EU. Both usually require an EU-authorised entity or partner. For the full late 2026 picture, including reverse solicitation, stablecoins and the licence vs partner vs geo-blocking choice, see my guide [MiCA in practice for crypto and FinTech companies outside the EU](/guides/mica-guide-israeli-companies).
+The EU's Markets in Crypto-Assets Regulation (MiCA) created a single licensing framework for crypto-asset issuers and service providers across the EU. For companies outside the EU, MiCA mostly matters in two ways: if you want to actively serve EU customers, and if you issue a token or stablecoin that will be offered in the EU. Both usually require an EU-authorised entity or partner. For the full late 2026 picture, including reverse solicitation, stablecoins and the licence vs partner vs geo-blocking choice, see my guide [MiCA in practice for crypto and FinTech companies outside the EU](/guides/mica-guide-israeli-companies). If you hold bitcoin on your balance sheet or build on it, my guide on [bitcoin and quantum computing](/guides/bitcoin-quantum-risk-explained) covers what is real and what to check now.
 
 ## What anti-money laundering obligations apply?
 

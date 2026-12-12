@@ -13,6 +13,7 @@ const { Content } = await render(lane);
 const d = lane.data;
 const canonical = `${SITE}/${lane.id}`;
 const updated = d.updatedAt.toISOString().slice(0, 10);
+const published = (d.publishedAt ?? d.updatedAt).toISOString().slice(0, 10);
 const updatedLabel = d.updatedAt.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jerusalem' });
 
 const jsonLd = {
@@ -71,12 +72,26 @@ const jsonLd = {
         acceptedAnswer: { '@type': 'Answer', text: f.answer },
       })),
     },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonical}#breadcrumb`,
+      itemListElement: d.kind === 'practice'
+        ? [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+            { '@type': 'ListItem', position: 2, name: d.h1, item: canonical },
+          ]
+        : [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+            { '@type': 'ListItem', position: 2, name: 'Guides & Articles', item: `${SITE}/guides` },
+            { '@type': 'ListItem', position: 3, name: d.h1, item: canonical },
+          ],
+    },
     PERSON,
     ORG,
   ],
 };
 ---
-<PageLayout title={d.title} description={d.description} canonical={canonical} jsonLd={jsonLd} heUrl={d.heUrl} ogImage={d.image && `${SITE}/images/guides/${d.image}.jpg`}>
+<PageLayout title={d.title} description={d.description} canonical={canonical} jsonLd={jsonLd} heUrl={d.heUrl} ogImage={d.image && `${SITE}/images/guides/${d.image}.jpg`} imageAlt={d.imageAlt} publishedTime={d.kind === 'practice' ? undefined : published} modifiedTime={d.kind === 'practice' ? undefined : updated}>
   <article class="wrap">
     <p class="eyebrow">{d.kind === 'guide' ? 'Guide' : d.kind === 'article' ? 'Article' : 'Practice area'}</p>
     <h1>{d.h1}</h1>
@@ -84,7 +99,7 @@ const jsonLd = {
       By <a href="/about.html" rel="author">Yitzy Hammer</a> ·
       Last updated <time datetime={updated}>{updatedLabel}</time>
     </p>
-    {d.image && <figure class="hero-img"><picture><source srcset={`/images/guides/${d.image}.webp`} type="image/webp"><img src={`/images/guides/${d.image}.jpg`} alt={d.imageAlt} width="1280" height="720" loading="eager" decoding="async" fetchpriority="high"></picture></figure>}
+    {d.image && <figure class="hero-img"><picture><source srcset={`/images/guides/${d.image}.webp`} type="image/webp"><img src={`/images/guides/${d.image}.jpg`} alt={d.imageAlt} width="1200" height="675" loading="eager" decoding="async" fetchpriority="high"></picture></figure>}
     <div class="prose"><Content /></div>
 
     <section class="faqs">

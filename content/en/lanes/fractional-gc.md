@@ -1,6 +1,6 @@
 ---
-title: "Yitzy Hammer | What Is a Fractional GC? How It Works and Who It Is For"
-description: "Yitzy Hammer explains what a fractional general counsel is, what the role covers, who it suits, and how he works with companies without hourly billing."
+title: "Yitzy Hammer | Fractional General Counsel: What It Is and Who Needs One"
+description: "Yitzy Hammer explains what a fractional general counsel does, when a startup or SMB needs one, and how it works without hourly billing. Plain English."
 slug: "fractional-gc"
 kind: "guide"
 h1: "What Is a Fractional General Counsel?"

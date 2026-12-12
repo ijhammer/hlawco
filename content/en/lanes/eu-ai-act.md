@@ -1,6 +1,6 @@
 ---
-title: "Yitzy Hammer | The EU AI Act: A Guide for Companies Outside the EU"
-description: "Yitzy Hammer explains the EU AI Act for companies outside the EU: who it applies to, risk categories, provider and deployer duties, timelines, fines and first steps."
+title: "Yitzy Hammer | EU AI Act for Non-EU Companies: What Applies and When"
+description: "Yitzy Hammer explains the EU AI Act for companies outside the EU: who it covers, risk tiers, the December 2027 and August 2028 deadlines, fines, and what to do first."
 slug: "eu-ai-act"
 kind: "guide"
 h1: "The EU AI Act: A Guide for Companies Outside the EU"
@@ -16,6 +16,11 @@ related:
     href: "/data-privacy"
   - label: "Israeli privacy law, Amendments 13 and 15 and AI (Hebrew guide)"
     href: "/he/guides/amendment-13-ai"
+    lang: "he"
+  - label: "DPIA for AI systems: do you need one before your first EU customer?"
+    href: "/guides/dpia-ai-first-eu-customer"
+  - label: "תסקיר השפעה על הפרטיות למערכת AI (מדריך בעברית)"
+    href: "/he/guides/dpia-ai-first-eu-customer"
     lang: "he"
 faqs:
   - question: "When do the EU AI Act high-risk obligations apply?"
@@ -82,7 +87,7 @@ Fines can reach 35 million euros or 7% of worldwide annual turnover for prohibit
 
 ## How does the EU AI Act relate to the GDPR and Israeli privacy law?
 
-They overlap but do different jobs. The AI Act governs the AI system itself, while the GDPR and Israel's Protection of Privacy Law govern the personal data that goes into and comes out of it. An AI product used in Europe will often need to meet both. For the privacy side, see [Data Privacy](/data-privacy) and, in Hebrew, the guide on [Amendments 13 and 15 and AI](/he/guides/amendment-13-ai).
+They overlap but do different jobs. The AI Act governs the AI system itself, while the GDPR and Israel's Protection of Privacy Law govern the personal data that goes into and comes out of it. An AI product used in Europe will often need to meet both. For the privacy side, see [Data Privacy](/data-privacy), my guide on [DPIAs for AI systems](/guides/dpia-ai-first-eu-customer) and, in Hebrew, the guide on [Amendments 13 and 15 and AI](/he/guides/amendment-13-ai).
 
 ## Where should you start?
 

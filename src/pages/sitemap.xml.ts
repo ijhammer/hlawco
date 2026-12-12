@@ -2,12 +2,12 @@ import { SITE, publishedGuides, guideUrl, lastMod, lanePages } from '../site';
 
 // Bump the date when a page's content changes.
 const STATIC: Record<string, string> = {
-  '/': '2026-12-03',
-  '/about.html': '2026-12-03',
-  '/podcast.html': '2026-12-03',
-  '/media.html': '2026-12-03',
-  '/degen-mode.html': '2026-12-03',
-  '/guides': '2026-12-03',
+  '/': '2026-12-06',
+  '/about.html': '2026-12-06',
+  '/podcast.html': '2026-12-06',
+  '/media.html': '2026-12-06',
+  '/degen-mode.html': '2026-12-06',
+  '/guides': '2026-12-06',
 };
 const GUIDES_INDEX_FALLBACK = '2026-12-02';
 

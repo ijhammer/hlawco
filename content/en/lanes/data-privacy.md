@@ -10,6 +10,11 @@ related:
   - label: "Israeli privacy law, Amendments 13 and 15 and AI (Hebrew guide)"
     href: "/he/guides/amendment-13-ai"
     lang: "he"
+  - label: "DPIA for AI systems: do you need one before your first EU customer?"
+    href: "/guides/dpia-ai-first-eu-customer"
+  - label: "תסקיר השפעה על הפרטיות למערכת AI (מדריך בעברית)"
+    href: "/he/guides/dpia-ai-first-eu-customer"
+    lang: "he"
   - label: "AI Governance"
     href: "/ai-governance"
   - label: "The EU AI Act: a guide for companies outside the EU"
@@ -53,7 +58,7 @@ It is still a draft, and the text may change before it becomes law. Comments are
 
 ## When does the GDPR apply to an Israeli company?
 
-The GDPR reaches companies outside the EU in two main cases: when they offer goods or services to people in the EU, and when they monitor the behaviour of people in the EU, for example through tracking or profiling. If it applies, you need a legal basis for each use of personal data, transparent privacy notices, processes for data subject requests, data processing agreements with vendors, security measures, breach notification procedures, and in some cases a data protection impact assessment and an EU representative.
+The GDPR reaches companies outside the EU in two main cases: when they offer goods or services to people in the EU, and when they monitor the behaviour of people in the EU, for example through tracking or profiling. If it applies, you need a legal basis for each use of personal data, transparent privacy notices, processes for data subject requests, data processing agreements with vendors, security measures, breach notification procedures, and in some cases a data protection impact assessment (see my guide on [DPIAs for AI systems](/guides/dpia-ai-first-eu-customer)) and an EU representative.
 
 Fines can reach 20 million euros or 4% of worldwide annual turnover, whichever is higher. Supervision is carried out by national data protection authorities in each EU country, coordinated by the European Data Protection Board. In the UK, the Information Commissioner's Office enforces the UK GDPR.
 
