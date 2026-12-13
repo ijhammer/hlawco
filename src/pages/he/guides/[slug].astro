@@ -1,7 +1,6 @@
 ---
 import { render } from 'astro:content';
 import GuideLayout from '../../../layouts/GuideLayout.astro';
-import GuideDisclaimer from '../../../components/GuideDisclaimer.astro';
 import { SITE, PERSON, ORG, publishedGuides, guideUrl, heDate, lastMod } from '../../../site';
 
 export async function getStaticPaths() {
@@ -122,7 +121,6 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
         </ul>
       </nav>
     )}
-    <GuideDisclaimer lang="he" variant="article" />
     <p class="disclaimer">המידע במדריך זה הוא כללי בלבד ואינו מהווה ייעוץ משפטי. לשאלות ספציפיות: <a href="mailto:yitzy@hlawco.com">yitzy@hlawco.com</a></p>
   </article>
 </GuideLayout>
