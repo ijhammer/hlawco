@@ -13,15 +13,15 @@ interface Props {
 const { title, copy, image, imageAlt, pdf, downloadName, cta, openLabel } = Astro.props;
 ---
 <article class="pdf-card">
-  <a class="pdf-preview" href={pdf} target="_blank" rel="noopener">
+  <a class="pdf-preview" href={pdf} target="_blank" rel="noopener" data-pdf-modal data-pdf-mode="open">
     <img src={image} alt={imageAlt} width="420" height="594" loading="eager" decoding="async" />
   </a>
   <div class="pdf-copy">
     <h2>{title}</h2>
     <p class="pdf-lede">{copy}</p>
     <div class="pdf-actions">
-      <a class="pdf-btn" href={pdf} download={downloadName}>{cta}</a>
-      <a class="pdf-open" href={pdf} target="_blank" rel="noopener">{openLabel}</a>
+      <a class="pdf-btn" href={pdf} download={downloadName} data-pdf-modal data-pdf-mode="download">{cta}</a>
+      <a class="pdf-open" href={pdf} target="_blank" rel="noopener" data-pdf-modal data-pdf-mode="open">{openLabel}</a>
     </div>
   </div>
 </article>
