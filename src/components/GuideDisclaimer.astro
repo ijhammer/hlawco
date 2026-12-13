@@ -1,0 +1,115 @@
+---
+// Acknowledgement checkbox for guide pages. PDF links inside the nearest
+// [data-pdf-gate] stay inactive until the visitor checks it.
+interface Props {
+  lang: 'he' | 'en';
+  variant?: 'downloads' | 'article';
+}
+const { lang, variant = 'article' } = Astro.props;
+const noteId = `guide-ack-note-${lang}-${variant}`;
+---
+<div class:list={['guide-ack', variant === 'downloads' ? 'is-downloads' : 'is-article']} data-guide-ack>
+  <label class="guide-ack-label">
+    <input type="checkbox" autocomplete="off" aria-describedby={noteId} />
+    {lang === 'he' ? (
+      <span>קראתי ואני מבין/ה שהמדריך הוא מידע כללי בלבד ואינו מהווה ייעוץ משפטי, שהכלים המוזכרים בו מתעדכנים באופן שוטף, ושהמדריך נכון למועד פרסומו.</span>
+    ) : (
+      <span>I have read and understand that this guide is general information only and is not legal advice, that the tools it mentions are constantly updated, and that the guide is accurate as of its publication date.</span>
+    )}
+  </label>
+  <p class="guide-ack-note" id={noteId}>
+    {lang === 'he' ? (
+      <>הכלים, התנאים והמחירים של ספקי ה-AI משתנים לעיתים קרובות. תנאי החוזה החתום עם הספק גוברים על מה שכתוב במדריך. לשאלה על המשרד שלכם, כתבו לי ל-<a href="mailto:yitzy@hlawco.com" dir="ltr">yitzy@hlawco.com</a>.</>
+    ) : (
+      <>AI vendor tools, terms, and pricing change often. Your signed contract with the vendor governs over anything in this guide. For questions about your firm, email <a href="mailto:yitzy@hlawco.com">yitzy@hlawco.com</a>.</>
+    )}
+  </p>
+</div>
+
+<script>
+  document.querySelectorAll('[data-guide-ack]').forEach((ack) => {
+    const box = ack.querySelector('input[type="checkbox"]');
+    const root = ack.closest('[data-pdf-gate]');
+    if (!(box instanceof HTMLInputElement) || !root || ack.getAttribute('data-bound') === '1') return;
+    ack.setAttribute('data-bound', '1');
+
+    const links = () => root.querySelectorAll('a[data-pdf-link]');
+    const apply = () => {
+      const locked = !box.checked;
+      links().forEach((link) => {
+        if (locked) {
+          link.setAttribute('aria-disabled', 'true');
+          link.setAttribute('tabindex', '-1');
+        } else {
+          link.removeAttribute('aria-disabled');
+          link.removeAttribute('tabindex');
+        }
+      });
+    };
+    const block = (event) => {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const link = target.closest('a[data-pdf-link]');
+      if (!link || link.getAttribute('aria-disabled') !== 'true') return;
+      event.preventDefault();
+      event.stopPropagation();
+    };
+
+    root.addEventListener('click', block, true);
+    root.addEventListener('auxclick', block, true);
+    box.addEventListener('change', apply);
+    box.checked = false;
+    apply();
+  });
+</script>
+
+<style>
+.guide-ack {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 1.05rem 1.2rem;
+}
+.guide-ack.is-downloads { margin: 0.15rem 0 1rem; }
+.guide-ack.is-article { margin-top: 2.5rem; }
+.guide-ack.is-article + :global(.disclaimer) { margin-top: 1.15rem; }
+.guide-ack-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--black);
+}
+.guide-ack-label span { min-width: 0; }
+.guide-ack-label input {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin: 0.2rem 0 0;
+  flex: 0 0 auto;
+  accent-color: var(--black);
+  cursor: pointer;
+}
+.guide-ack-label input:focus-visible {
+  outline: 2px solid var(--black);
+  outline-offset: 2px;
+}
+.guide-ack-note {
+  margin-top: 0.7rem;
+  font-size: 0.8rem;
+  line-height: 1.7;
+  color: var(--gray);
+  overflow-wrap: anywhere;
+}
+.guide-ack-note a {
+  color: inherit;
+  text-underline-offset: 2px;
+}
+@media (max-width: 760px) {
+  .guide-ack { padding: 0.95rem 1rem; border-radius: 16px; }
+  .guide-ack-label { font-size: 0.88rem; gap: 0.7rem; }
+  .guide-ack-note { font-size: 0.78rem; }
+}
+</style>

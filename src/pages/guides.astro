@@ -2,6 +2,7 @@
 // /guides: one entry point for every English guide, article and practice-area page, the Hebrew guides and the newsletter.
 import PageLayout from '../layouts/PageLayout.astro';
 import PdfSpotlight from '../components/PdfSpotlight.astro';
+import GuideDisclaimer from '../components/GuideDisclaimer.astro';
 import { SITE, PERSON, ORG, lanePages, publishedGuides, guideUrl, lastMod } from '../site';
 
 const lanes = await lanePages();
@@ -53,10 +54,12 @@ const jsonLd = {
     <p class="lede">Practical notes for founders and companies working with AI, data and emerging technology. Start here for every guide and article on the site, in English and Hebrew, plus the newsletter for what changed this week.</p>
   </header>
 
-  <section class="wrap pdf-spotlight" aria-labelledby="pdf-downloads-label">
+  <section class="wrap pdf-spotlight" data-pdf-gate aria-labelledby="pdf-downloads-label">
     <p class="pdf-label" id="pdf-downloads-label">FREE ONE-PAGE PDFS</p>
+    <GuideDisclaimer lang="en" variant="downloads" />
     <div class="pdf-stack">
       <PdfSpotlight
+        gated
         title="AI for Israeli Lawyers: Do's & Don'ts"
         copy="Confidentiality, Israel Bar ethics, Amendment 13, and safe daily AI habits on one printable page."
         image="/downloads/ai-for-israeli-lawyers-cover-en.webp"
@@ -67,6 +70,7 @@ const jsonLd = {
         openLabel="Open in browser"
       />
       <PdfSpotlight
+        gated
         title="AI for Israeli Accountants & Tax Advisors"
         copy="Statutory confidentiality, Shaam rules, Amendment 13, and which AI tool fits which client data on one printable page."
         image="/downloads/ai-for-israeli-accountants-cover-en.webp"

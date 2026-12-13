@@ -1,6 +1,7 @@
 ---
 import GuideLayout from '../../../layouts/GuideLayout.astro';
 import PdfSpotlight from '../../../components/PdfSpotlight.astro';
+import GuideDisclaimer from '../../../components/GuideDisclaimer.astro';
 import { SITE, PERSON, publishedGuides, guideUrl, heDate, lastMod } from '../../../site';
 
 const guides = await publishedGuides();
@@ -35,10 +36,12 @@ const jsonLd = {
     <h1>מדריכים וכתבות בעברית</h1>
     <p class="lede">{description}</p>
   </header>
-  <section class="wrap pdf-spotlight" aria-labelledby="pdf-downloads-label">
+  <section class="wrap pdf-spotlight" data-pdf-gate aria-labelledby="pdf-downloads-label">
     <p class="pdf-label" id="pdf-downloads-label">דפי עזר חינמיים להורדה</p>
+    <GuideDisclaimer lang="he" variant="downloads" />
     <div class="pdf-stack">
       <PdfSpotlight
+        gated
         title="AI לעורכי דין בישראל: עשה ואל תעשה"
         copy="חיסיון, אתיקה של לשכת עורכי הדין, תיקון 13 והרגלי עבודה בטוחים עם AI בעמוד אחד להדפסה."
         image="/downloads/ai-for-israeli-lawyers-cover-he.webp"
@@ -49,6 +52,7 @@ const jsonLd = {
         openLabel="פתיחה בדפדפן"
       />
       <PdfSpotlight
+        gated
         title="AI לרואי חשבון ויועצי מס בישראל"
         copy="חובת סודיות, כללי שע״ם, תיקון 13 ואיזה כלי AI מתאים לאיזה מידע של לקוחות בעמוד אחד להדפסה."
         image="/downloads/ai-for-israeli-accountants-cover-he.webp"

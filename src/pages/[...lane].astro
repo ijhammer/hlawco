@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import PageLayout from '../layouts/PageLayout.astro';
+import GuideDisclaimer from '../components/GuideDisclaimer.astro';
 import { SITE, PERSON, ORG } from '../site';
 
 export async function getStaticPaths() {
@@ -127,6 +128,7 @@ const jsonLd = {
       </ul>
     </nav>
 
+    {lane.id.startsWith('guides/') && <GuideDisclaimer lang="en" variant="article" />}
     <p class="disclaimer">This page is general information and is not legal advice. Every situation is different; get advice on your specific facts.</p>
   </article>
 </PageLayout>
