@@ -20,7 +20,10 @@
 <meta name="twitter:description" content="Yitzy Hammer in the media: press coverage, TV, articles, podcast guest spots and conference talks on emerging tech law, AI, crypto and FinTech regulation.">
 <meta name="twitter:image" content="https://www.hlawco.com/images/og-card.jpg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="/brand/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -69,11 +72,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .nav.scrolled { border-color: rgba(26,24,22,0.08); box-shadow: 0 1px 24px rgba(26,24,22,0.06); }
 .nav-logo {
-  font-family: var(--font-serif); font-style: italic; font-weight: 500;
-  font-size: 1.3rem; letter-spacing: -0.01em;
-  color: var(--black); text-decoration: none;
+  display: inline-flex; align-items: center; line-height: 0;
+  text-decoration: none; flex: 0 1 auto; min-width: 0; direction: ltr;
 }
-.nav-logo span { color: #757068; }
+.nav-logo img { display: block; width: auto; max-width: 100%; object-fit: contain; filter: none; }
+.nav-logo .logo-full { height: 30px; }
+.nav-logo .logo-en { display: none; height: 26px; }
 .nav-links { display: flex; gap: 2.3rem; list-style: none; align-items: center; }
 .nav-links a {
   font-size: 0.82rem; font-weight: 500;
@@ -95,11 +99,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   margin-bottom: 2.5rem;
 }
 .footer-logo {
-  font-family: var(--font-serif); font-style: italic; font-weight: 500;
-  font-size: 1.5rem; letter-spacing: -0.01em;
-  color: var(--white); display: block; margin-bottom: 1rem;
+  display: block; width: fit-content; max-width: 100%;
+  line-height: 0; margin-bottom: 1rem;
 }
-.footer-logo span { color: var(--blue-bright); }
+.footer-logo .logo-lockup { display: block; line-height: 0; }
+.footer-logo img { display: block; width: auto; max-width: 100%; object-fit: contain; filter: none; }
+.footer-logo .logo-full { height: 28px; }
+.footer-logo .logo-en { display: none; height: 26px; }
+@media (max-width: 640px) {
+  .nav-logo .logo-full, .footer-logo .logo-full { display: none; }
+  .nav-logo .logo-en, .footer-logo .logo-en { display: block; }
+}
 .footer-brand p { font-size: 0.82rem; line-height: 1.8; max-width: 300px; }
 .footer-brand p.footer-tagline { font-size: 0.72rem; line-height: 1.7; max-width: 260px; }
 .footer-badge { display: inline-block; margin-top: 1.2rem; opacity: .85; transition: opacity .2s; }
@@ -319,17 +329,17 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 </style>
 <style>
 /* ── MOBILE MENU ── */
-.nav-burger { display:none; background:none; border:0; padding:10px; margin-left:0.6rem; cursor:pointer; color:var(--black); }
+.nav-burger { display:none; flex-shrink:0; background:none; border:0; padding:10px; margin-left:0.6rem; cursor:pointer; color:var(--black); }
 .nav-burger span { display:block; width:22px; height:2px; background:currentColor; border-radius:2px; transition:transform 0.25s, opacity 0.2s; }
 .nav-burger span + span { margin-top:5px; }
 .nav.open .nav-burger span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
 .nav.open .nav-burger span:nth-child(2) { opacity:0; }
 .nav.open .nav-burger span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
-@media (max-width: 1180px) {
+@media (max-width: 1280px) {
   .nav { padding: 0 1.5rem; }
   .nav-links { display: none; }
   .nav-burger { display:block; }
-  .nav-logo { white-space: nowrap; font-size: 1.1rem; }
+  .nav-logo { white-space: nowrap; }
   .nav.open { background:var(--white); }
   .nav.open .nav-links {
     display:flex; flex-direction:column; align-items:flex-start; gap:1.4rem;
@@ -590,7 +600,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 <body>
 
 <nav class="nav" id="nav">
-  <a href="/" class="nav-logo">Hammer <span>&amp;</span> Co.</a>
+  <a href="/" class="nav-logo" dir="ltr"><img class="logo-full" src="/brand/hammer-co-header-lockup.svg" alt="Hammer &amp; Co. | המר ושות׳" width="441" height="30"><img class="logo-en" src="/brand/hammer-co-mark-en.svg" alt="Hammer &amp; Co." width="257" height="26"></a>
   <ul class="nav-links">
     <li><a href="/">Home</a></li>
     <li><a href="about.html">About</a></li>
@@ -730,7 +740,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">
-      <span class="footer-logo">Hammer<span>&amp;</span>Co.</span>
+      <span class="footer-logo"><span class="logo-lockup" dir="ltr"><img class="logo-full" src="/brand/hammer-co-header-lockup-dark.svg" alt="Hammer &amp; Co. | המר ושות׳" width="411" height="28"><img class="logo-en" src="/brand/hammer-co-mark-en-dark.svg" alt="Hammer &amp; Co." width="257" height="26"></span></span>
       <p class="footer-tagline">Legal advisory for founders and entrepreneurs across hi-tech and emerging technology sectors.</p>
       <a class="footer-badge" href="https://chambers.com/lawyer/yitzy-hammer-fintech-49:27620898" target="_blank" rel="noopener"><img src="/images/chambers-fintech-2027-yitzy-hammer.png" alt="Yitzy Hammer, Ranked Band 3 in Chambers FinTech 2027 (Israel)" width="75" height="80" loading="lazy"></a>
     </div>
