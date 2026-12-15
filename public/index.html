@@ -219,8 +219,24 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 img { display: block; max-width: 100%; filter: grayscale(100%); }
 
 /* ── WAVE DIVIDERS ── */
-.wave { display: block; width: 100%; line-height: 0; }
-.wave svg { display: block; width: 100%; height: 70px; }
+.wave {
+  display: block; width: 100%; line-height: 0; font-size: 0;
+  position: relative;
+  overflow: visible;
+  /* tuck over the section above so a subpixel gap cannot show a hairline */
+  margin-top: -2px;
+}
+.wave svg {
+  display: block; width: 100%; height: 70px;
+  overflow: visible;
+  /* overlap the following section; its fill matches that section */
+  margin-bottom: -2px;
+}
+.wave-hero {
+  margin-top: -70px;
+  background: transparent;
+  z-index: 3;
+}
 
 /* ── SCROLL ANIMATIONS ── */
 .reveal {
@@ -742,10 +758,10 @@ a.bubble {
       <a href="about.html" class="btn-outline">About Yitzy</a>
     </div>
   </div>
-  <div class="wave" style="position:absolute;bottom:-1px;left:0;width:100%;background:transparent;z-index:3">
-    <svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,50 C360,120 1080,-20 1440,50 L1440,100 L0,100 Z" fill="var(--off)"/></svg>
-  </div>
 </section>
+<div class="wave wave-hero">
+  <svg viewBox="0 0 1440 100" preserveAspectRatio="none" overflow="visible"><path d="M0,50 C360,120 1080,-20 1440,50 L1440,100 L0,100 Z" fill="var(--off)"/><rect x="0" y="98" width="1440" height="10" fill="var(--off)"/></svg>
+</div>
 
 <!-- MARQUEE -->
 <div class="marquee-wrap">
@@ -791,7 +807,7 @@ a.bubble {
 </div>
 
 <div class="wave" style="background:var(--white)">
-  <svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,50 C360,120 1080,-20 1440,50 L1440,100 L0,100 Z" fill="var(--off)"/></svg>
+  <svg viewBox="0 0 1440 100" preserveAspectRatio="none" overflow="visible"><path d="M0,50 C360,120 1080,-20 1440,50 L1440,100 L0,100 Z" fill="var(--off)"/><rect x="0" y="98" width="1440" height="10" fill="var(--off)"/></svg>
 </div>
 
 <!-- SERVICES -->
@@ -824,7 +840,7 @@ a.bubble {
 </div>
 
 <div class="wave" style="background:var(--off)">
-  <svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,100 C 120,20 240,20 360,100 C 480,20 600,20 720,100 C 840,20 960,20 1080,100 C 1200,20 1320,20 1440,100 L1440,100 L0,100 Z" fill="var(--black)"/></svg>
+  <svg viewBox="0 0 1440 100" preserveAspectRatio="none" overflow="visible"><path d="M0,50 C360,120 1080,-20 1440,50 L1440,100 L0,100 Z" fill="var(--black)"/><rect x="0" y="98" width="1440" height="10" fill="var(--black)"/></svg>
 </div>
 
 <!-- PODCAST -->
@@ -854,7 +870,7 @@ a.bubble {
 </div>
 
 <div class="wave" style="background:var(--black)">
-  <svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,100 C 120,20 240,20 360,100 C 480,20 600,20 720,100 C 840,20 960,20 1080,100 C 1200,20 1320,20 1440,100 L1440,100 L0,100 Z" fill="var(--white)"/></svg>
+  <svg viewBox="0 0 1440 100" preserveAspectRatio="none" overflow="visible"><path d="M0,50 C360,120 1080,-20 1440,50 L1440,100 L0,100 Z" fill="var(--white)"/><rect x="0" y="98" width="1440" height="10" fill="var(--white)"/></svg>
 </div>
 
 <!-- CONTACT -->
