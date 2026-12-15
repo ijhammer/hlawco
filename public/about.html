@@ -261,31 +261,77 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .conf-header-right { display: flex; align-items: flex-end; }
 .conf-header-right p { font-size: 0.92rem; font-weight: 300; color: var(--gray); line-height: 1.9; }
 .photo-grid {
-  display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2rem;
-  padding: 1rem 3rem 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.75rem 1.5rem; padding: 0.25rem 3rem 0; align-items: start;
 }
-.photo-cell-wrap {
-  padding: 6px; border-radius: 24px; transition: transform 0.4s cubic-bezier(0.22,1,0.36,1);
+.event-photo { margin: 0; min-width: 0; }
+.event-photo-frame {
+  appearance: none; -webkit-appearance: none;
+  display: block; width: 100%; margin: 0; padding: 0;
+  border: 0; background: transparent; cursor: pointer;
+  font: inherit; color: inherit; text-align: inherit;
+  border-radius: 3px; touch-action: manipulation;
 }
-.photo-cell-wrap:nth-child(odd) { background: linear-gradient(135deg, var(--blue), var(--blue-bright)); transform: rotate(-2deg); }
-.photo-cell-wrap:nth-child(even) { background: linear-gradient(135deg, var(--coral), var(--coral-bright)); transform: rotate(2deg); }
-.photo-cell-wrap:hover { transform: rotate(0deg) scale(1.02); }
-.photo-cell {
-  aspect-ratio: 4/3; overflow: hidden; position: relative;
-  border-radius: 19px; background: var(--white);
+.event-photo-media {
+  display: block; position: relative; width: 100%;
+  aspect-ratio: 4 / 3; overflow: hidden;
+  border: 1px solid var(--border); border-radius: 3px;
+  background: var(--off);
 }
-.photo-cell img {
-  width: 100%; height: 100%; object-fit: cover;
-  transition: transform 0.7s cubic-bezier(0.22,1,0.36,1);
-  filter: grayscale(100%);
+.event-photo-media picture,
+.event-photo-media img {
+  display: block; width: 100%; height: 100%;
 }
-.photo-cell-wrap:hover .photo-cell img { transform: scale(1.05); }
-.photo-cell-label {
-  position: absolute; bottom: 0; left: 0; right: 0;
-  padding: 1rem 1.2rem;
-  background: linear-gradient(transparent, rgba(0,0,0,0.7));
-  color: rgba(255,255,255,0.85);
-  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em;
+.event-photo-media img {
+  position: absolute; inset: 0; object-fit: cover;
+  filter: grayscale(100%); transform: scale(1);
+  transition: filter 0.6s ease, transform 0.6s ease;
+}
+.event-caption {
+  margin: 0.8rem 0 0;
+  font-size: 0.64rem; font-weight: 500; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--gray); line-height: 1.5;
+}
+.event-index {
+  display: inline-block; min-width: 1.35em; margin-right: 0.45rem;
+  font-weight: 600; letter-spacing: 0.08em; font-variant-numeric: tabular-nums;
+}
+.event-accent {
+  display: inline-block; width: 14px; height: 1px; margin-right: 0.55rem;
+  background: #D9531E; vertical-align: middle; position: relative; top: -0.05em;
+}
+.event-caption-center { text-align: center; }
+.event-closer { margin: 3.75rem 0 0; padding: 0 3rem; }
+.event-closer-row {
+  display: flex; align-items: center; gap: 1.15rem;
+}
+.event-closer-rule {
+  flex: 1 1 1.5rem; height: 1px; background: var(--border); position: relative;
+}
+.event-closer-rule::after {
+  content: ""; position: absolute; top: 50%; width: 22px; height: 2px;
+  background: #D9531E; transform: translateY(-50%);
+}
+.event-closer-rule-left::after { right: 0; }
+.event-closer-rule-right::after { left: 0; }
+.event-closer-photo {
+  flex: 0 1 420px; width: 420px; max-width: 70%; line-height: 0;
+}
+.event-closer-photo picture,
+.event-closer-photo img { display: block; width: 100%; height: auto; }
+.event-closer img {
+  filter: none; border: 1px solid var(--border); border-radius: 3px;
+}
+@media (hover: hover) {
+  .event-photo-frame:hover img { filter: grayscale(0%); transform: scale(1.02); }
+}
+.event-photo-frame:focus-visible img,
+.event-photo-frame.is-color img { filter: grayscale(0%); }
+@media (prefers-reduced-motion: reduce) {
+  .event-photo-frame img { transition: none; }
+}
+@media (hover: hover) and (prefers-reduced-motion: reduce) {
+  .event-photo-frame:hover img { transform: none; }
 }
 
 @media (max-width: 900px) {
@@ -295,7 +341,8 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   .bilingual-section { grid-template-columns: 1fr; padding: 1rem 1.5rem 3rem; gap: 2.5rem; }
   .bio-col { padding: 0; }
   .bio-col-en { border-right: none; border-bottom: 1px solid var(--border); padding-bottom: 2.5rem; }
-  .photo-grid { grid-template-columns: 1fr 1fr; padding: 1rem 1.5rem 0; gap: 1.25rem; }
+  .photo-grid { grid-template-columns: minmax(0, 1fr); padding: 0.25rem 1.5rem 0; gap: 1.75rem; }
+  .event-closer { padding: 0 1.5rem; margin-top: 2.75rem; }
 }
 </style>
 <style>
@@ -519,25 +566,53 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
     </div>
   </div>
   <div class="photo-grid">
-    <div class="photo-cell-wrap reveal">
-      <div class="photo-cell">
-        <img src="images/about_02.jpg" alt="LA Blockchain Summit">
-        <div class="photo-cell-label">LA Blockchain Summit</div>
-      </div>
-    </div>
-    <div class="photo-cell-wrap reveal d1">
-      <div class="photo-cell">
-        <img src="images/about_03.jpg" alt="EthCC Paris">
-        <div class="photo-cell-label">EthCC[6] Paris</div>
-      </div>
-    </div>
-    <div class="photo-cell-wrap reveal d2">
-      <div class="photo-cell">
-        <img src="images/about_04.jpg" alt="Miami NFT Week">
-        <div class="photo-cell-label">Miami NFT Week</div>
-      </div>
-    </div>
+    <figure class="event-photo reveal">
+      <button type="button" class="event-photo-frame" aria-pressed="false">
+        <span class="event-photo-media">
+          <picture>
+            <source type="image/webp" srcset="images/about/miami-nft-week-2022-480.webp 480w, images/about/miami-nft-week-2022-800.webp 800w, images/about/miami-nft-week-2022-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 3rem), calc((100vw - 9rem) / 3)">
+            <img src="images/about/miami-nft-week-2022-1200.jpg" width="1200" height="900" alt="Panel on stage under the slide 'Protecting Your Intellectual Property / Data' at Miami NFT Week 2022" loading="lazy" decoding="async">
+          </picture>
+        </span>
+      </button>
+      <figcaption class="event-caption"><span class="event-index" aria-hidden="true">01</span><span class="event-accent" aria-hidden="true"></span>Miami NFT Week 2022</figcaption>
+    </figure>
+    <figure class="event-photo reveal d1">
+      <button type="button" class="event-photo-frame" aria-pressed="false">
+        <span class="event-photo-media">
+          <picture>
+            <source type="image/webp" srcset="images/about/shalva-crypto-fundraiser-miami-2023-480.webp 480w, images/about/shalva-crypto-fundraiser-miami-2023-800.webp 800w, images/about/shalva-crypto-fundraiser-miami-2023-1200.webp 1200w" sizes="(max-width: 900px) calc(100vw - 3rem), calc((100vw - 9rem) / 3)">
+            <img src="images/about/shalva-crypto-fundraiser-miami-2023-1200.jpg" width="1200" height="900" alt="Yitzy Hammer speaking with a microphone on a panel at the Shalva crypto charity fundraiser in Miami, 2023" loading="lazy" decoding="async">
+          </picture>
+        </span>
+      </button>
+      <figcaption class="event-caption"><span class="event-index" aria-hidden="true">02</span><span class="event-accent" aria-hidden="true"></span>Shalva crypto fundraiser, Miami, 2023</figcaption>
+    </figure>
+    <figure class="event-photo reveal d2">
+      <button type="button" class="event-photo-frame" aria-pressed="false">
+        <span class="event-photo-media">
+          <picture>
+            <source type="image/webp" srcset="images/about/cyprus-panel-2025-480.webp 480w, images/about/cyprus-panel-2025-800.webp 800w, images/about/cyprus-panel-2025-1200.webp 1144w" sizes="(max-width: 900px) calc(100vw - 3rem), calc((100vw - 9rem) / 3)">
+            <img src="images/about/cyprus-panel-2025-1200.jpg" width="1144" height="858" alt="Five panelists seated on stage at a panel discussion in Cyprus, 2025" loading="lazy" decoding="async">
+          </picture>
+        </span>
+      </button>
+      <figcaption class="event-caption"><span class="event-index" aria-hidden="true">03</span><span class="event-accent" aria-hidden="true"></span>Cyprus, 2025</figcaption>
+    </figure>
   </div>
+  <figure class="event-closer reveal">
+    <div class="event-closer-row">
+      <span class="event-closer-rule event-closer-rule-left" aria-hidden="true"></span>
+      <div class="event-closer-photo">
+        <picture>
+          <source type="image/webp" srcset="images/about/after-the-event-portrait-480.webp 480w, images/about/after-the-event-portrait-800.webp 800w, images/about/after-the-event-portrait-1200.webp 1200w" sizes="(max-width: 900px) 70vw, 420px">
+          <img src="images/about/after-the-event-portrait-1200.jpg" width="1200" height="1600" alt="Yitzy Hammer sitting on colorful painted steps in black and white Jordan sneakers after the event" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <span class="event-closer-rule event-closer-rule-right" aria-hidden="true"></span>
+    </div>
+    <figcaption class="event-caption event-caption-center"><span class="event-accent" aria-hidden="true"></span>After the panel, Miami</figcaption>
+  </figure>
 </div>
 
 <footer class="footer">
@@ -586,6 +661,16 @@ const io = new IntersectionObserver(es=>es.forEach(e=>{
   if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}
 }),{threshold:0.1});
 document.querySelectorAll('.reveal,.line-reveal').forEach(el=>io.observe(el));
+</script>
+<script>
+(function () {
+  document.querySelectorAll('.event-photo-frame').forEach(function (frame) {
+    frame.addEventListener('click', function () {
+      var on = frame.classList.toggle('is-color');
+      frame.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+})();
 </script>
 <script>
 (function(){

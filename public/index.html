@@ -445,7 +445,17 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   box-shadow: 0 2px 10px rgba(26,24,22,0.05);
 }
 .bubble:hover { transform: translateY(-6px) scale(1.04); box-shadow: 0 14px 28px rgba(26,24,22,0.12); }
-a.bubble { text-decoration: none; }
+a.bubble {
+  text-decoration: none;
+  transition: transform 0.3s cubic-bezier(0.22,1,0.36,1), box-shadow 0.3s, background-color 0.3s ease, color 0.3s ease;
+}
+@media (hover: hover) {
+  .bubble-cloud a.bubble:hover,
+  .bubble-cloud a.bubble:focus-visible {
+    background-color: #D9531E;
+    color: #FAF9F6;
+  }
+}
 .bubble.blue { background: var(--blue-pastel); }
 .bubble.coral { background: var(--coral-pastel); }
 /* five warm neutral shades, cycling so neighbours differ */
@@ -707,7 +717,7 @@ a.bubble { text-decoration: none; }
 <!-- MARQUEE -->
 <div class="marquee-wrap">
   <div class="marquee-track">
-    <span class="blue">✦</span><span>Startup Formation</span>
+    <span class="blue">✦</span><span>Startup and founder advisory</span>
     <span class="blue">✦</span><span>Corporate Law</span>
     <span class="blue">✦</span><span>ESOP & Equity</span>
     <span class="blue">✦</span><span>Data Privacy</span>
@@ -719,7 +729,7 @@ a.bubble { text-decoration: none; }
     <span class="blue">✦</span><span>Legal Opinions</span>
     <span class="blue">✦</span><span>Defense Tech</span>
     <span class="blue">✦</span><span>AML Compliance</span>
-    <span class="blue">✦</span><span>Startup Formation</span>
+    <span class="blue">✦</span><span>Startup and founder advisory</span>
     <span class="blue">✦</span><span>Corporate Law</span>
     <span class="blue">✦</span><span>ESOP & Equity</span>
     <span class="blue">✦</span><span>Data Privacy</span>
