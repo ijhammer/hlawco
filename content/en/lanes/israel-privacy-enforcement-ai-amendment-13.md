@@ -142,4 +142,4 @@ If an inspector or a customer's lawyer asked tomorrow, this is the paper I would
 
 If you only have an afternoon: do steps 3 and 6. A vendor file and an incident process address two of the four things the PPA has actually fined. Then move to the notices.
 
-If you want a second pair of eyes, send me a few lines on what you are building, which AI tools you use and where your users and data sit. I work as a fractional GC for tech companies and I hold the CIPP/E certification, so I usually map this to the GDPR and the EU AI Act in the same pass. Write to [yitzy@hlawco.com](mailto:yitzy@hlawco.com). For regular updates, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).
+If you want a second pair of eyes, send me a few lines on what you are building, which AI tools you use and where your users and data sit. I work as a [fractional general counsel](/fractional-gc) for tech companies and I hold the CIPP/E certification, so I usually map this to the GDPR and the EU AI Act in the same pass. Write to [yitzy@hlawco.com](mailto:yitzy@hlawco.com). For regular updates, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).
