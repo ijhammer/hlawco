@@ -29,7 +29,10 @@ const year = new Date().getFullYear();
 {englishUrl && <link rel="alternate" hreflang="en" href={englishUrl}>}
 <link rel="alternate" hreflang="x-default" href={xDefault ?? canonical}>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="/brand/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon.png">
 <meta property="og:type" content={ogType}>
 <meta property="og:title" content={title}>
 <meta property="og:description" content={description}>
@@ -44,7 +47,7 @@ const year = new Date().getFullYear();
 <meta name="twitter:description" content={description}>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Amatic+SC:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 <style is:global>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -62,25 +65,36 @@ a:focus-visible { outline: 2px solid var(--black); outline-offset: 2px; }
 
 .nav {
   position: fixed; inset-inline: 0; top: 0; z-index: 500;
-  display: flex; justify-content: space-between; align-items: center;
+  display: flex; justify-content: space-between; align-items: center; gap: 0.75rem;
   padding: 0 3rem; height: 72px;
   background: rgba(250,249,246,0.7);
   backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid rgba(26,24,22,0.08);
 }
-.nav-logo { font-family: 'Amatic SC', 'Heebo', sans-serif; font-weight: 700; font-size: 2.1rem; line-height: 1; color: var(--black); text-decoration: none; }
-.nav-links { display: flex; gap: 2.3rem; list-style: none; align-items: center; }
+.nav-logo { display: inline-flex; align-items: center; line-height: 0; text-decoration: none; flex: 0 1 auto; min-width: 0; direction: ltr; }
+.nav-logo img { display: block; width: auto; max-width: 100%; object-fit: contain; }
+.nav-logo .logo-full { height: 30px; }
+.nav-logo .logo-en { display: none; height: 26px; }
+.nav-links { display: flex; gap: 2.3rem; list-style: none; align-items: center; flex-shrink: 0; }
 .nav-links a { font-size: 0.88rem; font-weight: 500; color: var(--black); text-decoration: none; transition: color .2s; }
 .nav-links a:hover, .nav-links a[aria-current] { color: var(--gray); }
 .nav-en { font-size: 0.75rem; font-weight: 600; color: var(--white); background: var(--black);
-  padding: 0.6rem 1.3rem; border-radius: 999px; text-decoration: none; }
+  padding: 0.6rem 1.3rem; border-radius: 999px; text-decoration: none; flex-shrink: 0; }
 
 main { padding-top: 72px; min-height: 70vh; }
 .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.5rem; }
 
 .footer { background: var(--black); color: rgba(255,255,255,0.45); padding: 4rem 3rem 2.5rem; margin-top: 6rem; }
 .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
-.footer-logo { font-family: 'Amatic SC', 'Heebo', sans-serif; font-weight: 700; font-size: 2.4rem; line-height: 1; color: var(--white); display: inline-block; margin-bottom: .8rem; }
+.footer-logo { display: block; width: fit-content; max-width: 100%; line-height: 0; margin-bottom: .8rem; }
+.footer-logo .logo-lockup { display: block; line-height: 0; }
+.footer-logo img { display: block; width: auto; max-width: 100%; object-fit: contain; }
+.footer-logo .logo-full { height: 28px; }
+.footer-logo .logo-en { display: none; height: 26px; }
+@media (max-width: 640px) {
+  .nav-logo .logo-full, .footer-logo .logo-full { display: none; }
+  .nav-logo .logo-en, .footer-logo .logo-en { display: block; }
+}
 .footer p { font-size: .85rem; line-height: 1.8; max-width: 340px; }
 .footer p.footer-tagline { font-size: .75rem; line-height: 1.7; max-width: 280px; }
 .footer-badge { display: inline-block; margin-top: 1.2rem; opacity: .85; transition: opacity .2s; }
@@ -104,16 +118,20 @@ main { padding-top: 72px; min-height: 70vh; }
 
 @media (max-width: 900px) {
   .nav { padding: 0 1.25rem; }
-  .nav-logo { white-space: nowrap; font-size: 1.9rem; }
+  .nav-logo { white-space: nowrap; }
   .nav-links li.hide-sm { display: none; }
   .nav-links { gap: 1.2rem; }
   .footer { padding: 3rem 1.5rem 2rem; }
+}
+@media (max-width: 640px) {
+  .nav { padding-inline: 0.75rem; gap: 0.5rem; }
+  .nav-links { display: none; }
 }
 </style>
 </head>
 <body>
 <nav class="nav">
-  <a href="/" class="nav-logo">המר ושות׳</a>
+  <a href="/" class="nav-logo" dir="ltr"><img class="logo-full" src="/brand/hammer-co-header-lockup.svg" alt="Hammer &amp; Co. | המר ושות׳" width="401" height="30"><img class="logo-en" src="/brand/hammer-co-mark-en.svg" alt="Hammer &amp; Co." width="217" height="26"></a>
   <ul class="nav-links">
     <li class="hide-sm"><a href="/">בית</a></li>
     <li class="hide-sm"><a href="/about.html">אודות</a></li>
@@ -126,7 +144,7 @@ main { padding-top: 72px; min-height: 70vh; }
 <footer class="footer">
   <div class="footer-inner">
     <div>
-      <span class="footer-logo">המר ושות׳</span>
+      <span class="footer-logo"><span class="logo-lockup" dir="ltr"><img class="logo-full" src="/brand/hammer-co-header-lockup-dark.svg" alt="Hammer &amp; Co. | המר ושות׳" width="374" height="28"><img class="logo-en" src="/brand/hammer-co-mark-en-dark.svg" alt="Hammer &amp; Co." width="217" height="26"></span></span>
       <p class="footer-tagline">ייעוץ משפטי אישי ליזמים ולמייסדים בהייטק ובטכנולוגיות מתקדמות, כולל בלוקצ'יין, קריפטו ובינה מלאכותית.</p>
       <a lang="en" class="footer-badge" href="https://chambers.com/lawyer/yitzy-hammer-fintech-49:27620898" target="_blank" rel="noopener"><img src="/images/chambers-fintech-2027-yitzy-hammer.png" alt="Yitzy Hammer, Ranked Band 3 in Chambers FinTech 2027 (Israel)" width="75" height="80" loading="lazy"></a>
     </div>
