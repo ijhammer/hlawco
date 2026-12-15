@@ -40,16 +40,21 @@ const { title, copy, image, imageAlt, pdf, downloadName, cta, openLabel, imageHe
   padding: 16px;
 }
 .pdf-preview {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
   width: 112px;
   line-height: 0;
 }
+.pdf-copy { align-self: center; min-width: 0; }
 .pdf-preview img {
   display: block;
   width: 112px;
-  height: auto;
+  height: calc(112px * 383 / 420);
   aspect-ratio: 420 / 383;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
   border-radius: 4px;
   background: #1a1816;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
@@ -102,5 +107,6 @@ const { title, copy, image, imageAlt, pdf, downloadName, cta, openLabel, imageHe
 @media (max-width: 760px) {
   .pdf-card { grid-template-columns: 108px minmax(0, 1fr); padding: 14px; }
   .pdf-preview, .pdf-preview img { width: 108px; }
+  .pdf-preview img { height: calc(108px * 383 / 420); }
 }
 </style>
