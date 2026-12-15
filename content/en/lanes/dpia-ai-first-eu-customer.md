@@ -1,6 +1,6 @@
 ---
-title: "Yitzy Hammer | DPIA for AI Systems: Do You Need One Before Your First EU Customer?"
-description: "Yitzy Hammer explains when a DPIA for an AI system is required or only recommended in Israel and the EU, plus a checklist for your first EU customer."
+title: "Yitzy Hammer | Do You Need a DPIA Before an EU Customer?"
+description: "Yitzy Hammer explains when a DPIA for an AI system is required or only recommended in Israel and in the EU, plus a checklist for your first EU customer."
 slug: "guides/dpia-ai-first-eu-customer"
 kind: "guide"
 h1: "DPIA for AI: Do You Need One, and What to Close Before Your First EU Customer"

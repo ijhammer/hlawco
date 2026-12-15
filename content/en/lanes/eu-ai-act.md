@@ -1,6 +1,6 @@
 ---
-title: "Yitzy Hammer | EU AI Act for Non-EU Companies: What Applies and When"
-description: "Yitzy Hammer explains the EU AI Act for companies outside the EU: who it covers, risk tiers, the December 2027 and August 2028 deadlines, fines, and what to do first."
+title: "Yitzy Hammer | How Non-EU Companies Prepare for the AI Act"
+description: "Yitzy Hammer explains how a non-EU company with European customers prepares for the AI Act: what applies, the risk tiers, and the first steps to take."
 slug: "eu-ai-act"
 kind: "guide"
 h1: "The EU AI Act: A Guide for Companies Outside the EU"

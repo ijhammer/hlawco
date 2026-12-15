@@ -1,6 +1,6 @@
 ---
-title: "Yitzy Hammer | MiCA for Non-EU Crypto and FinTech Companies (Late 2026)"
-description: "Yitzy Hammer on MiCA since the 1 July 2026 deadline: when a non-EU crypto or FinTech company needs EU authorisation, why reverse solicitation rarely helps, and your options."
+title: "Yitzy Hammer | MiCA for Crypto Companies Outside the EU"
+description: "Yitzy Hammer on MiCA since 1 July 2026: when a company outside the EU needs authorisation, why reverse solicitation rarely helps, and the real options."
 slug: "guides/mica-guide-israeli-companies"
 kind: "guide"
 h1: "MiCA in Practice (Late 2026): What Crypto and FinTech Companies Outside the EU Actually Need to Know"

@@ -1,5 +1,5 @@
 ---
-title: "Yitzy Hammer | Bitcoin and Quantum Computing: What's Real and What's Hype"
+title: "Yitzy Hammer | Bitcoin and Quantum Risk: Real or Just Hype?"
 description: "Yitzy Hammer explains the real quantum risk to bitcoin, what AI changed in December 2026, and what companies should check now in contracts and vendors."
 slug: "guides/bitcoin-quantum-risk-explained"
 kind: "guide"
