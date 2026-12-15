@@ -1,6 +1,6 @@
 ---
-title: "Yitzy Hammer | DPIA for AI Systems: Do You Need One Before Your First EU Customer?"
-description: "Yitzy Hammer explains when a DPIA for an AI system is required or only recommended in Israel and the EU, plus a checklist for your first EU customer."
+title: "Yitzy Hammer | Do You Need a DPIA Before an EU Customer?"
+description: "Yitzy Hammer explains when a DPIA for an AI system is required or only recommended in Israel and in the EU, plus a checklist for your first EU customer."
 slug: "guides/dpia-ai-first-eu-customer"
 kind: "guide"
 h1: "DPIA for AI: Do You Need One, and What to Close Before Your First EU Customer"
@@ -206,7 +206,7 @@ A two-page document your customer can drop into its own DPIA:
 
 ## Where to go next
 
-If you want a second pair of eyes before your first EU deal closes, email me at [yitzy@hlawco.com](mailto:yitzy@hlawco.com) with a few lines about the product and the customer. If you are still setting up the basics, start with my [AI governance page](/ai-governance), the [EU AI Act guide](/eu-ai-act), and my [Hebrew AI usage policy template](/he/guides/ai-usage-policy-template-2026). For regular updates on AI, privacy and emerging tech, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).
+If you want a second pair of eyes before your first EU deal closes, email me at [yitzy@hlawco.com](mailto:yitzy@hlawco.com) with a few lines about the product and the customer. If that support should stay in place after the deal, I do it as a [fractional general counsel](/fractional-gc). If you are still setting up the basics, start with my [AI governance page](/ai-governance), the [EU AI Act guide](/eu-ai-act), and my [Hebrew AI usage policy template](/he/guides/ai-usage-policy-template-2026). For regular updates on AI, privacy and emerging tech, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).
 
 This guide is general information, not legal advice. Last updated 7 December 2026.
 

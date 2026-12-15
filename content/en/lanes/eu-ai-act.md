@@ -1,6 +1,6 @@
 ---
-title: "Yitzy Hammer | EU AI Act for Non-EU Companies: What Applies and When"
-description: "Yitzy Hammer explains the EU AI Act for companies outside the EU: who it covers, risk tiers, the December 2027 and August 2028 deadlines, fines, and what to do first."
+title: "Yitzy Hammer | How Non-EU Companies Prepare for the AI Act"
+description: "Yitzy Hammer explains how a non-EU company with European customers prepares for the AI Act: what applies, the risk tiers, and the first steps to take."
 slug: "eu-ai-act"
 kind: "guide"
 h1: "The EU AI Act: A Guide for Companies Outside the EU"
@@ -23,16 +23,16 @@ related:
     href: "/he/guides/dpia-ai-first-eu-customer"
     lang: "he"
 faqs:
+  - question: "How should a company outside the EU prepare for the EU AI Act if it has customers in Europe?"
+    answer: "If you sell an AI-powered product to customers in Europe, or your AI outputs are used there, I treat the Act as relevant until you have checked. I start with an inventory of the systems you build, buy and use, and where the outputs are used. Then I sort provider and deployer roles, classify each system, and close the gaps, which for most companies means transparency notices, AI literacy and an internal policy."
+  - question: "Does the EU AI Act apply to a company that is not based in the EU?"
+    answer: "Often, yes. It applies to providers that place AI systems or general-purpose AI models on the EU market, wherever they are based, to deployers located in the EU, and to providers and deployers outside the EU when the output of the system is used in the EU. If you sell to European customers, I treat the Act as relevant until you have checked."
+  - question: "What should our contracts with AI vendors say about the EU AI Act?"
+    answer: "Agreements with your AI vendors, and with your customers, should allocate AI Act responsibilities clearly. Providers carry most of the obligations, and deployers of high-risk systems still have duties: use the system according to the instructions, assign human oversight, monitor operation and keep logs. I help companies run this process as part of their AI governance."
   - question: "When do the EU AI Act high-risk obligations apply?"
-    answer: "After the EU Digital Omnibus on AI, Regulation (EU) 2026/1744, high-risk obligations apply from 2 December 2027 for systems in the Annex III areas, such as employment and credit scoring, and from 2 August 2028 for AI in products regulated under Annex I. Prohibited practices and AI literacy duties have applied since February 2025, and general-purpose AI rules since August 2025."
-  - question: "Does the EU AI Act apply to companies outside the EU?"
-    answer: "Yes. It applies to providers that place AI systems or general-purpose AI models on the EU market wherever they are based, and to providers and deployers outside the EU when the output of their AI system is used in the EU."
-  - question: "What are the fines under the EU AI Act?"
-    answer: "Up to 35 million euros or 7% of worldwide annual turnover for prohibited practices, up to 15 million euros or 3% for most other violations, and up to 7.5 million euros or 1% for supplying incorrect information to authorities. Lower caps apply to SMEs and startups."
-  - question: "What is the difference between a provider and a deployer?"
-    answer: "A provider develops an AI system or model, or has one developed, and places it on the market under its own name. A deployer uses an AI system in its own professional activity. Providers carry most obligations, but deployers of high-risk systems have duties too."
-  - question: "Is a customer support chatbot high-risk under the EU AI Act?"
-    answer: "Usually not. A general chatbot is typically subject to transparency duties: people must be told they are interacting with AI. It can become high-risk if it is used for a purpose listed in the Act, such as deciding access to essential services or evaluating job candidates."
+    answer: "After the Digital Omnibus on AI, Regulation (EU) 2026/1744, high-risk obligations apply from 2 December 2027 for Annex III systems, such as employment and credit scoring, and from 2 August 2028 for AI that is a safety component of products under Annex I. Prohibited practices and AI literacy duties have applied since 2 February 2025, and general-purpose AI rules since 2 August 2025. The extra time is not a reason I would wait: classification and documentation take months, and enterprise customers in the EU are already asking about readiness in procurement."
+  - question: "What fines can the EU AI Act bring?"
+    answer: "The figures I work from are these. Fines can reach 35 million euros or 7% of worldwide annual turnover for prohibited practices, 15 million euros or 3% for most other breaches, and 7.5 million euros or 1% for supplying incorrect information to authorities. For SMEs and startups the lower of the two amounts applies, and national market surveillance authorities enforce the Act, with the European AI Office overseeing general-purpose AI models."
 ---
 
 ## What is the EU AI Act?
@@ -97,4 +97,4 @@ They overlap but do different jobs. The AI Act governs the AI system itself, whi
 4. **Close the gaps**: for most companies this means transparency notices, AI literacy training and an internal AI policy. For high-risk systems it means a fuller compliance program.
 5. **Contracts**: make sure agreements with AI vendors and customers allocate AI Act responsibilities clearly.
 
-I help companies run this process as part of their [AI governance](/ai-governance). To discuss your systems, email [yitzy@hlawco.com](mailto:yitzy@hlawco.com). For regular updates, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/). For blockchain and financial regulatory matters, see [DLT LAW](https://dltlaw.io), where I am a Partner.
+I help companies run this process as part of their [AI governance](/ai-governance), and where you want ongoing counsel I do that work as a [fractional general counsel](/fractional-gc). To discuss your systems, email [yitzy@hlawco.com](mailto:yitzy@hlawco.com). For regular updates, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/). For blockchain and financial regulatory matters, see [DLT LAW](https://dltlaw.io), where I am a Partner.
