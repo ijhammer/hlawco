@@ -272,6 +272,11 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   overflow: hidden;
   background: var(--black);
 }
+.hero picture {
+  position: absolute; inset: 0;
+  display: block;
+  width: 100%; height: 100%;
+}
 .hero-photo {
   position: absolute; inset: 0;
   width: 100%; height: 100%; object-fit: cover; object-position: 32% 18%;
@@ -646,6 +651,23 @@ a.bubble {
   .facts-grid { grid-template-columns: 1fr; }
   .form-row { grid-template-columns: 1fr; }
 }
+@media (max-width: 640px) {
+  .hero-photo {
+    filter: none;
+    object-position: center 30%;
+  }
+  .hero-photo-overlay {
+    background: linear-gradient(
+      to top,
+      rgba(26,24,22,0.78) 0%,
+      rgba(26,24,22,0.66) 26%,
+      rgba(26,24,22,0.52) 46%,
+      rgba(26,24,22,0.3) 64%,
+      rgba(26,24,22,0.1) 80%,
+      rgba(26,24,22,0) 94%
+    );
+  }
+}
 </style>
 <style>
 /* ── MOBILE MENU ── */
@@ -703,7 +725,10 @@ a.bubble {
 
 <!-- HERO -->
 <section class="hero">
-  <img class="hero-photo" src="images/about_01.jpg" alt="Yitzy Hammer">
+  <picture>
+    <source media="(max-width: 640px)" type="image/webp" srcset="images/about/after-the-event-portrait-480.webp 480w, images/about/after-the-event-portrait-800.webp 800w, images/about/after-the-event-portrait-1200.webp 1200w" sizes="100vw">
+    <img class="hero-photo" src="images/about_01.jpg" alt="Yitzy Hammer">
+  </picture>
   <div class="hero-photo-overlay"></div>
   <div class="hero-content">
     <h1 class="hero-h1">
