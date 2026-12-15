@@ -300,28 +300,6 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   display: inline-block; width: 14px; height: 1px; margin-right: 0.55rem;
   background: #D9531E; vertical-align: middle; position: relative; top: -0.05em;
 }
-.event-caption-center { text-align: center; }
-.event-closer { margin: 3.75rem 0 0; padding: 0 3rem; }
-.event-closer-row {
-  display: flex; align-items: center; gap: 1.15rem;
-}
-.event-closer-rule {
-  flex: 1 1 1.5rem; height: 1px; background: var(--border); position: relative;
-}
-.event-closer-rule::after {
-  content: ""; position: absolute; top: 50%; width: 22px; height: 2px;
-  background: #D9531E; transform: translateY(-50%);
-}
-.event-closer-rule-left::after { right: 0; }
-.event-closer-rule-right::after { left: 0; }
-.event-closer-photo {
-  flex: 0 1 420px; width: 420px; max-width: 70%; line-height: 0;
-}
-.event-closer-photo picture,
-.event-closer-photo img { display: block; width: 100%; height: auto; }
-.event-closer img {
-  filter: none; border: 1px solid var(--border); border-radius: 3px;
-}
 @media (hover: hover) {
   .event-photo-frame:hover img { filter: grayscale(0%); transform: scale(1.02); }
 }
@@ -342,7 +320,6 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   .bio-col { padding: 0; }
   .bio-col-en { border-right: none; border-bottom: 1px solid var(--border); padding-bottom: 2.5rem; }
   .photo-grid { grid-template-columns: minmax(0, 1fr); padding: 0.25rem 1.5rem 0; gap: 1.75rem; }
-  .event-closer { padding: 0 1.5rem; margin-top: 2.75rem; }
 }
 </style>
 <style>
@@ -600,19 +577,6 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
       <figcaption class="event-caption"><span class="event-index" aria-hidden="true">03</span><span class="event-accent" aria-hidden="true"></span>Cyprus, 2025</figcaption>
     </figure>
   </div>
-  <figure class="event-closer reveal">
-    <div class="event-closer-row">
-      <span class="event-closer-rule event-closer-rule-left" aria-hidden="true"></span>
-      <div class="event-closer-photo">
-        <picture>
-          <source type="image/webp" srcset="images/about/after-the-event-portrait-480.webp 480w, images/about/after-the-event-portrait-800.webp 800w, images/about/after-the-event-portrait-1200.webp 1200w" sizes="(max-width: 900px) 70vw, 420px">
-          <img src="images/about/after-the-event-portrait-1200.jpg" width="1200" height="1600" alt="Yitzy Hammer sitting on colorful painted steps in black and white Jordan sneakers after the event" loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <span class="event-closer-rule event-closer-rule-right" aria-hidden="true"></span>
-    </div>
-    <figcaption class="event-caption event-caption-center"><span class="event-accent" aria-hidden="true"></span>After the panel, Miami</figcaption>
-  </figure>
 </div>
 
 <footer class="footer">
