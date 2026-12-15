@@ -11,7 +11,7 @@ interface Props {
   openLabel: string;
   imageHeight?: number;
 }
-const { title, copy, image, imageAlt, pdf, downloadName, cta, openLabel, imageHeight = 594 } = Astro.props;
+const { title, copy, image, imageAlt, pdf, downloadName, cta, openLabel, imageHeight = 383 } = Astro.props;
 ---
 <article class="pdf-card">
   <a class="pdf-preview" href={pdf} target="_blank" rel="noopener" data-pdf-modal data-pdf-mode="open">
@@ -48,13 +48,12 @@ const { title, copy, image, imageAlt, pdf, downloadName, cta, openLabel, imageHe
   display: block;
   width: 112px;
   height: auto;
-  aspect-ratio: 420 / 594;
+  aspect-ratio: 420 / 383;
   object-fit: cover;
   border-radius: 4px;
   background: #1a1816;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
 }
-:global(html[dir="rtl"]) .pdf-preview img { aspect-ratio: 420 / 383; }
 .pdf-preview:hover img { transform: translateY(-1px); }
 .pdf-card h2 {
   font-size: 1.05rem;
