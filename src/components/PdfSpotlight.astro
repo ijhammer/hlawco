@@ -9,12 +9,13 @@ interface Props {
   downloadName: string;
   cta: string;
   openLabel: string;
+  imageHeight?: number;
 }
-const { title, copy, image, imageAlt, pdf, downloadName, cta, openLabel } = Astro.props;
+const { title, copy, image, imageAlt, pdf, downloadName, cta, openLabel, imageHeight = 594 } = Astro.props;
 ---
 <article class="pdf-card">
   <a class="pdf-preview" href={pdf} target="_blank" rel="noopener" data-pdf-modal data-pdf-mode="open">
-    <img src={image} alt={imageAlt} width="420" height="594" loading="eager" decoding="async" />
+    <img src={image} alt={imageAlt} width="420" height={imageHeight} loading="eager" decoding="async" />
   </a>
   <div class="pdf-copy">
     <h2>{title}</h2>
@@ -53,6 +54,7 @@ const { title, copy, image, imageAlt, pdf, downloadName, cta, openLabel } = Astr
   background: #1a1816;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
 }
+:global(html[dir="rtl"]) .pdf-preview img { aspect-ratio: 420 / 383; }
 .pdf-preview:hover img { transform: translateY(-1px); }
 .pdf-card h2 {
   font-size: 1.05rem;
