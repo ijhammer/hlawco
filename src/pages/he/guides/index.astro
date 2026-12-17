@@ -8,6 +8,7 @@ const guides = await publishedGuides();
 const canonical = `${SITE}/he/guides`;
 const title = 'Yitzy Hammer | מדריכים משפטיים בעברית מאת עו"ד יצי המר';
 const description = 'יצי המר: מדריכים בעברית על קריפטו, בלוקצ\'יין, בינה מלאכותית ומשפט טכנולוגי ליזמים ולמייסדים, מאת עו"ד יצי המר.';
+const lede = 'מדריכים בעברית על קריפטו, בלוקצ\'יין, בינה מלאכותית ומשפט טכנולוגי, מאת עו"ד יצי המר.';
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -32,9 +33,8 @@ const jsonLd = {
 ---
 <GuideLayout title={title} description={description} canonical={canonical} jsonLd={jsonLd} englishUrl={`${SITE}/guides`} xDefault={`${SITE}/guides`} ogImage={`${SITE}/images/og-guides-he.jpg`} ogImageHeight={630}>
   <header class="wrap hero">
-    <p class="eyebrow">מדריכים וכתבות</p>
     <h1>מדריכים וכתבות בעברית</h1>
-    <p class="lede">{description}</p>
+    <p class="lede">{lede}</p>
   </header>
   <section class="wrap pdf-spotlight" aria-labelledby="pdf-downloads-label">
     <p class="pdf-label" id="pdf-downloads-label">דפי עזר חינמיים להורדה</p>
@@ -89,7 +89,6 @@ const jsonLd = {
 <style>
 .wrap { max-width: 1000px; padding: 0 2rem; }
 .hero { padding-top: 5rem; padding-bottom: 1.15rem; }
-.eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .12em; color: var(--gray); margin-bottom: 1rem; }
 h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
 .lede { margin-top: 1.2rem; font-size: 1.1rem; line-height: 1.8; color: var(--gray); max-width: 600px; }
 .pdf-spotlight { margin-bottom: 1.35rem; }
