@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Yitzy Hammer | Media &amp; Press</title>
+<title>Yitzy Hammer in the Media | Tech Lawyer, Speaker, Podcast Host</title>
 <link rel="canonical" href="https://www.hlawco.com/media.html">
-<meta name="description" content="Yitzy Hammer in the media: press coverage, TV, articles, podcast guest spots and conference talks on emerging tech law, AI, crypto and FinTech regulation.">
+<meta name="description" content="Talks, press coverage, podcast interviews and writing featuring Yitzy Hammer, tech lawyer and fractional GC for founders, tech companies and SMBs. He also hosts the Beyond the Code podcast.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yitzy Hammer">
-<meta property="og:title" content="Yitzy Hammer | Media &amp; Press">
-<meta property="og:description" content="Yitzy Hammer in the media: press coverage, TV, articles, podcast guest spots and conference talks on emerging tech law, AI, crypto and FinTech regulation.">
+<meta property="og:title" content="Yitzy Hammer in the Media | Tech Lawyer, Speaker, Podcast Host">
+<meta property="og:description" content="Talks, press coverage, podcast interviews and writing featuring Yitzy Hammer, tech lawyer and fractional GC for founders, tech companies and SMBs. He also hosts the Beyond the Code podcast.">
 <meta property="og:url" content="https://www.hlawco.com/media.html">
 <meta property="og:image" content="https://www.hlawco.com/images/og-card.jpg">
 <meta property="og:image:width" content="1200">
@@ -16,8 +16,8 @@
 <meta property="og:image:alt" content="Yitzy Hammer speaking on a conference panel">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@ijhammer">
-<meta name="twitter:title" content="Yitzy Hammer | Media &amp; Press">
-<meta name="twitter:description" content="Yitzy Hammer in the media: press coverage, TV, articles, podcast guest spots and conference talks on emerging tech law, AI, crypto and FinTech regulation.">
+<meta name="twitter:title" content="Yitzy Hammer in the Media | Tech Lawyer, Speaker, Podcast Host">
+<meta name="twitter:description" content="Talks, press coverage, podcast interviews and writing featuring Yitzy Hammer, tech lawyer and fractional GC for founders, tech companies and SMBs. He also hosts the Beyond the Code podcast.">
 <meta name="twitter:image" content="https://www.hlawco.com/images/og-card.jpg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/brand/icon.svg">
@@ -219,6 +219,14 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   font-size: 0.98rem; font-weight: 300; line-height: 1.75;
   color: rgba(250,249,246,0.8); max-width: 460px;
 }
+.hero-desc a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(250,249,246,0.4);
+  text-underline-offset: 0.18em;
+}
+.hero-desc a:hover { text-decoration-color: rgba(250,249,246,0.9); }
 
 /* ── FEATURED IN STRIP ── */
 .featured-strip { padding: 1rem 0 3.5rem; text-align: center; }
@@ -311,6 +319,32 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
 .mc-date { margin-top: auto; padding-top: 1rem; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gray); }
 @media (max-width: 1000px) { .media-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .media-grid { grid-template-columns: 1fr; } .media-card { padding: 1.3rem 1.2rem 1.5rem; } }
+.media-grid[hidden], .appearances-block[hidden] { display: none; }
+.media-note {
+  margin: 1.35rem 0 0;
+  font-size: 0.82rem; font-weight: 400; line-height: 1.65; color: var(--gray);
+}
+.media-note a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(114,111,104,0.45);
+  text-underline-offset: 0.16em;
+}
+.media-note a:hover { text-decoration-color: var(--gray); }
+.by-yitzy { margin-top: clamp(3rem, 5vw, 4.5rem); }
+.appearances-block[hidden] + .by-yitzy { margin-top: 0; }
+.sub-heading {
+  font-family: var(--font-serif); font-style: italic; font-weight: 380;
+  font-size: clamp(1.7rem, 2.6vw, 2.25rem);
+  line-height: 1.1; letter-spacing: -0.01em; color: var(--black);
+  margin: 0 0 0.75rem;
+}
+.sub-heading em { font-style: italic; font-weight: 500; color: var(--coral); }
+.by-intro {
+  font-size: 0.92rem; font-weight: 300; color: var(--gray); line-height: 1.7;
+  margin: 0 0 1.5rem; max-width: 36rem;
+}
 
 /* ── GALLERY ── */
 .gallery-section { padding: 1rem 3rem 6rem; max-width: 1200px; margin: 0 auto; }
@@ -356,31 +390,36 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "CollectionPage",
+      "@type": "ProfilePage",
       "@id": "https://www.hlawco.com/media.html#page",
       "url": "https://www.hlawco.com/media.html",
-      "name": "Yitzy Hammer | Media & Press",
-      "description": "Yitzy Hammer in the media: press coverage, TV, articles, podcast guest spots and conference talks on emerging tech law, AI, crypto and FinTech regulation.",
+      "name": "Yitzy Hammer in the Media | Tech Lawyer, Speaker, Podcast Host",
+      "description": "Talks, press coverage, podcast interviews and writing featuring Yitzy Hammer, tech lawyer and fractional GC for founders, tech companies and SMBs. He also hosts the Beyond the Code podcast.",
       "inLanguage": "en",
       "about": {
         "@id": "https://www.hlawco.com/#person"
       },
       "mainEntity": {
+        "@id": "https://www.hlawco.com/#person"
+      },
+      "hasPart": {
         "@type": "ItemList",
-        "numberOfItems": 13,
+        "name": "Writing by Yitzy Hammer",
+        "numberOfItems": 6,
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
             "item": {
-              "@type": "CreativeWork",
-              "name": "Israel's Tech Sector Faces the War",
-              "url": "https://www.fastcompany.com/90965529/israel-tech-sector-war",
+              "@type": "Article",
+              "name": "AI Takes a Whack at Lawyers (and Calls the FBI on a Saturday Morning)",
+              "url": "https://byndthecode.substack.com/p/ai-takes-a-whack-at-lawyers-and-calls",
+              "datePublished": "2026-12",
               "publisher": {
                 "@type": "Organization",
-                "name": "Fast Company"
+                "name": "Beyond the Code on Substack"
               },
-              "mentions": {
+              "author": {
                 "@id": "https://www.hlawco.com/#person"
               }
             }
@@ -389,14 +428,15 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
             "@type": "ListItem",
             "position": 2,
             "item": {
-              "@type": "CreativeWork",
-              "name": "Bored Ape Yacht Club's Creators Declared War on a Vocal Critic. Could it Backfire?",
-              "url": "https://decrypt.co/104366/bored-ape-yacht-clubs-creators-declared-war-on-a-vocal-critic-could-it-backfire",
+              "@type": "Article",
+              "name": "Your AI Chats, the Courts and the New Rules",
+              "url": "https://byndthecode.substack.com/p/your-ai-chats-the-courts-and-the",
+              "datePublished": "2026-11",
               "publisher": {
                 "@type": "Organization",
-                "name": "Decrypt"
+                "name": "Beyond the Code on Substack"
               },
-              "mentions": {
+              "author": {
                 "@id": "https://www.hlawco.com/#person"
               }
             }
@@ -405,14 +445,15 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
             "@type": "ListItem",
             "position": 3,
             "item": {
-              "@type": "CreativeWork",
-              "name": "Shalva Crypto Donations",
-              "url": "https://www.ice.co.il/culture/news/article/905233",
+              "@type": "Article",
+              "name": "CC0: What is it and what does it mean for NFT creators and holders?",
+              "url": "https://medium.com/dlt-law-fintech-blockchain-advisory-firm/cc0-what-is-it-and-what-does-it-mean-for-nft-creators-and-holders-589cff754611",
+              "datePublished": "2022-08",
               "publisher": {
                 "@type": "Organization",
-                "name": "ICE"
+                "name": "Medium"
               },
-              "mentions": {
+              "author": {
                 "@id": "https://www.hlawco.com/#person"
               }
             }
@@ -421,14 +462,15 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
             "@type": "ListItem",
             "position": 4,
             "item": {
-              "@type": "CreativeWork",
-              "name": "Shalva, Desperate Ape Wives, NFT Collab",
-              "url": "https://www.israelhayom.co.il/sport/article/13252399/",
+              "@type": "Article",
+              "name": "Privacy on the Blockchain: What Role Does Privacy Play in a World Where Nobody is 'Doxxed'?",
+              "url": "https://dltlaw.io/privacy-on-the-blockchain-what-role-does-privacy-play-in-a-world-where-nobody-is-doxxed/",
+              "datePublished": "2022-06",
               "publisher": {
                 "@type": "Organization",
-                "name": "Israel HaYom"
+                "name": "Protected.fm"
               },
-              "mentions": {
+              "author": {
                 "@id": "https://www.hlawco.com/#person"
               }
             }
@@ -437,14 +479,15 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
             "@type": "ListItem",
             "position": 5,
             "item": {
-              "@type": "CreativeWork",
-              "name": "NFTs, IP, and Commercialization: Key Lessons NFT Creators and Buyers Need to Know",
-              "url": "https://medium.com/dlt-law-fintech-blockchain-advisory-firm/nfts-ip-and-commercialization-key-lessons-nft-creators-and-buyers-need-to-know-5c82eb1903af",
+              "@type": "Article",
+              "name": "DAOs, The Future of Corporate Governance?",
+              "url": "https://medium.com/dlt-law-fintech-blockchain-advisory-firm/daos-the-future-of-corporate-governance-a401a92dbfff",
+              "datePublished": "2022-03",
               "publisher": {
                 "@type": "Organization",
                 "name": "Medium"
               },
-              "mentions": {
+              "author": {
                 "@id": "https://www.hlawco.com/#person"
               }
             }
@@ -453,126 +496,15 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
             "@type": "ListItem",
             "position": 6,
             "item": {
-              "@type": "CreativeWork",
-              "name": "DAOs, The Future of Corporate Governance?",
-              "url": "https://medium.com/dlt-law-fintech-blockchain-advisory-firm/daos-the-future-of-corporate-governance-a401a92dbfff",
+              "@type": "Article",
+              "name": "NFTs, IP, and Commercialization: Key Lessons NFT Creators and Buyers Need to Know",
+              "url": "https://medium.com/dlt-law-fintech-blockchain-advisory-firm/nfts-ip-and-commercialization-key-lessons-nft-creators-and-buyers-need-to-know-5c82eb1903af",
+              "datePublished": "2022-01",
               "publisher": {
                 "@type": "Organization",
                 "name": "Medium"
               },
-              "mentions": {
-                "@id": "https://www.hlawco.com/#person"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 7,
-            "item": {
-              "@type": "CreativeWork",
-              "name": "Privacy on the Blockchain: What Role Does Privacy Play in a World Where Nobody is 'Doxxed'?",
-              "url": "https://protected.fm/privacy-on-the-blockchain-what-role-does-privacy-play-in-a-world-where-nobody-is-doxxed/",
-              "publisher": {
-                "@type": "Organization",
-                "name": "Protected.fm"
-              },
-              "mentions": {
-                "@id": "https://www.hlawco.com/#person"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 8,
-            "item": {
-              "@type": "CreativeWork",
-              "name": "CC0: What is it and what does it mean for NFT creators and holders?",
-              "url": "https://medium.com/dlt-law-fintech-blockchain-advisory-firm/cc0-what-is-it-and-what-does-it-mean-for-nft-creators-and-holders-589cff754611",
-              "publisher": {
-                "@type": "Organization",
-                "name": "Medium"
-              },
-              "mentions": {
-                "@id": "https://www.hlawco.com/#person"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 9,
-            "item": {
-              "@type": "CreativeWork",
-              "name": "Yitzy Hammer on Lawyering in a Changing AI and Crypto Landscape",
-              "url": "https://open.spotify.com/episode/5g9FxXB5DYkyDfPTY6htis",
-              "publisher": {
-                "@type": "Organization",
-                "name": "Considerata"
-              },
-              "mentions": {
-                "@id": "https://www.hlawco.com/#person"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 10,
-            "item": {
-              "@type": "CreativeWork",
-              "name": "Cross-Border Crypto: The Industry on a Global Scale, feat. Yitzy Hammer & Yarden Noy",
-              "url": "https://open.spotify.com/episode/3CmAenGmYcFEXEtVY01FwT",
-              "publisher": {
-                "@type": "Organization",
-                "name": "Block & Order"
-              },
-              "mentions": {
-                "@id": "https://www.hlawco.com/#person"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 11,
-            "item": {
-              "@type": "CreativeWork",
-              "name": "\"Is this Token a Security?\"",
-              "url": "https://www.youtube.com/watch?v=JHII4UJIju0&t=1817s",
-              "publisher": {
-                "@type": "Organization",
-                "name": "LA Blockchain Summit 2022"
-              },
-              "mentions": {
-                "@id": "https://www.hlawco.com/#person"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 12,
-            "item": {
-              "@type": "CreativeWork",
-              "name": "Key IP Aspects around NFT Creation and Ownership",
-              "url": "https://www.youtube.com/watch?v=BM2blblV7-o",
-              "publisher": {
-                "@type": "Organization",
-                "name": "EthCC Paris 2022"
-              },
-              "mentions": {
-                "@id": "https://www.hlawco.com/#person"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 13,
-            "item": {
-              "@type": "CreativeWork",
-              "name": "Leveraging Blockchain for Charity and Impact",
-              "url": "https://www.youtube.com/live/J1HNLZzaR-4?feature=share",
-              "publisher": {
-                "@type": "Organization",
-                "name": "EthCC Paris 2023"
-              },
-              "mentions": {
+              "author": {
                 "@id": "https://www.hlawco.com/#person"
               }
             }
@@ -584,7 +516,218 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
       "@type": "Person",
       "@id": "https://www.hlawco.com/#person",
       "name": "Yitzy Hammer",
-      "url": "https://www.hlawco.com/"
+      "url": "https://www.hlawco.com/",
+      "subjectOf": [
+        {
+          "@type": "PodcastEpisode",
+          "name": "Yitzy Hammer on Lawyering in a Changing AI and Crypto Landscape",
+          "url": "https://open.spotify.com/episode/5g9FxXB5DYkyDfPTY6htis",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Considerata"
+          },
+          "datePublished": "2026-11"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Cointelegraph Demo Day Judging Panel, CONNECT Singapore",
+          "url": "https://cointelegraph.com/press-releases/cointelegraph-spotlights-emerging-web3-startups-and-innovation-during-token2049-week",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Cointelegraph"
+          },
+          "datePublished": "2026-10"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Prediction Markets: What Are We Actually Regulating?",
+          "url": "https://www.youtube.com/watch?v=Hd3O8X2jwTQ",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Agentic Finance, Singapore 2026"
+          },
+          "datePublished": "2026-10"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Fireside Chat with the Kerberus Team, Security Sundown Series",
+          "url": "https://www.youtube.com/watch?v=e5zXFrQRvns",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Devconnect Argentina 2025"
+          },
+          "datePublished": "2025-11"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Panel Moderator: European Crypto Regulation and Innovation",
+          "url": "https://www.beyondthecode.fm/ep/clip-cryptoconnect-limassol-by-dlt-law-may-8th-2025",
+          "publisher": {
+            "@type": "Organization",
+            "name": "CryptoConnect Limassol 2025"
+          },
+          "datePublished": "2025-05-08"
+        },
+        {
+          "@type": "PodcastEpisode",
+          "name": "Cross-Border Crypto: The Industry on a Global Scale, feat. Yitzy Hammer & Yarden Noy",
+          "url": "https://open.spotify.com/episode/3CmAenGmYcFEXEtVY01FwT",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Block & Order"
+          },
+          "datePublished": "2025-03"
+        },
+        {
+          "@type": "PodcastEpisode",
+          "name": "Live from Consensus HK: Web3 Growth & User Acquisition with Asaf Nadler & Yitzy Hammer",
+          "url": "https://www.youtube.com/watch?v=q8DQoAX1Y7c",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Addressable at Consensus Hong Kong"
+          },
+          "datePublished": "2025-02"
+        },
+        {
+          "@type": "PodcastEpisode",
+          "name": "Episode 76: You Can't Regulate Crypto Without Experiencing It Firsthand",
+          "url": "https://castro.fm/episode/4Csxl",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Medabrim Crypto (מדברים קריפטו)"
+          },
+          "datePublished": "2025-01"
+        },
+        {
+          "@type": "PodcastEpisode",
+          "name": "Yitzy Hammer: Web3 and Crypto after October 7th",
+          "url": "https://www.youtube.com/watch?v=lqJTYDl_-ts",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Web3 Creators"
+          },
+          "datePublished": "2024-09"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Israel's Tech Sector Faces the War",
+          "url": "https://www.fastcompany.com/90965529/israel-tech-sector-war",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fast Company"
+          },
+          "datePublished": "2023-10"
+        },
+        {
+          "@type": "PodcastEpisode",
+          "name": "Der Podcast #30: Yitzy Hammer, Founder, Podcast Host, Lawyer & Advisor",
+          "url": "https://www.youtube.com/watch?v=3wR42m6sVX8",
+          "publisher": {
+            "@type": "Organization",
+            "name": "CryptoTicker"
+          },
+          "datePublished": "2023-08"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Leveraging Blockchain for Charity and Impact",
+          "url": "https://www.youtube.com/live/J1HNLZzaR-4?feature=share",
+          "publisher": {
+            "@type": "Organization",
+            "name": "EthCC Paris 2023"
+          },
+          "datePublished": "2023-07"
+        },
+        {
+          "@type": "PodcastEpisode",
+          "name": "Chatting with Yitzy Hammer: Lawyer, Crypto Consultant",
+          "url": "https://www.youtube.com/watch?v=OueizItYnoU",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Moby Media"
+          },
+          "datePublished": "2023-02"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Speaker at Miami NFT Week 2022 and 2023",
+          "url": "https://miaminftweek.com/speakers/yitzy-hammer",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Miami NFT Week"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "\"Is this Token a Security?\"",
+          "url": "https://www.youtube.com/watch?v=JHII4UJIju0&t=1817s",
+          "publisher": {
+            "@type": "Organization",
+            "name": "LA Blockchain Summit 2022"
+          },
+          "datePublished": "2022-11"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Shalva, Desperate Ape Wives, NFT Collab",
+          "url": "https://www.israelhayom.co.il/sport/article/13252399/",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Israel HaYom"
+          },
+          "datePublished": "2022-11"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Shalva Crypto Donations",
+          "url": "https://www.ice.co.il/culture/news/article/905233",
+          "publisher": {
+            "@type": "Organization",
+            "name": "ICE"
+          },
+          "datePublished": "2022-10"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Ex-OpenSea Exec Argues NFTs Are Not Securities to Dismiss Insider Trading Charges",
+          "url": "https://decrypt.co/107968/ex-opensea-exec-nfts-not-securities-dismiss-insider-trading",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Decrypt"
+          },
+          "datePublished": "2022-08"
+        },
+        {
+          "@type": "PodcastEpisode",
+          "name": "#58: The Future of NFTs, Whether Securities Laws Should Apply, and NFT NYC",
+          "url": "https://podcasts.apple.com/us/podcast/58-yitzy-hammer-samuel-goldfaden-the-future-of/id1578287932?i=1000576186326",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Law of Code"
+          },
+          "datePublished": "2022-08"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Key IP Aspects around NFT Creation and Ownership",
+          "url": "https://www.youtube.com/watch?v=BM2blblV7-o",
+          "publisher": {
+            "@type": "Organization",
+            "name": "EthCC Paris 2022"
+          },
+          "datePublished": "2022-07"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Bored Ape Yacht Club's Creators Declared War on a Vocal Critic. Could it Backfire?",
+          "url": "https://decrypt.co/104366/bored-ape-yacht-clubs-creators-declared-war-on-a-vocal-critic-could-it-backfire",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Decrypt"
+          },
+          "datePublished": "2022-07"
+        }
+      ]
     }
   ]
 }
@@ -624,7 +767,7 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   <div class="hero-photo-overlay"></div>
   <div class="hero-content">
     <h1 class="hero-h1 reveal">In the <em>Media.</em></h1>
-    <p class="hero-desc reveal d1">Speaking engagements, television, articles, podcast appearances, and conference highlights from years at the frontier of blockchain law.</p>
+    <p class="hero-desc reveal d1">Talks, press, podcast interviews and writing on AI, privacy, technology and business law. Yitzy is a tech lawyer and fractional GC for founders, tech companies and SMBs, and the host of <a href="https://beyondthecode.fm" target="_blank" rel="noopener">Beyond the Code</a>.</p>
   </div>
   <div class="wave" style="position:absolute;bottom:-1px;left:0;width:100%;background:transparent;z-index:3">
     <svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,50 C360,120 1080,-20 1440,50 L1440,100 L0,100 Z" fill="var(--white)"/></svg>
@@ -641,31 +784,80 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
   </div>
 </section>
 
-<section class="articles-section">
+<section class="articles-section" id="on-the-record">
   <div class="articles-header">
     <div>
       <h2 class="big-heading reveal">On the <em>record.</em></h2>
     </div>
   </div>
-  <div class="media-filters" role="group" aria-label="Filter appearances"><button type="button" class="mf-chip on" data-filter="all" aria-pressed="true">All</button><button type="button" class="mf-chip" data-filter="talks" aria-pressed="false">Talks</button><button type="button" class="mf-chip" data-filter="press" aria-pressed="false">Press</button><button type="button" class="mf-chip" data-filter="podcasts" aria-pressed="false">Podcasts</button><button type="button" class="mf-chip" data-filter="writing" aria-pressed="false">Writing</button></div>
-  <div class="media-grid">
+  <div class="media-filters" role="group" aria-label="Filter media"><button type="button" class="mf-chip on" data-filter="all" aria-pressed="true">All</button><button type="button" class="mf-chip" data-filter="talks" aria-pressed="false">Talks</button><button type="button" class="mf-chip" data-filter="press" aria-pressed="false">Press</button><button type="button" class="mf-chip" data-filter="podcasts" aria-pressed="false">Podcasts</button><button type="button" class="mf-chip" data-filter="writing" aria-pressed="false">Writing</button></div>
+  <div class="appearances-block" id="appearances-block">
+    <div class="media-grid" id="appearances">
     <a href="https://open.spotify.com/episode/5g9FxXB5DYkyDfPTY6htis" target="_blank" rel="noopener" class="media-card reveal" data-cat="podcasts">
       <span class="mc-media"><img src="images/media/considerata.jpg" alt="Considerata: Yitzy Hammer on Lawyering in a Changing AI and Crypto Landscape" width="960" height="540" loading="lazy"></span>
       <span class="mc-kicker">Podcast · Considerata</span>
       <span class="mc-title">Yitzy Hammer on Lawyering in a Changing AI and Crypto Landscape <span class="mc-arrow">↗</span></span>
       <span class="mc-date">Nov 2026</span>
     </a>
-    <a href="https://open.spotify.com/episode/3CmAenGmYcFEXEtVY01FwT" target="_blank" rel="noopener" class="media-card reveal d1" data-cat="podcasts">
+    <a href="https://cointelegraph.com/press-releases/cointelegraph-spotlights-emerging-web3-startups-and-innovation-during-token2049-week" target="_blank" rel="noopener" class="media-card reveal" data-cat="press">
+      <span class="mc-media"><img src="images/media/cointelegraph-connect-2026.jpg" alt="Cointelegraph: Cointelegraph Demo Day Judging Panel, CONNECT Singapore" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">Press · Cointelegraph</span>
+      <span class="mc-title">Cointelegraph Demo Day Judging Panel, CONNECT Singapore <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Oct 2026</span>
+    </a>
+    <a href="https://www.youtube.com/watch?v=Hd3O8X2jwTQ" target="_blank" rel="noopener" class="media-card reveal" data-cat="talks">
+      <span class="mc-media"><img src="images/media/agentic-finance-2026.jpg" alt="Agentic Finance, Singapore 2026: Prediction Markets: What Are We Actually Regulating?" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">Talk · Agentic Finance, Singapore 2026</span>
+      <span class="mc-title">Prediction Markets: What Are We Actually Regulating? <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Oct 2026</span>
+    </a>
+    <a href="https://www.youtube.com/watch?v=e5zXFrQRvns" target="_blank" rel="noopener" class="media-card reveal" data-cat="talks">
+      <span class="mc-media"><img src="images/media/devconnect-2025.jpg" alt="Devconnect Argentina 2025: Fireside Chat with the Kerberus Team, Security Sundown Series" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">Talk · Devconnect Argentina 2025</span>
+      <span class="mc-title">Fireside Chat with the Kerberus Team, Security Sundown Series <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Nov 2025</span>
+    </a>
+    <a href="https://www.beyondthecode.fm/ep/clip-cryptoconnect-limassol-by-dlt-law-may-8th-2025" target="_blank" rel="noopener" class="media-card reveal" data-cat="talks">
+      <span class="mc-media"><img src="images/media/cryptoconnect-limassol-2025.jpg" alt="CryptoConnect Limassol 2025: Panel Moderator: European Crypto Regulation and Innovation" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">Talk · CryptoConnect Limassol 2025</span>
+      <span class="mc-title">Panel Moderator: European Crypto Regulation and Innovation <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">May 2025</span>
+    </a>
+    <a href="https://open.spotify.com/episode/3CmAenGmYcFEXEtVY01FwT" target="_blank" rel="noopener" class="media-card reveal" data-cat="podcasts">
       <span class="mc-media"><img src="images/media/block-and-order.jpg" alt="Block &amp; Order: Cross-Border Crypto: The Industry on a Global Scale, feat. Yitzy Hammer &amp; Yarden Noy" width="960" height="540" loading="lazy"></span>
       <span class="mc-kicker">Podcast · Block &amp; Order</span>
       <span class="mc-title">Cross-Border Crypto: The Industry on a Global Scale, feat. Yitzy Hammer &amp; Yarden Noy <span class="mc-arrow">↗</span></span>
       <span class="mc-date">Mar 2025</span>
     </a>
-    <a href="https://www.fastcompany.com/90965529/israel-tech-sector-war" target="_blank" rel="noopener" class="media-card reveal d2" data-cat="press">
+    <a href="https://www.youtube.com/watch?v=q8DQoAX1Y7c" target="_blank" rel="noopener" class="media-card reveal" data-cat="podcasts">
+      <span class="mc-media"><img src="images/media/addressable-consensus-hk-2025.jpg" alt="Addressable at Consensus Hong Kong: Live from Consensus HK: Web3 Growth &amp; User Acquisition with Asaf Nadler &amp; Yitzy Hammer" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">Livestream · Addressable at Consensus Hong Kong</span>
+      <span class="mc-title">Live from Consensus HK: Web3 Growth &amp; User Acquisition with Asaf Nadler &amp; Yitzy Hammer <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Feb 2025</span>
+    </a>
+    <a href="https://castro.fm/episode/4Csxl" target="_blank" rel="noopener" class="media-card reveal" data-cat="podcasts">
+      <span class="mc-media"><img src="images/media/medabrim-crypto-2025.jpg" alt="Medabrim Crypto (מדברים קריפטו): Episode 76: You Can&#x27;t Regulate Crypto Without Experiencing It Firsthand" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">Podcast · Medabrim Crypto (מדברים קריפטו)</span>
+      <span class="mc-title">Episode 76: You Can&#x27;t Regulate Crypto Without Experiencing It Firsthand <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Jan 2025</span>
+    </a>
+    <a href="https://www.youtube.com/watch?v=lqJTYDl_-ts" target="_blank" rel="noopener" class="media-card reveal" data-cat="podcasts">
+      <span class="mc-media"><img src="images/media/web3-creators-2024.jpg" alt="Web3 Creators: Yitzy Hammer: Web3 and Crypto after October 7th" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">Podcast · Web3 Creators</span>
+      <span class="mc-title">Yitzy Hammer: Web3 and Crypto after October 7th <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Sep 2024</span>
+    </a>
+    <a href="https://www.fastcompany.com/90965529/israel-tech-sector-war" target="_blank" rel="noopener" class="media-card reveal" data-cat="press">
       <span class="mc-media"><img src="images/media/fast-company.jpg" alt="Fast Company: Israel&#x27;s Tech Sector Faces the War" width="960" height="540" loading="lazy"></span>
       <span class="mc-kicker">Press · Fast Company</span>
       <span class="mc-title">Israel&#x27;s Tech Sector Faces the War <span class="mc-arrow">↗</span></span>
       <span class="mc-date">Oct 2023</span>
+    </a>
+    <a href="https://www.youtube.com/watch?v=3wR42m6sVX8" target="_blank" rel="noopener" class="media-card reveal" data-cat="podcasts">
+      <span class="mc-media"><img src="images/media/cryptoticker-2023.jpg" alt="CryptoTicker: Der Podcast #30: Yitzy Hammer, Founder, Podcast Host, Lawyer &amp; Advisor" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">Podcast · CryptoTicker</span>
+      <span class="mc-title">Der Podcast #30: Yitzy Hammer, Founder, Podcast Host, Lawyer &amp; Advisor <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Aug 2023</span>
     </a>
     <a href="https://www.youtube.com/live/J1HNLZzaR-4?feature=share" target="_blank" rel="noopener" class="media-card reveal" data-cat="talks">
       <span class="mc-media"><img src="images/media/ethcc-2023.jpg" alt="EthCC Paris 2023: Leveraging Blockchain for Charity and Impact" width="960" height="540" loading="lazy"></span>
@@ -673,13 +865,25 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
       <span class="mc-title">Leveraging Blockchain for Charity and Impact <span class="mc-arrow">↗</span></span>
       <span class="mc-date">Jul 2023</span>
     </a>
-    <a href="https://www.youtube.com/watch?v=JHII4UJIju0&amp;t=1817s" target="_blank" rel="noopener" class="media-card reveal d1" data-cat="talks">
+    <a href="https://www.youtube.com/watch?v=OueizItYnoU" target="_blank" rel="noopener" class="media-card reveal" data-cat="podcasts">
+      <span class="mc-media"><img src="images/media/moby-media-2023.jpg" alt="Moby Media: Chatting with Yitzy Hammer: Lawyer, Crypto Consultant" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">AMA · Moby Media</span>
+      <span class="mc-title">Chatting with Yitzy Hammer: Lawyer, Crypto Consultant <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Feb 2023</span>
+    </a>
+    <a href="https://miaminftweek.com/speakers/yitzy-hammer" target="_blank" rel="noopener" class="media-card reveal" data-cat="talks">
+      <span class="mc-media"><img src="images/media/miami-nft-week.jpg" alt="Miami NFT Week: Speaker at Miami NFT Week 2022 and 2023" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">Speaker · Miami NFT Week</span>
+      <span class="mc-title">Speaker at Miami NFT Week 2022 and 2023 <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">2022 and 2023</span>
+    </a>
+    <a href="https://www.youtube.com/watch?v=JHII4UJIju0&amp;t=1817s" target="_blank" rel="noopener" class="media-card reveal" data-cat="talks">
       <span class="mc-media"><img src="images/media/la-blockchain-2022.jpg" alt="LA Blockchain Summit 2022: &quot;Is this Token a Security?&quot;" width="960" height="540" loading="lazy"></span>
       <span class="mc-kicker">Talk · LA Blockchain Summit 2022</span>
       <span class="mc-title">&quot;Is this Token a Security?&quot; <span class="mc-arrow">↗</span></span>
       <span class="mc-date">Nov 2022</span>
     </a>
-    <a href="https://www.israelhayom.co.il/sport/article/13252399/" target="_blank" rel="noopener" class="media-card reveal d2" data-cat="press">
+    <a href="https://www.israelhayom.co.il/sport/article/13252399/" target="_blank" rel="noopener" class="media-card reveal" data-cat="press">
       <span class="mc-media"><img src="images/media/israel-hayom.jpg" alt="Israel HaYom: Shalva, Desperate Ape Wives, NFT Collab" width="960" height="540" loading="lazy"></span>
       <span class="mc-kicker">Press · Israel HaYom</span>
       <span class="mc-title">Shalva, Desperate Ape Wives, NFT Collab <span class="mc-arrow">↗</span></span>
@@ -691,13 +895,19 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
       <span class="mc-title">Shalva Crypto Donations <span class="mc-arrow">↗</span></span>
       <span class="mc-date">Oct 2022</span>
     </a>
-    <a href="https://medium.com/dlt-law-fintech-blockchain-advisory-firm/cc0-what-is-it-and-what-does-it-mean-for-nft-creators-and-holders-589cff754611" target="_blank" rel="noopener" class="media-card reveal d1" data-cat="writing">
-      <span class="mc-media"><img src="images/media/cc0.jpg" alt="Medium: CC0: What is it and what does it mean for NFT creators and holders?" width="960" height="540" loading="lazy"></span>
-      <span class="mc-kicker">Writing · Medium</span>
-      <span class="mc-title">CC0: What is it and what does it mean for NFT creators and holders? <span class="mc-arrow">↗</span></span>
+    <a href="https://decrypt.co/107968/ex-opensea-exec-nfts-not-securities-dismiss-insider-trading" target="_blank" rel="noopener" class="media-card reveal" data-cat="press">
+      <span class="mc-media"><img src="images/media/decrypt-opensea-2022.jpg" alt="Decrypt: Ex-OpenSea Exec Argues NFTs Are Not Securities to Dismiss Insider Trading Charges" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">Press · Decrypt</span>
+      <span class="mc-title">Ex-OpenSea Exec Argues NFTs Are Not Securities to Dismiss Insider Trading Charges <span class="mc-arrow">↗</span></span>
       <span class="mc-date">Aug 2022</span>
     </a>
-    <a href="https://www.youtube.com/watch?v=BM2blblV7-o" target="_blank" rel="noopener" class="media-card reveal d2" data-cat="talks">
+    <a href="https://podcasts.apple.com/us/podcast/58-yitzy-hammer-samuel-goldfaden-the-future-of/id1578287932?i=1000576186326" target="_blank" rel="noopener" class="media-card reveal" data-cat="podcasts">
+      <span class="mc-media"><img src="images/media/law-of-code-2022.jpg" alt="Law of Code: #58: The Future of NFTs, Whether Securities Laws Should Apply, and NFT NYC" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">Podcast · Law of Code</span>
+      <span class="mc-title">#58: The Future of NFTs, Whether Securities Laws Should Apply, and NFT NYC <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Aug 2022</span>
+    </a>
+    <a href="https://www.youtube.com/watch?v=BM2blblV7-o" target="_blank" rel="noopener" class="media-card reveal" data-cat="talks">
       <span class="mc-media"><img src="images/media/ethcc-2022.jpg" alt="EthCC Paris 2022: Key IP Aspects around NFT Creation and Ownership" width="960" height="540" loading="lazy"></span>
       <span class="mc-kicker">Talk · EthCC Paris 2022</span>
       <span class="mc-title">Key IP Aspects around NFT Creation and Ownership <span class="mc-arrow">↗</span></span>
@@ -709,24 +919,50 @@ img { display: block; max-width: 100%; filter: grayscale(100%); }
       <span class="mc-title">Bored Ape Yacht Club&#x27;s Creators Declared War on a Vocal Critic. Could it Backfire? <span class="mc-arrow">↗</span></span>
       <span class="mc-date">Jul 2022</span>
     </a>
-    <a href="https://protected.fm/privacy-on-the-blockchain-what-role-does-privacy-play-in-a-world-where-nobody-is-doxxed/" target="_blank" rel="noopener" class="media-card reveal d1" data-cat="writing">
+    </div>
+    <p class="media-note">Yitzy hosts <a href="https://beyondthecode.fm" target="_blank" rel="noopener">Beyond the Code</a>, a podcast on emerging tech and the law.</p>
+  </div>
+  <div class="by-yitzy" id="by-yitzy">
+    <h3 class="sub-heading reveal">By <em>Yitzy.</em></h3>
+    <p class="by-intro">Articles and guides written by Yitzy.</p>
+    <div class="media-grid" id="writing">
+    <a href="https://byndthecode.substack.com/p/ai-takes-a-whack-at-lawyers-and-calls" target="_blank" rel="noopener" class="media-card reveal" data-cat="writing">
+      <span class="mc-media"><img src="images/media/substack-ai-whack-2026.jpg" alt="Beyond the Code on Substack: AI Takes a Whack at Lawyers (and Calls the FBI on a Saturday Morning)" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">By Yitzy · Beyond the Code on Substack</span>
+      <span class="mc-title">AI Takes a Whack at Lawyers (and Calls the FBI on a Saturday Morning) <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Dec 2026</span>
+    </a>
+    <a href="https://byndthecode.substack.com/p/your-ai-chats-the-courts-and-the" target="_blank" rel="noopener" class="media-card reveal" data-cat="writing">
+      <span class="mc-media"><img src="images/media/substack-ai-chats-2026.jpg" alt="Beyond the Code on Substack: Your AI Chats, the Courts and the New Rules" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">By Yitzy · Beyond the Code on Substack</span>
+      <span class="mc-title">Your AI Chats, the Courts and the New Rules <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Nov 2026</span>
+    </a>
+    <a href="https://medium.com/dlt-law-fintech-blockchain-advisory-firm/cc0-what-is-it-and-what-does-it-mean-for-nft-creators-and-holders-589cff754611" target="_blank" rel="noopener" class="media-card reveal" data-cat="writing">
+      <span class="mc-media"><img src="images/media/cc0.jpg" alt="Medium: CC0: What is it and what does it mean for NFT creators and holders?" width="960" height="540" loading="lazy"></span>
+      <span class="mc-kicker">By Yitzy · Medium</span>
+      <span class="mc-title">CC0: What is it and what does it mean for NFT creators and holders? <span class="mc-arrow">↗</span></span>
+      <span class="mc-date">Aug 2022</span>
+    </a>
+    <a href="https://dltlaw.io/privacy-on-the-blockchain-what-role-does-privacy-play-in-a-world-where-nobody-is-doxxed/" target="_blank" rel="noopener" class="media-card reveal" data-cat="writing">
       <span class="mc-media"><img src="images/media/privacy.jpg" alt="Protected.fm: Privacy on the Blockchain: What Role Does Privacy Play in a World Where Nobody is &#x27;Doxxed&#x27;?" width="960" height="540" loading="lazy"></span>
-      <span class="mc-kicker">Writing · Protected.fm</span>
+      <span class="mc-kicker">By Yitzy · Protected.fm</span>
       <span class="mc-title">Privacy on the Blockchain: What Role Does Privacy Play in a World Where Nobody is &#x27;Doxxed&#x27;? <span class="mc-arrow">↗</span></span>
       <span class="mc-date">Jun 2022</span>
     </a>
-    <a href="https://medium.com/dlt-law-fintech-blockchain-advisory-firm/daos-the-future-of-corporate-governance-a401a92dbfff" target="_blank" rel="noopener" class="media-card reveal d2" data-cat="writing">
+    <a href="https://medium.com/dlt-law-fintech-blockchain-advisory-firm/daos-the-future-of-corporate-governance-a401a92dbfff" target="_blank" rel="noopener" class="media-card reveal" data-cat="writing">
       <span class="mc-media"><img src="images/media/daos.jpg" alt="Medium: DAOs, The Future of Corporate Governance?" width="960" height="540" loading="lazy"></span>
-      <span class="mc-kicker">Writing · Medium</span>
+      <span class="mc-kicker">By Yitzy · Medium</span>
       <span class="mc-title">DAOs, The Future of Corporate Governance? <span class="mc-arrow">↗</span></span>
       <span class="mc-date">Mar 2022</span>
     </a>
     <a href="https://medium.com/dlt-law-fintech-blockchain-advisory-firm/nfts-ip-and-commercialization-key-lessons-nft-creators-and-buyers-need-to-know-5c82eb1903af" target="_blank" rel="noopener" class="media-card reveal" data-cat="writing">
       <span class="mc-media"><img src="images/media/nfts-ip.jpg" alt="Medium: NFTs, IP, and Commercialization: Key Lessons NFT Creators and Buyers Need to Know" width="960" height="540" loading="lazy"></span>
-      <span class="mc-kicker">Writing · Medium</span>
+      <span class="mc-kicker">By Yitzy · Medium</span>
       <span class="mc-title">NFTs, IP, and Commercialization: Key Lessons NFT Creators and Buyers Need to Know <span class="mc-arrow">↗</span></span>
-      
+      <span class="mc-date">Jan 2022</span>
     </a>
+    </div>
   </div>
 </section>
 
@@ -792,11 +1028,18 @@ document.querySelectorAll('.reveal,.line-reveal').forEach(el=>io.observe(el));
 </script>
 <script>
 (function(){
-  var chips=document.querySelectorAll('.mf-chip'), cards=document.querySelectorAll('.media-card');
+  var chips=document.querySelectorAll('.mf-chip');
+  var block=document.getElementById('appearances-block');
+  var cards=block.querySelectorAll('.media-card');
   chips.forEach(function(c){c.addEventListener('click',function(){
     var f=c.dataset.filter;
     chips.forEach(function(x){var on=x===c;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});
-    cards.forEach(function(k){var show=f==='all'||k.dataset.cat===f;k.hidden=!show;if(show)k.classList.add('vis');});
+    block.hidden=f==='writing';
+    cards.forEach(function(k){
+      var show=f==='all'||k.dataset.cat===f;
+      k.hidden=!show;
+      if(show)k.classList.add('vis');
+    });
   });});
 })();
 </script>
