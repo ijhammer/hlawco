@@ -5,8 +5,10 @@ slug: "commercial-tech"
 h1: "High-Tech & Commercial Counsel"
 serviceType: "High-tech corporate and commercial legal services"
 answer: "I advise tech founders and SMBs on the contracts and structures that carry a company from formation to exit: founder and shareholder agreements, SaaS and customer terms, IP assignment, employment and contractor agreements, option plans, financing rounds and M&A, drafted to match how the business actually works."
-updatedAt: 2026-12-03
+updatedAt: 2026-12-22
 related:
+  - label: "Founders Agreement Generator"
+    href: "/guides#founders-agreement-generator"
   - label: "What is a fractional GC?"
     href: "/fractional-gc"
   - label: "AI Governance"
@@ -36,7 +38,7 @@ Early legal work is about decisions that are hard to change later. Before or soo
 - **Employment and contractor agreements** with confidentiality, invention assignment and non-solicitation terms suited to the law that governs them.
 - **Customer-facing terms**, such as SaaS terms, a privacy policy and, where needed, a data processing agreement.
 
-I have worked with founders on these foundations since 2013. Each of them is far cheaper to put in place early than to repair during a financing round or an exit.
+I have worked with founders on these foundations since 2013. Each of them is far cheaper to put in place early than to repair during a financing round or an exit. If you want a starting draft to discuss, the free [Founders Agreement Generator](/guides#founders-agreement-generator) on the Guides page turns your answers into a prompt for your own AI tool. It is an educational starter, not a signed agreement.
 
 ## How should startups protect their IP?
 

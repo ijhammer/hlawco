@@ -1,0 +1,53 @@
+---
+// Inline Founders Agreement Generator for the English Guides page.
+import '../styles/founders-agreement-generator.css';
+
+const heroAlt = 'Animated illustration: an ape lawyer in a pinstripe suit and glasses gives a thumbs up as two founders shake hands across a desk, with a sheet of paper on the desk that reads Founders Agreement.';
+---
+<section class="wrap tool-spotlight" id="founders-agreement-generator" aria-labelledby="generator-title">
+  <article class="tool-card">
+    <button type="button" class="tool-img" data-gen-open aria-label="Start the Founders Agreement Generator">
+      <img src="/images/guides/founders-agreement-hero-founders-agreement-text.jpg" alt={heroAlt} width="1280" height="720" loading="eager" decoding="async" />
+    </button>
+    <div class="tool-copy">
+      <span class="tool-kicker">Free tool</span>
+      <h2 id="generator-title">Founders Agreement Generator</h2>
+      <p class="tool-desc">Answer a few questions about your founding team and get a ready-to-copy prompt for your own AI tool, covering equity, vesting, IP, roles, decision-making and what happens if a founder leaves.</p>
+      <p class="tool-meta">About 5 to 8 minutes. Your answers stay in your browser.</p>
+      <div class="tool-actions">
+        <button type="button" class="tool-btn" id="genToggle" data-gen-open aria-expanded="false" aria-controls="genPanel">Start the generator</button>
+      </div>
+    </div>
+  </article>
+  <div class="gen-panel" id="genPanel" hidden>
+    <div class="gen-layout"><div id="genApp"></div></div>
+  </div>
+  <noscript>
+    <div class="gen-noscript">
+      <p>The Founders Agreement Generator needs JavaScript. It asks six short sets of questions about the company and founders, equity and vesting, roles and governance, IP and confidentiality, departure and buyback, and next steps. Your answers stay in your browser and become a ready-to-copy prompt for your own AI tool. The result is an educational starting draft, not legal advice.</p>
+    </div>
+  </noscript>
+</section>
+<script is:inline src="/js/founders-agreement-generator.js"></script>
+<script is:inline>
+(function(){
+ var panel=document.getElementById('genPanel'), toggle=document.getElementById('genToggle');
+ if(!panel || !toggle) return;
+ function offset(){ var nav=document.querySelector('nav.nav'); return (nav?nav.getBoundingClientRect().height:72)+16; }
+ function scrollTo(el){ var y=el.getBoundingClientRect().top+window.scrollY-offset(); window.scrollTo({top:Math.max(0,y),behavior:'smooth'}); }
+ function openGen(){
+   panel.hidden=false; toggle.setAttribute('aria-expanded','true'); toggle.hidden=true;
+   var app=document.getElementById('genApp');
+   var target=app.querySelector('.gprog')||app.querySelector('.gcard')||panel;
+   setTimeout(function(){ scrollTo(target); var f=app.querySelector('input,button'); },50);
+ }
+ function closeGen(){
+   panel.hidden=true; toggle.setAttribute('aria-expanded','false'); toggle.hidden=false; toggle.textContent='Start the generator';
+   scrollTo(document.getElementById('founders-agreement-generator'));
+   toggle.focus({preventScroll:true});
+ }
+ document.querySelectorAll('[data-gen-open]').forEach(function(b){ b.addEventListener('click', function(){ if(panel.hidden) openGen(); else if(b===toggle) scrollTo(panel); else scrollTo(panel); }); });
+ document.addEventListener('gen:collapse', closeGen);
+ if(location.hash==='#founders-agreement-generator') openGen();
+})();
+</script>
