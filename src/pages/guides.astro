@@ -2,6 +2,7 @@
 // /guides: one entry point for every English guide, article and practice-area page, the Hebrew guides and the newsletter.
 import PageLayout from '../layouts/PageLayout.astro';
 import PdfSpotlight from '../components/PdfSpotlight.astro';
+import FoundersAgreementGenerator from '../components/FoundersAgreementGenerator.astro';
 import GuideDisclaimer from '../components/GuideDisclaimer.astro';
 import { SITE, PERSON, ORG, lanePages, publishedGuides, guideUrl, lastMod } from '../site';
 
@@ -81,6 +82,8 @@ const jsonLd = {
       />
     </div>
   </section>
+
+  <FoundersAgreementGenerator />
 
   <section class="wrap block">
     <h2>Guides</h2>
