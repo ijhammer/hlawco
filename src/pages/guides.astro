@@ -13,13 +13,18 @@ const practice = lanes.filter((l) => l.data.kind === 'practice');
 const heGuides = await publishedGuides();
 
 const canonical = `${SITE}/guides`;
+const generatorUrl = `${canonical}#founders-agreement-generator`;
+const generatorName = 'Founders Agreement Generator';
+const generatorDescription =
+  'A free browser tool from Yitzy Hammer and Hammer & Co. Answer a few questions about your founding team and get a ready-to-copy prompt for your own AI tool, covering equity, vesting, IP, roles, decision-making and what happens if a founder leaves. It is an educational starter, not legal advice.';
 const title = 'Yitzy Hammer | Guides & Articles';
 const description =
-  'Yitzy Hammer guides and articles: practical notes on AI governance, the EU AI Act, data privacy, high-tech counsel and FinTech regulation, in English and Hebrew.';
+  'Yitzy Hammer guides and articles: practical notes on AI governance, the EU AI Act, data privacy, high-tech counsel and FinTech regulation, in English and Hebrew. Includes a free Founders Agreement Generator.';
 
 const fmt = (d: Date) => d.toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Jerusalem' });
 
 const items = [
+  { url: generatorUrl, name: generatorName },
   ...enGuides.map((l) => ({ url: `${SITE}/${l.id}`, name: l.data.h1 })),
   ...articles.map((l) => ({ url: `${SITE}/${l.id}`, name: l.data.h1 })),
   ...practice.map((l) => ({ url: `${SITE}/${l.id}`, name: l.data.h1 })),
@@ -38,10 +43,34 @@ const jsonLd = {
       isPartOf: { '@type': 'WebSite', name: 'Yitzy Hammer', url: `${SITE}/` },
       author: { '@id': PERSON['@id'] },
       publisher: { '@id': ORG['@id'] },
+      hasPart: { '@id': `${canonical}#founders-agreement-generator` },
       mainEntity: {
         '@type': 'ItemList',
         itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, url: it.url, name: it.name })),
       },
+    },
+    {
+      '@type': 'WebApplication',
+      '@id': `${canonical}#founders-agreement-generator`,
+      name: generatorName,
+      description: generatorDescription,
+      url: generatorUrl,
+      applicationCategory: 'BusinessApplication',
+      operatingSystem: 'Any',
+      browserRequirements: 'Requires JavaScript. Answers stay in the browser.',
+      isAccessibleForFree: true,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+      },
+      inLanguage: 'en',
+      image: `${SITE}/images/guides/founders-agreement-hero-founders-agreement-text.jpg`,
+      author: { '@id': PERSON['@id'] },
+      creator: { '@id': PERSON['@id'] },
+      publisher: { '@id': ORG['@id'] },
+      provider: { '@id': ORG['@id'] },
+      isPartOf: { '@id': `${canonical}#page` },
     },
     PERSON,
     ORG,

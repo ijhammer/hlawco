@@ -339,6 +339,16 @@ html { scroll-padding-top: 88px; }
 .gen-panel[hidden] { display: none; }
 .gen-panel .gen-layout { display: block; }
 #founders-agreement-generator { scroll-margin-top: 88px; }
+.gen-noscript {
+  margin-top: 1.1rem;
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 18px;
+  padding: 1.2rem 1.4rem;
+  color: var(--gray);
+  font-size: .92rem;
+  line-height: 1.7;
+}
 #genToggle[hidden] { display: none; }
 
 /* Next steps box at the end of the result */
