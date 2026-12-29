@@ -1,0 +1,298 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { SITE, PERSON, ORG } from '../site';
+
+const canonical = `${SITE}/workshops`;
+const title = 'AI Governance and Data Privacy Workshops | Yitzy Hammer';
+const description =
+  'Hands-on lectures and workshops by Yitzy Hammer on AI governance and implementation and data privacy and compliance, so your team learns the tools and the guardrails together.';
+const h1 = 'Lectures and Workshops on AI Governance and Data Privacy';
+const imageAlt =
+  'Editorial illustration of an ape lawyer in a pinstripe suit teaching a class, with students raising their hands in a lecture room.';
+const ogImage = `${SITE}/images/guides/workshops.jpg`;
+
+const faqs = [
+  {
+    question: "Who are Yitzy Hammer's AI workshops for?",
+    answer:
+      'They are for founders, tech companies, SMBs, law firms and leadership teams that use or plan to use AI tools. Sessions are tailored to the audience, from a short executive briefing to a hands-on team workshop or a session for a law firm or board.',
+  },
+  {
+    question: 'Why combine AI tool training with AI governance?',
+    answer:
+      'Because the moment a team gets excited about AI tools, it starts putting real company, customer and client information into them. Teaching the tools without the guardrails leaves the risk uncovered, and teaching the rules without the tools leaves people unsure how to apply them. Each session covers both.',
+  },
+  {
+    question: 'What is the EU AI Act AI literacy duty?',
+    answer:
+      'Article 4 of the EU AI Act requires providers and deployers of AI systems to take measures to ensure a sufficient level of AI literacy among their staff and others who use AI on their behalf, taking into account their knowledge, experience and training. It has applied since February 2025. A tailored workshop with a record of attendance is a practical way to support that duty.',
+  },
+  {
+    question: 'Do you run workshops for law firms?',
+    answer:
+      'Yes. Law firm sessions focus on using AI tools in legal work while protecting client confidentiality and privilege, choosing the right tool for the type of information, and setting firm-wide rules for AI use.',
+  },
+  {
+    question: 'Can a workshop be delivered in Hebrew or in English?',
+    answer: 'Yes, in Hebrew or in English, in person or remotely.',
+  },
+  {
+    question: 'How do I book a lecture or workshop?',
+    answer:
+      'Email yitzy@hlawco.com with a few lines on your team, the tools you use, and the topic you have in mind. I will suggest a format and a session plan.',
+  },
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${canonical}#webpage`,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: 'en',
+      author: { '@id': PERSON['@id'] },
+      publisher: { '@id': ORG['@id'] },
+      about: { '@id': `${canonical}#service` },
+      primaryImageOfPage: {
+        '@type': 'ImageObject',
+        url: ogImage,
+        width: 1600,
+        height: 900,
+      },
+      isPartOf: { '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Yitzy Hammer' },
+    },
+    {
+      '@type': 'Service',
+      '@id': `${canonical}#service`,
+      name: h1,
+      serviceType: 'AI governance and data privacy lectures and workshops',
+      description,
+      provider: [{ '@id': PERSON['@id'] }, { '@id': ORG['@id'] }],
+      areaServed: { '@type': 'Place', name: 'Worldwide' },
+      url: canonical,
+      image: ogImage,
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Lecture and workshop topics',
+        itemListElement: [
+          { '@id': `${canonical}#course-ai-governance` },
+          { '@id': `${canonical}#course-data-privacy` },
+        ],
+      },
+    },
+    {
+      '@type': 'Course',
+      '@id': `${canonical}#course-ai-governance`,
+      name: 'AI Governance and Implementation',
+      description:
+        'Practical AI adoption paired with an AI usage policy, risk guardrails and internal governance. Participants work with the AI tools their teams use, then learn the privacy and compliance rules that go with them.',
+      provider: { '@id': PERSON['@id'] },
+      inLanguage: 'en',
+      teaches: [
+        'Hands-on use of AI assistants, coding tools, meeting bots and agents',
+        'Building a first AI inventory',
+        'AI usage policy, approved tools and data rules',
+        'Vendor terms on training and retention',
+        'Human review and ownership of AI outputs',
+        'EU AI Act AI literacy duty',
+      ],
+    },
+    {
+      '@type': 'Course',
+      '@id': `${canonical}#course-data-privacy`,
+      name: 'Data Privacy and Compliance',
+      description:
+        'Practical privacy workflows, vendor and AI data flows, and the privacy laws that apply to your customers, including GDPR, US state laws and Israeli privacy law where relevant.',
+      provider: { '@id': PERSON['@id'] },
+      inLanguage: 'en',
+      teaches: [
+        'Mapping personal data and AI or vendor data flows',
+        'Spotting personal data in everyday work',
+        'Reviewing a vendor data processing agreement',
+        'Handling a data subject request',
+        'Legal basis, privacy notices and breach response',
+        'When a DPIA makes sense for an AI system',
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${canonical}#faq`,
+      inLanguage: 'en',
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.question,
+        acceptedAnswer: { '@type': 'Answer', text: f.answer },
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonical}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+        { '@type': 'ListItem', position: 2, name: 'Lectures and Workshops', item: canonical },
+      ],
+    },
+    PERSON,
+    ORG,
+  ],
+};
+---
+<PageLayout title={title} description={description} canonical={canonical} jsonLd={jsonLd} ogImage={ogImage} ogImageHeight={900} imageAlt={imageAlt}>
+  <article class="wrap">
+    <p class="eyebrow">Lectures and Workshops</p>
+    <h1>{h1}</h1>
+    <p class="meta">
+      By <a href="/about.html" rel="author">Yitzy Hammer</a>
+    </p>
+    <figure class="hero-img">
+      <picture>
+        <source srcset="/images/guides/workshops.webp" type="image/webp">
+        <img src="/images/guides/workshops.jpg" alt={imageAlt} width="1600" height="900" loading="eager" decoding="async" fetchpriority="high">
+      </picture>
+    </figure>
+
+    <div class="prose">
+      <p>I give lectures and hands-on workshops on AI governance and implementation and on data privacy and compliance. The idea is simple: teams that learn to use AI tools well also need to know how to use them safely, so every session covers both. I work with founders, tech companies, SMBs, law firms and leadership teams, and each session is built around the tools your people actually use or introducing new tools tailored for the skillset you want to build out.</p>
+
+      <h2>Why tools and guardrails belong together</h2>
+      <p>Most teams get excited about AI first and think about the rules later. Once people see what the tools can do, they start pasting in customer data, contracts and internal documents, connecting agents to email and files, and recording meetings. That is exactly when the questions start: what can go into the tool, who owns the output, what happens to client confidentiality, and who is accountable when something goes wrong.</p>
+      <p>So I don't teach the tools in one session and the legal side in another. Participants work hands-on with AI tools and workflows, and at each step they learn the privacy and compliance guardrails that go with it, with everyday confidentiality and account hygiene covered along the way as a practical aside. They leave knowing how to get more out of AI, and how to do it without creating a problem for the company.</p>
+    </div>
+
+    <section class="pillars" aria-label="Workshop topics">
+      <article class="pillar">
+        <p class="pillar-kicker">1</p>
+        <h2>AI Governance and Implementation</h2>
+        <p class="pillar-lede">Practical AI adoption paired with an AI usage policy, risk guardrails and internal governance.</p>
+        <p><strong>Who it's for:</strong> founders and leadership teams rolling out AI across the company, product and operations teams already using AI tools every day, and in-house legal, compliance and HR teams who need to set the rules.</p>
+        <p><strong>Hands-on:</strong> participants work with the AI assistants, coding tools, meeting bots and agents their teams use, or want to use. We build a first AI inventory together, test real prompts and workflows, and see where data goes, what the vendor terms say, and what an agent can do on its own.</p>
+        <p><strong>Guardrails:</strong> which tools are approved and for which uses, what data can go in, vendor terms on training and retention, human review of outputs, ownership of outputs, and a short written AI usage policy people will actually follow. For companies with EU customers, we also cover the <a href="/eu-ai-act">EU AI Act</a> AI literacy duty, which has applied since February 2025 and expects providers and deployers to make sure staff who use AI have a sufficient level of AI literacy. As a practical aside, we also cover everyday confidentiality and account hygiene, such as what should never go into an AI tool and keeping personal and company accounts separate.</p>
+        <p><strong>Formats:</strong> executive briefing (about 60 to 90 minutes), team workshop (3-4 hours), or a board or leadership session.</p>
+      </article>
+
+      <article class="pillar">
+        <p class="pillar-kicker">2</p>
+        <h2>Data Privacy and Compliance</h2>
+        <p class="pillar-lede">Practical privacy workflows, vendor and AI data flows, and the privacy laws that apply to your customers.</p>
+        <p><strong>Who it's for:</strong> companies that handle customer or employee data, SaaS and tech companies selling to enterprise customers, and teams preparing for security questionnaires, audits or a financing round.</p>
+        <p><strong>Hands-on:</strong> we map the personal data your team collects and where it goes, including which AI tools and vendors touch it. Participants practice spotting personal data in everyday work, reviewing a vendor's data terms, and handling a data subject request from start to finish.</p>
+        <p><strong>Guardrails:</strong> legal basis and purpose, privacy notices, data processing agreements with vendors, security measures, breach response, and when a <a href="/guides/dpia-ai-first-eu-customer">DPIA</a> makes sense for an AI system. I cover the GDPR and other global privacy laws, US state laws, and Israeli privacy law, including Amendment 13 and the draft Amendment 15, where they are relevant to your users and customers. I am CIPP/E certified in data privacy.</p>
+        <p><strong>Formats:</strong> executive briefing, team workshop for product, marketing, support and HR, or a session for the legal and compliance team.</p>
+      </article>
+    </section>
+
+    <div class="prose">
+      <h2>How a session works</h2>
+      <ul>
+        <li>A short call first, so I understand your team, the tools you use, and what keeps you up at night.</li>
+        <li>A session built around your tools and your real workflows, not generic slides.</li>
+        <li>Hands-on exercises, so people practice instead of just listening.</li>
+      </ul>
+
+      <h2>Speaking and workshops</h2>
+      <ul>
+        <li>I designed a hands-on AI workshop for the Academic Center for Law and Science (Sha'arei Mishpat College).</li>
+        <li>I have spoken on generative AI governance and IP, including at Prophet's AI Creative Summit.</li>
+        <li>I have been writing about privacy since 2014, when I covered the EU's right to be forgotten ruling on my Times of Israel blog, four years before the GDPR.</li>
+        <li>I host <a href="https://beyondthecode.fm" target="_blank" rel="noopener">Beyond the Code</a>, an emerging tech and legal podcast with more than 110 episodes.</li>
+      </ul>
+      <p>See more talks and appearances on my <a href="/media.html">Media page</a>, and more about my practice on the <a href="/about.html">About page</a>.</p>
+    </div>
+
+    <section class="faqs">
+      <h2>Frequently asked questions</h2>
+      {faqs.map((f) => (
+        <details>
+          <summary>{f.question}</summary>
+          <p>{f.question === 'How do I book a lecture or workshop?'
+            ? <>Email <a href="mailto:yitzy@hlawco.com">yitzy@hlawco.com</a> with a few lines on your team, the tools you use, and the topic you have in mind. I will suggest a format and a session plan.</>
+            : f.answer}</p>
+        </details>
+      ))}
+    </section>
+
+    <aside class="cta">
+      <p class="cta-title">Book a lecture or workshop</p>
+      <p>Tell me about your team and what you want them to walk away with, and I'll suggest the right session.</p>
+      <a class="btn" href="mailto:yitzy@hlawco.com?subject=Lecture%20or%20workshop">Email yitzy@hlawco.com →</a>
+    </aside>
+
+    <nav class="related" aria-label="Related">
+      <p class="related-title">Related</p>
+      <ul>
+        <li><a href="/ai-governance">AI Governance</a></li>
+        <li><a href="/data-privacy">Data Privacy</a></li>
+        <li><a href="/eu-ai-act">The EU AI Act: a guide for companies outside the EU</a></li>
+        <li><a href="/guides/dpia-ai-first-eu-customer">DPIA for AI systems</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/media.html">Media</a></li>
+        <li><a href="/he/guides/ai-governance-2026" lang="he" dir="rtl">How to set up AI governance in 90 days (Hebrew)</a></li>
+        <li><a href="/he/guides/ai-usage-policy-template-2026" lang="he" dir="rtl">Free AI usage policy template (Hebrew)</a></li>
+        <li><a href="https://beyondthecode.fm" target="_blank" rel="noopener">Beyond the Code podcast ↗</a></li>
+      </ul>
+    </nav>
+
+    <p class="disclaimer">This page is general information and is not legal advice.</p>
+  </article>
+</PageLayout>
+
+<style>
+.wrap { max-width: 960px; margin: 0 auto; padding: 4rem 1.5rem 0; }
+.eyebrow { font-size: .68rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--gray); }
+h1 { margin-top: 1rem; font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 700; line-height: 1.08; letter-spacing: -0.03em; }
+.meta { margin-top: 1.2rem; font-size: .82rem; color: var(--gray); }
+.meta a { color: inherit; }
+.hero-img { margin: 2rem 0 0; }
+.hero-img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--border); border-radius: 6px; background: var(--off); }
+
+.prose { margin-top: 2.5rem; font-size: 1rem; line-height: 1.9; color: #2B2925; }
+.prose h2 { font-size: 1.45rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: var(--black); margin: 2.8rem 0 .9rem; }
+.prose p { margin-bottom: 1.15rem; }
+.prose ul { margin: 0 0 1.3rem; padding-left: 1.3rem; }
+.prose li { margin-bottom: .45rem; }
+.prose a { color: var(--black); text-underline-offset: 3px; }
+.prose strong { font-weight: 600; color: var(--black); }
+
+.pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.8rem; align-items: stretch; }
+.pillar { background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 1.6rem 1.5rem 1.4rem; }
+.pillar-kicker { font-size: .68rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--gray); }
+.pillar h2 { margin: .7rem 0 .8rem; font-size: 1.2rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
+.pillar-lede { margin-bottom: 1rem; color: var(--blue-bright); line-height: 1.7; }
+.pillar p { margin-bottom: .9rem; font-size: .92rem; line-height: 1.75; color: #2B2925; }
+.pillar p:last-child { margin-bottom: 0; }
+.pillar a { color: var(--black); text-underline-offset: 3px; }
+.pillar strong { font-weight: 600; color: var(--black); }
+
+.faqs { margin-top: 3.5rem; }
+.faqs h2 { font-size: 1.45rem; font-weight: 700; margin-bottom: 1.2rem; }
+details { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem 1.4rem; margin-bottom: .75rem; }
+summary { font-weight: 600; cursor: pointer; line-height: 1.6; }
+details p { margin-top: .8rem; line-height: 1.85; color: var(--blue-bright); }
+details a { color: var(--black); }
+
+.cta { margin-top: 3rem; background: var(--black); color: rgba(255,255,255,0.7); border-radius: 24px; padding: 2.2rem 2rem; }
+.cta-title { font-size: 1.4rem; font-weight: 700; color: var(--white); margin-bottom: .6rem; }
+.cta p { line-height: 1.7; }
+.btn { display: inline-block; margin-top: 1.4rem; font-size: .82rem; font-weight: 600; color: var(--black);
+  background: linear-gradient(120deg, #DAD6CE, var(--white)); border-radius: 999px; padding: 1rem 2rem; text-decoration: none;
+  transition: transform .2s; }
+.btn:hover { transform: translateY(-2px); }
+
+.related { margin-top: 2.5rem; }
+.related-title { font-size: .68rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--gray); margin-bottom: .8rem; }
+.related ul { list-style: none; }
+.related li { border-top: 1px solid var(--border); }
+.related a { display: block; padding: .85rem 0; font-size: .92rem; color: var(--black); text-decoration: none; }
+.related a:hover { color: var(--gray); }
+.related a[dir="rtl"] { text-align: left; }
+.disclaimer { margin-top: 2.5rem; font-size: .78rem; color: var(--gray); line-height: 1.7; }
+
+@media (max-width: 760px) {
+  .pillars { grid-template-columns: 1fr; }
+  .wrap { padding: 3rem 1.5rem 0; }
+  h1 { font-size: clamp(1.85rem, 8vw, 2.4rem); }
+}
+</style>

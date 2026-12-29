@@ -31,6 +31,7 @@ export async function GET() {
 
 ## Practice areas
 ${lanes.filter((l) => l.data.kind === 'practice').map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}
+- [Lectures and Workshops](${SITE}/workshops): Yitzy Hammer delivers lectures and hands-on workshops on AI governance and implementation and data privacy for founders, tech companies, SMBs, law firms and leadership teams. Each session pairs practical AI tool use with the legal, privacy and security guardrails that go with it. Formats include executive briefings, team workshops, and sessions for law firms and boards.
 
 ## Guides (English)
 ${lanes.filter((l) => l.data.kind === 'guide').map((l) => `- [${l.data.h1}](${SITE}/${l.id}): ${l.data.answer}`).join('\n')}

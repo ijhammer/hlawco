@@ -90,4 +90,4 @@ More than a dozen other states, including Virginia, Colorado, Connecticut and Te
 
 ## How do I get started?
 
-Email me at [yitzy@hlawco.com](mailto:yitzy@hlawco.com) with a few lines on the company, where your users are, and what data you handle. For blockchain and financial regulatory matters I also work through [DLT LAW](https://dltlaw.io), where I am a Partner. For regular updates on AI, privacy, crypto and emerging tech, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).
+Email me at [yitzy@hlawco.com](mailto:yitzy@hlawco.com) with a few lines on the company, where your users are, and what data you handle. For blockchain and financial regulatory matters I also work through [DLT LAW](https://dltlaw.io), where I am a Partner. Teams that want a practical session on privacy workflows and the laws that apply to their customers can book [lectures and workshops on AI governance and data privacy](/workshops). For regular updates on AI, privacy, crypto and emerging tech, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).
