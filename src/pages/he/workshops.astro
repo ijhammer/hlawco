@@ -1,0 +1,410 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { SITE, PERSON, ORG } from '../../site';
+
+const canonical = `${SITE}/he/workshops`;
+const englishUrl = `${SITE}/workshops`;
+const title = 'סדנאות והרצאות על ממשל AI ופרטיות מידע | יצי המר';
+const description =
+  'הרצאות וסדנאות מעשיות של יצי המר על ממשל AI והטמעה ועל פרטיות מידע ורגולציה, כדי שהצוות ילמד את הכלים ואת כללי הזהירות יחד.';
+const h1 = 'הרצאות וסדנאות על ממשל AI ופרטיות מידע';
+const imageAlt = 'יצי המר מעביר סדנה לצוות בחדר ישיבות';
+const ogImage = `${SITE}/images/workshops/yitzy-hammer-teaching-workshop.jpg`;
+const mailSubject = encodeURIComponent('תיאום הרצאה או סדנה');
+
+const faqs = [
+  {
+    question: 'למי מתאימות ההרצאות והסדנאות של יצי המר?',
+    answer:
+      'הן מתאימות למייסדים, לחברות טכנולוגיה, לעסקים, למשרדי עורכי דין ולצוותי הנהלה שמשתמשים בכלי AI או מתכננים להשתמש בהם. כל מפגש מותאם לקהל, מתדריך קצר להנהלה ועד סדנת צוות מעשית או מפגש למשרד עורכי דין או לדירקטוריון.',
+  },
+  {
+    question: 'למה לשלב הדרכה על כלי AI עם ממשל AI?',
+    answer:
+      'כי ברגע שצוות מתלהב מכלי AI, הוא מתחיל להכניס אליהם מידע אמיתי של החברה, של לקוחות ושל לקוחות המשרד. הדרכה על הכלים בלי כללי הזהירות משאירה את הסיכון פתוח, והדרכה על הכללים בלי הכלים משאירה את האנשים בלי לדעת איך ליישם אותם. כל מפגש עוסק בשני הדברים.',
+  },
+  {
+    question: 'מהי חובת אוריינות ה-AI בחוק ה-AI האירופי?',
+    answer:
+      'סעיף 4 לחוק ה-AI האירופי מחייב ספקים ומטמיעים של מערכות AI לנקוט אמצעים כדי להבטיח רמת אוריינות AI מספקת אצל העובדים ואצל מי שמשתמש ב-AI מטעמם, בהתחשב בידע, בניסיון ובהכשרה שלהם. החובה חלה מאז פברואר 2025. סדנה מותאמת עם תיעוד השתתפות היא דרך מעשית לתמוך בעמידה בחובה.',
+  },
+  {
+    question: 'האם יש סדנאות למשרדי עורכי דין?',
+    answer:
+      'כן. מפגשים למשרדי עורכי דין מתמקדים בשימוש בכלי AI בעבודה המשפטית תוך שמירה על חיסיון וסודיות, בבחירת הכלי המתאים לסוג המידע, ובקביעת כללים לשימוש ב-AI ברמת המשרד.',
+  },
+  {
+    question: 'אפשר להעביר את הסדנה בעברית או באנגלית?',
+    answer: 'כן, בעברית או באנגלית, פרונטלית או מרחוק.',
+  },
+  {
+    question: 'איך מתאמים הרצאה או סדנה?',
+    answer:
+      'כתבו ל-yitzy@hlawco.com כמה שורות על הצוות, על הכלים שבהם אתם עובדים ועל הנושא שמעניין אתכם. אציע פורמט ותוכנית למפגש.',
+  },
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${canonical}#webpage`,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: 'he',
+      author: { '@id': PERSON['@id'] },
+      publisher: { '@id': ORG['@id'] },
+      about: { '@id': `${canonical}#service` },
+      primaryImageOfPage: {
+        '@type': 'ImageObject',
+        url: ogImage,
+        width: 1500,
+        height: 844,
+      },
+      isPartOf: { '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Yitzy Hammer' },
+    },
+    {
+      '@type': 'Service',
+      '@id': `${canonical}#service`,
+      name: h1,
+      serviceType: 'הרצאות וסדנאות על ממשל AI ופרטיות מידע',
+      description,
+      provider: [{ '@id': PERSON['@id'] }, { '@id': ORG['@id'] }],
+      areaServed: [
+        { '@type': 'Country', name: 'IL' },
+        { '@type': 'Place', name: 'Worldwide' },
+      ],
+      url: canonical,
+      image: ogImage,
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'נושאי ההרצאות והסדנאות',
+        itemListElement: [
+          { '@id': `${canonical}#course-ai-governance` },
+          { '@id': `${canonical}#course-data-privacy` },
+        ],
+      },
+    },
+    {
+      '@type': 'Course',
+      '@id': `${canonical}#course-ai-governance`,
+      name: 'ממשל AI והטמעה',
+      description:
+        'אימוץ מעשי של AI, יחד עם מדיניות שימוש, כללי סיכון וממשל פנימי. המשתתפים עובדים עם כלי ה-AI של הצוות, ואז לומדים את כללי הפרטיות והציות שמתלווים אליהם.',
+      provider: { '@id': PERSON['@id'] },
+      inLanguage: 'he',
+      teaches: [
+        'עבודה מעשית עם עוזרי AI, כלי קוד, בוטים לפגישות וסוכנים',
+        'בניית מלאי ראשון של כלי AI',
+        'מדיניות שימוש ב-AI, כלים מאושרים וכללי מידע',
+        'תנאי ספקים על אימון ושמירת מידע',
+        'בדיקה אנושית ובעלות על פלט של AI',
+        'חובת אוריינות ה-AI בחוק ה-AI האירופי',
+      ],
+    },
+    {
+      '@type': 'Course',
+      '@id': `${canonical}#course-data-privacy`,
+      name: 'פרטיות מידע ורגולציה',
+      description:
+        'תהליכי פרטיות מעשיים, זרימת מידע מול ספקים וכלי AI, ודיני הפרטיות שחלים על הלקוחות, כולל GDPR, דיני מדינות בארה״ב ודיני הפרטיות בישראל כשהם רלוונטיים.',
+      provider: { '@id': PERSON['@id'] },
+      inLanguage: 'he',
+      teaches: [
+        'מיפוי מידע אישי וזרימות מידע מול כלי AI וספקים',
+        'זיהוי מידע אישי בעבודה היומיומית',
+        'בדיקת הסכם עיבוד מידע מול ספק',
+        'טיפול בבקשה של נושא מידע',
+        'בסיס חוקי, הודעות פרטיות ותגובה לאירוע אבטחה',
+        'מתי נכון לערוך תסקיר השפעה על הפרטיות למערכת AI',
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${canonical}#faq`,
+      inLanguage: 'he',
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.question,
+        acceptedAnswer: { '@type': 'Answer', text: f.answer },
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonical}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'ראשי', item: `${SITE}/` },
+        { '@type': 'ListItem', position: 2, name: 'הרצאות וסדנאות', item: canonical },
+      ],
+    },
+    PERSON,
+    ORG,
+  ],
+};
+---
+<GuideLayout title={title} description={description} canonical={canonical} englishUrl={englishUrl} englishSwitch="/workshops" xDefault={englishUrl} jsonLd={jsonLd} ogImage={ogImage} ogImageWidth={1500} ogImageHeight={844}>
+  <section class="hero-band">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">הרצאות וסדנאות</p>
+        <h1>{h1}</h1>
+        <p class="lead">אני מעביר הרצאות וסדנאות מעשיות על ממשל AI והטמעה ועל פרטיות מידע ורגולציה. הרעיון פשוט: צוות שלומד להשתמש בכלי AI צריך לדעת גם איך להשתמש בהם בבטחה, ולכן כל מפגש עוסק בשני הדברים יחד.</p>
+        <p class="lead-sub">אני עובד עם מייסדים, חברות טכנולוגיה, עסקים, משרדי עורכי דין וצוותי הנהלה. כל מפגש נבנה סביב הכלים שהאנשים שלכם באמת עובדים איתם, או סביב כלים חדשים שמתאימים ליכולות שאתם רוצים לבנות.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href={`mailto:yitzy@hlawco.com?subject=${mailSubject}`}>לתיאום הרצאה או סדנה</a>
+          <a class="text-link" href="#pillars">לשני נושאי הסדנה</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <picture>
+          <source srcset="/images/workshops/yitzy-hammer-teaching-workshop.webp" type="image/webp">
+          <img src="/images/workshops/yitzy-hammer-teaching-workshop.jpg" alt={imageAlt} width="1500" height="844" loading="eager" decoding="async" fetchpriority="high">
+        </picture>
+      </figure>
+    </div>
+  </section>
+
+  <section class="why-band">
+    <div class="shell narrow">
+      <h2>למה כלים וכללי זהירות הולכים יחד</h2>
+      <p>רוב הצוותים מתלהבים קודם מ-AI, וחושבים על הכללים אחר כך. ברגע שאנשים מתחילים להכניס לכלים מידע של לקוחות, חוזים ומסמכים פנימיים, מתחילות השאלות: מה מותר להכניס, למי שייך הפלט, מה קורה לסודיות, ומי אחראי.</p>
+      <p>לכן כל מפגש עוסק בשני הדברים. המשתתפים עובדים בעצמם עם כלי AI ותהליכי עבודה, ובכל שלב לומדים את כללי הפרטיות והציות שמתלווים אליהם, כולל סודיות יומיומית והיגיינת חשבונות כהערת אגב מעשית.</p>
+    </div>
+  </section>
+
+  <section class="pillars-band" id="pillars">
+    <div class="shell">
+      <div class="section-head">
+        <p class="kicker">שני נושאים</p>
+        <h2>נושאי הסדנה</h2>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <p class="pillar-kicker">01</p>
+          <h3>ממשל AI והטמעה</h3>
+          <p class="pillar-lede">אימוץ מעשי של AI, יחד עם מדיניות שימוש, כללי סיכון וממשל פנימי.</p>
+          <ul>
+            <li>מייסדים, הנהלה, מוצר, תפעול, משפטית, ציות ומשאבי אנוש</li>
+            <li>עבודה מעשית עם עוזרי AI, כלי קוד, בוטים לפגישות וסוכנים</li>
+            <li>מלאי ראשון של כלי AI, פרומפטים ותהליכים אמיתיים, ולאן המידע הולך</li>
+            <li>כלים מאושרים, כללי מידע, תנאי ספקים, בדיקה אנושית ובעלות על הפלט</li>
+            <li>מדיניות שימוש קצרה ב-AI, וחובת אוריינות ה-AI של <a href="/eu-ai-act" lang="en">חוק ה-AI האירופי</a> ללקוחות באיחוד</li>
+            <li>סודיות יומיומית והיגיינת חשבונות כהערת אגב מעשית</li>
+          </ul>
+          <div class="chips" aria-label="פורמטים">
+            <span>תדריך להנהלה, 60 עד 90 דקות</span>
+            <span>סדנת צוות, 3 עד 4 שעות</span>
+            <span>מפגש לדירקטוריון או להנהלה</span>
+          </div>
+        </article>
+
+        <article class="pillar">
+          <p class="pillar-kicker">02</p>
+          <h3>פרטיות מידע ורגולציה</h3>
+          <p class="pillar-lede">תהליכי פרטיות מעשיים, זרימת מידע מול ספקים וכלי AI, ודיני הפרטיות שחלים על הלקוחות שלכם.</p>
+          <ul>
+            <li>חברות שמחזיקות מידע על לקוחות או עובדים, וצוותי SaaS שמוכרים לארגונים</li>
+            <li>מיפוי מידע אישי, כלי AI וספקים, ותרגול בקשה של נושא מידע</li>
+            <li>בסיס חוקי, הודעות פרטיות, הסכמי עיבוד מידע, אמצעי אבטחה ותגובה לאירוע</li>
+            <li>מתי נכון לערוך <a href="/he/guides/dpia-ai-first-eu-customer">תסקיר השפעה על הפרטיות</a> למערכת AI</li>
+            <li>GDPR, דיני מדינות בארה״ב, ודיני הפרטיות בישראל, כולל תיקון 13 ותזכיר תיקון 15</li>
+            <li>ליווי פרטיות בהסמכת CIPP/E, לפי הדינים שחלים על הלקוחות שלכם</li>
+          </ul>
+          <div class="chips" aria-label="פורמטים">
+            <span>תדריך להנהלה</span>
+            <span>סדנת צוות למוצר, שיווק, תמיכה ומשאבי אנוש</span>
+            <span>מפגש לצוות המשפטי ולצוות הציות</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps-band">
+    <div class="shell">
+      <div class="section-head">
+        <p class="kicker">התהליך</p>
+        <h2>איך נראה מפגש</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <h3>שיחת הכנה קצרה</h3>
+          <p>שיחה קצרה לפני המפגש, כדי להבין את הצוות, את הכלים שבהם אתם עובדים ומה מדאיג אתכם.</p>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <h3>המפגש</h3>
+          <p>מפגש שנבנה סביב הכלים שלכם ותהליכי העבודה האמיתיים שלכם, לא מצגות כלליות. תרגילים מעשיים, כדי שאנשים יתנסו ולא רק יקשיבו.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="proof-band">
+    <div class="shell">
+      <div class="section-head">
+        <p class="kicker">הרצאות וסדנאות</p>
+        <h2>עבודה נבחרת</h2>
+      </div>
+      <div class="proof-grid">
+        <article>
+          <p class="proof-label">סדנה</p>
+          <p>עיצבתי סדנת AI מעשית עבור המרכז האקדמי למשפט ולמדע (המכללה האקדמית שערי משפט).</p>
+        </article>
+        <article>
+          <p class="proof-label">הרצאה</p>
+          <p>הרציתי על ממשל וקניין רוחני בבינה מלאכותית גנרטיבית, לרבות ב-AI Creative Summit של Prophet.</p>
+        </article>
+        <article>
+          <p class="proof-label">כתיבה</p>
+          <p>אני כותב על פרטיות מאז 2014, כשסיקרתי בבלוג שלי ב-Times of Israel את פסק הדין האירופי על הזכות להישכח, ארבע שנים לפני ה-GDPR.</p>
+        </article>
+        <article>
+          <p class="proof-label">פודקאסט</p>
+          <p>אני מגיש את <a href="https://beyondthecode.fm" target="_blank" rel="noopener">Beyond the Code</a>, פודקאסט על טכנולוגיה מתקדמת ומשפט עם יותר מ-110 פרקים.</p>
+        </article>
+      </div>
+      <p class="proof-more">לעוד הרצאות והופעות, ראו את <a href="/media.html">עמוד המדיה</a>, ולעוד על הפרקטיקה שלי את <a href="/about.html">עמוד האודות</a>.</p>
+    </div>
+  </section>
+
+  <section class="faq-band" id="faq">
+    <div class="shell narrow">
+      <div class="section-head">
+        <p class="kicker">שאלות נפוצות</p>
+        <h2>שאלות נפוצות</h2>
+      </div>
+      {faqs.map((f) => (
+        <details>
+          <summary>{f.question}</summary>
+          <p>{f.question === 'איך מתאמים הרצאה או סדנה?'
+            ? <>כתבו ל-<a href="mailto:yitzy@hlawco.com">yitzy@hlawco.com</a> כמה שורות על הצוות, על הכלים שבהם אתם עובדים ועל הנושא שמעניין אתכם. אציע פורמט ותוכנית למפגש.</>
+            : f.answer}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="shell">
+      <div class="cta">
+        <h2>לתיאום הרצאה או סדנה</h2>
+        <p>ספרו לי על הצוות ומה תרצו שייקחו איתם מהמפגש, ואציע את הסדנה המתאימה.</p>
+        <a class="btn btn-light" href={`mailto:yitzy@hlawco.com?subject=${mailSubject}`}>לתיאום הרצאה או סדנה</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="related-band">
+    <div class="shell">
+      <p class="related-title">קריאה נוספת</p>
+      <nav class="related-chips" aria-label="קריאה נוספת">
+        <a href="/he/guides/ai-governance-2026">ממשל AI ב-90 יום</a>
+        <a href="/he/guides/ai-usage-policy-template-2026">תבנית מדיניות שימוש ב-AI</a>
+        <a href="/he/guides/amendment-13-ai">תיקון 13 ובינה מלאכותית</a>
+        <a href="/he/guides/dpia-ai-first-eu-customer">תסקיר השפעה על הפרטיות</a>
+        <a href="/about.html">אודות</a>
+        <a href="/media.html">מדיה</a>
+        <a href="/workshops" lang="en">Lectures and Workshops</a>
+        <a href="https://beyondthecode.fm" target="_blank" rel="noopener">Beyond the Code</a>
+      </nav>
+      <p class="disclaimer">המידע בעמוד זה הוא מידע כללי ואינו מהווה ייעוץ משפטי.</p>
+    </div>
+  </section>
+</GuideLayout>
+
+<style is:global>
+  html { scroll-padding-top: 88px; }
+</style>
+
+<style>
+.shell { width: min(1120px, calc(100% - 3rem)); margin: 0 auto; }
+.narrow { width: min(720px, calc(100% - 3rem)); }
+.kicker { font-size: .78rem; font-weight: 700; color: #D9531E; }
+.section-head { text-align: center; margin-bottom: 2rem; }
+.section-head h2 { margin-top: .7rem; font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 700; line-height: 1.25; }
+
+.hero-band { padding: 3.5rem 0 4rem; }
+.hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+.hero-copy h1 { margin-top: .9rem; font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 700; line-height: 1.15; }
+.lead { margin-top: 1.3rem; font-size: 1.05rem; line-height: 1.8; color: var(--blue); }
+.lead-sub { margin-top: .9rem; font-size: .95rem; line-height: 1.8; color: var(--gray); }
+.hero-actions { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; margin-top: 1.8rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; font-size: .88rem; font-weight: 600; border-radius: 999px; padding: 1rem 1.7rem; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+.btn-primary { background: #D9531E; color: #fff; box-shadow: 0 8px 20px rgba(217,83,30,.22); }
+.btn-primary:hover { transform: translateY(-2px); }
+.btn-light { background: linear-gradient(120deg, #DAD6CE, var(--white)); color: var(--black); }
+.btn-light:hover { transform: translateY(-2px); }
+.text-link { font-size: .92rem; font-weight: 600; color: var(--black); text-underline-offset: 3px; }
+.hero-media { margin: 0; }
+.hero-media img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: left center; border: 1px solid var(--border); border-radius: 18px; background: var(--off); }
+
+.why-band { padding: 1rem 0 4.5rem; }
+.why-band h2 { text-align: center; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; margin-bottom: 1.2rem; }
+.why-band p { text-align: center; font-size: 1rem; line-height: 1.85; color: var(--blue); }
+.why-band p + p { margin-top: 1rem; }
+
+.pillars-band { padding: 4.5rem 0; background: var(--off); }
+.pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; align-items: stretch; }
+.pillar { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 1.8rem 1.7rem 1.6rem; min-height: 100%; }
+.pillar-kicker { font-size: .78rem; font-weight: 700; color: #D9531E; }
+.pillar h3 { margin: .7rem 0 .7rem; font-size: 1.25rem; font-weight: 700; line-height: 1.35; }
+.pillar-lede { color: var(--blue-bright); line-height: 1.75; margin-bottom: 1rem; }
+.pillar ul { margin: 0; padding-inline-start: 1.15rem; }
+.pillar li { margin-bottom: .75rem; font-size: .92rem; line-height: 1.75; color: #2B2925; }
+.pillar a { color: var(--black); text-underline-offset: 3px; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; padding-top: 1.1rem; }
+.chips span { display: inline-flex; align-items: center; border: 1px solid var(--border); background: var(--white); border-radius: 999px; padding: .38rem .75rem; font-size: .78rem; font-weight: 600; color: var(--black); }
+
+.steps-band { padding: 4.5rem 0; }
+.steps { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.steps li { background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 1.8rem 1.7rem; text-align: center; }
+.step-num { display: inline-flex; align-items: center; justify-content: center; width: 2.2rem; height: 2.2rem; border-radius: 999px; background: #D9531E; color: #fff; font-size: .9rem; font-weight: 700; }
+.steps h3 { margin: 1rem 0 .6rem; font-size: 1.15rem; font-weight: 700; }
+.steps p { font-size: .95rem; line-height: 1.8; color: var(--blue-bright); }
+
+.proof-band { padding: 4.5rem 0; background: var(--off); }
+.proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.proof-grid article { background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 1.4rem 1.2rem; text-align: center; min-height: 100%; }
+.proof-label { font-size: .78rem; font-weight: 700; color: #D9531E; margin-bottom: .7rem; }
+.proof-grid p { font-size: .9rem; line-height: 1.75; color: var(--blue); }
+.proof-grid a { color: var(--black); text-underline-offset: 3px; }
+.proof-more { margin-top: 1.5rem; text-align: center; font-size: .92rem; color: var(--gray); }
+.proof-more a { color: var(--black); }
+
+.faq-band { padding: 4.5rem 0 2rem; }
+details { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem 1.4rem; margin-bottom: .75rem; }
+summary { font-weight: 600; cursor: pointer; line-height: 1.6; }
+details p { margin-top: .8rem; line-height: 1.85; color: var(--blue-bright); }
+details a { color: var(--black); }
+
+.cta-band { padding: 2rem 0 1rem; }
+.cta { background: var(--black); color: rgba(255,255,255,0.72); border-radius: 24px; padding: 2.6rem 2rem; text-align: center; }
+.cta h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; color: var(--white); margin-bottom: .7rem; }
+.cta p { max-width: 36rem; margin: 0 auto; line-height: 1.75; }
+.cta .btn { margin-top: 1.5rem; }
+
+.related-band { padding: 2.5rem 0 0; }
+.related-title { text-align: center; font-size: .78rem; font-weight: 700; color: var(--gray); margin-bottom: 1rem; }
+.related-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; }
+.related-chips a { display: inline-flex; align-items: center; border: 1px solid var(--border); background: #fff; border-radius: 999px; padding: .5rem .9rem; font-size: .84rem; font-weight: 600; color: var(--black); text-decoration: none; }
+.related-chips a:hover { border-color: var(--black); }
+.disclaimer { margin-top: 1.8rem; text-align: center; font-size: .82rem; color: var(--gray); line-height: 1.7; }
+
+@media (max-width: 900px) {
+  .hero-grid, .pillars, .steps, .proof-grid { grid-template-columns: 1fr; }
+  .hero-band { padding-top: 2.4rem; }
+  .hero-copy { order: 1; }
+  .hero-media { order: 2; }
+  .proof-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .shell, .narrow { width: calc(100% - 2.4rem); }
+  .hero-actions { flex-direction: column; align-items: flex-start; }
+  .proof-grid { grid-template-columns: 1fr; }
+  .cta { padding: 2rem 1.3rem; }
+}
+</style>
