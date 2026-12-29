@@ -103,6 +103,6 @@ A first version can be a few pages. It is easier to adjust a short policy that p
 
 ## How do I get started?
 
-Email me at [yitzy@hlawco.com](mailto:yitzy@hlawco.com) with a few lines on the company, the AI tools you use or build, and where your customers are. AI governance can be a defined project, such as an AI policy package or an EU AI Act readiness review, or part of ongoing support. If you are looking for broader ongoing legal support, see [what a fractional GC is and how it works](/fractional-gc).
+Email me at [yitzy@hlawco.com](mailto:yitzy@hlawco.com) with a few lines on the company, the AI tools you use or build, and where your customers are. AI governance can be a defined project, such as an AI policy package or an EU AI Act readiness review, or part of ongoing support. If you are looking for broader ongoing legal support, see [what a fractional GC is and how it works](/fractional-gc). If your team needs to learn the tools and the guardrails together, I also run [lectures and workshops on AI governance and data privacy](/workshops).
 
 For blockchain and financial regulatory mandates, I also work through [DLT LAW](https://dltlaw.io), where I am a Partner. For ongoing updates on AI, crypto and emerging tech, subscribe to the [Beyond the Code Brief](https://byndthecode.substack.com/).
