@@ -8,13 +8,17 @@ interface Props {
   canonical: string;
   ogType?: 'website' | 'article';
   englishUrl?: string;
+  englishSwitch?: string;
   xDefault?: string;
   jsonLd: object;
   ogImage?: string;
+  ogImageWidth?: number;
   ogImageHeight?: number;
 }
-const { title, description, canonical, ogType = 'website', englishUrl, xDefault, jsonLd, ogImage, ogImageHeight } = Astro.props;
+const { title, description, canonical, ogType = 'website', englishUrl, englishSwitch, xDefault, jsonLd, ogImage, ogImageWidth, ogImageHeight } = Astro.props;
+const imageWidth = ogImageWidth ?? 1200;
 const imageHeight = ogImageHeight ?? 675;
+const englishSwitchHref = englishSwitch ?? '/';
 const year = new Date().getFullYear();
 ---
 <!DOCTYPE html>
@@ -40,7 +44,7 @@ const year = new Date().getFullYear();
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="Yitzy Hammer">
 {ogImage
-  ? <><meta property="og:image" content={ogImage}><meta property="og:image:width" content="1200"><meta property="og:image:height" content={imageHeight}><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content={ogImage}></>
+  ? <><meta property="og:image" content={ogImage}><meta property="og:image:width" content={String(imageWidth)}><meta property="og:image:height" content={imageHeight}><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content={ogImage}></>
   : <><meta property="og:image" content={`${SITE}/images/yitzy-profile.jpg`}><meta name="twitter:card" content="summary"></>}
 <meta name="twitter:site" content="@ijhammer">
 <meta name="twitter:title" content={title}>
@@ -138,7 +142,7 @@ main { padding-top: 72px; min-height: 70vh; }
     <li class="hide-sm"><a href="/podcast.html">פודקאסט</a></li>
     <li><a href="/he/guides" aria-current="page">מדריכים וכתבות</a></li>
   </ul>
-  <a href="/" class="nav-en" lang="en">English</a>
+  <a href={englishSwitchHref} class="nav-en" lang="en">English</a>
 </nav>
 <main><slot /></main>
 <footer class="footer">
@@ -150,7 +154,7 @@ main { padding-top: 72px; min-height: 70vh; }
     </div>
     <div class="footer-links">
       <a href="/he/guides">מדריכים וכתבות בעברית</a>
-      <a href="/workshops" lang="en" dir="ltr">Lectures and Workshops</a>
+      <a href="/he/workshops">הרצאות וסדנאות</a>
       <a href="/guides" lang="en" dir="ltr">Guides &amp; Articles (English)</a>
       <a href="/degen-mode.html" class="link-degen" lang="en" dir="ltr">Degen Mode 🔥</a>
       <a href="/about.html">אודות</a>

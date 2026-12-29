@@ -18,6 +18,7 @@ interface Props {
   modifiedTime?: string;
 }
 const { title, description, canonical, jsonLd, heUrl, ogImage, ogImageWidth, ogImageHeight, imageAlt, publishedTime, modifiedTime } = Astro.props;
+const heSwitchHref = heUrl ? new URL(heUrl).pathname : '/he/guides';
 const og = ogImage ?? `${SITE}/images/og-card.jpg`;
 const imageWidth = ogImageWidth ?? 1200;
 const imageHeight = ogImageHeight ?? (ogImage ? 675 : 630);
@@ -154,7 +155,7 @@ main { padding-top: 72px; }
     <li><a href="/podcast.html">Podcast</a></li>
     <li><a href="/media.html">Media</a></li>
     <li><a href="/guides">Guides &amp; Articles</a></li>
-    <li><a href="/he/guides" lang="he" dir="rtl">עברית</a></li>
+    <li><a href={heSwitchHref} lang="he" dir="rtl">עברית</a></li>
   </ul>
   <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav>

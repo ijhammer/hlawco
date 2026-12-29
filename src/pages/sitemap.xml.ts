@@ -9,6 +9,7 @@ const STATIC: Record<string, string> = {
   '/degen-mode.html': '2026-12-06',
   '/guides': '2026-12-22',
   '/workshops': '2026-12-29',
+  '/he/workshops': '2026-12-29',
 };
 const GUIDES_INDEX_FALLBACK = '2026-12-02';
 const HE_GUIDES_INDEX = '2026-12-29';
