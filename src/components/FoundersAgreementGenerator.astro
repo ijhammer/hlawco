@@ -8,14 +8,17 @@ interface Props {
 const { lang = 'en' } = Astro.props;
 const he = lang === 'he';
 const heroAlt = he
-  ? 'שער עריכה: מחולל הסכם מייסדים מאת המר ושות׳'
+  ? 'שער: מחולל הסכם מייסדים של המר ושות׳'
   : 'Editorial cover: Founders Agreement Generator by Hammer & Co.';
+const heroSrc = he
+  ? '/images/guides/founders-agreement-generator-cover-he.webp'
+  : '/images/guides/founders-agreement-generator-cover-v3.webp';
 const startLabel = he ? 'להתחלת המחולל' : 'Start the generator';
 ---
 <section class="wrap tool-spotlight" id="founders-agreement-generator" aria-labelledby="generator-title" lang={he ? 'he' : undefined} dir={he ? 'rtl' : undefined} data-gen-lang={he ? 'he' : undefined}>
   <article class="tool-card">
     <button type="button" class="tool-img" data-gen-open aria-label={he ? 'להתחלת מחולל הסכם המייסדים' : 'Start the Founders Agreement Generator'}>
-      <img src="/images/guides/founders-agreement-generator-cover-v3.webp" alt={heroAlt} width="2560" height="1440" loading="eager" decoding="async" />
+      <img src={heroSrc} alt={heroAlt} width="2560" height="1440" loading="eager" decoding="async" />
     </button>
     <div class="tool-copy">
       <span class="tool-kicker">{he ? 'כלי חינמי' : 'Free tool'}</span>
