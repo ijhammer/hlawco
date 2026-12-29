@@ -58,8 +58,8 @@ const jsonLd = {
       primaryImageOfPage: {
         '@type': 'ImageObject',
         url: ogImage,
-        width: 1200,
-        height: 675,
+        width: 1500,
+        height: 844,
       },
       isPartOf: { '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Yitzy Hammer' },
     },
@@ -139,7 +139,7 @@ const jsonLd = {
   ],
 };
 ---
-<PageLayout title={title} description={description} canonical={canonical} jsonLd={jsonLd} ogImage={ogImage} ogImageWidth={1200} ogImageHeight={675} imageAlt={imageAlt}>
+<PageLayout title={title} description={description} canonical={canonical} jsonLd={jsonLd} ogImage={ogImage} ogImageWidth={1500} ogImageHeight={844} imageAlt={imageAlt}>
   <section class="hero-band">
     <div class="shell hero-grid">
       <div class="hero-copy">
@@ -155,7 +155,7 @@ const jsonLd = {
       <figure class="hero-media">
         <picture>
           <source srcset="/images/workshops/yitzy-hammer-teaching-workshop.webp" type="image/webp">
-          <img src="/images/workshops/yitzy-hammer-teaching-workshop.jpg" alt={imageAlt} width="1200" height="675" loading="eager" decoding="async" fetchpriority="high">
+          <img src="/images/workshops/yitzy-hammer-teaching-workshop.jpg" alt={imageAlt} width="1500" height="844" loading="eager" decoding="async" fetchpriority="high">
         </picture>
       </figure>
     </div>
@@ -336,7 +336,7 @@ const jsonLd = {
 .btn-light:hover { transform: translateY(-2px); }
 .text-link { font-size: .88rem; font-weight: 600; color: var(--black); text-underline-offset: 3px; }
 .hero-media { margin: 0; }
-.hero-media img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: center; border: 1px solid var(--border); border-radius: 18px; background: var(--off); }
+.hero-media img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: left center; border: 1px solid var(--border); border-radius: 18px; background: var(--off); }
 
 .why-band { padding: 1rem 0 4.5rem; }
 .why-band h2 { text-align: center; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 1.2rem; }
