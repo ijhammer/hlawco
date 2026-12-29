@@ -10,6 +10,7 @@ const STATIC: Record<string, string> = {
   '/guides': '2026-12-22',
 };
 const GUIDES_INDEX_FALLBACK = '2026-12-02';
+const HE_GUIDES_INDEX = '2026-12-29';
 const PDFS: Record<string, string> = {
   '/downloads/hlawco-ai-for-israeli-lawyers-en.pdf': '2026-12-15',
   '/downloads/hlawco-ai-for-israeli-lawyers-he.pdf': '2026-12-15',
@@ -25,7 +26,7 @@ export async function GET() {
     ...Object.entries(STATIC).map(([p, d]) => ({ loc: SITE + p, lastmod: new Date(d) })),
     ...Object.entries(PDFS).map(([p, d]) => ({ loc: SITE + p, lastmod: new Date(d) })),
     ...lanes.map((l) => ({ loc: `${SITE}/${l.id}`, lastmod: l.data.updatedAt })),
-    { loc: `${SITE}/he/guides`, lastmod: newest ?? new Date(GUIDES_INDEX_FALLBACK) },
+    { loc: `${SITE}/he/guides`, lastmod: (() => { const fromGuides = newest ?? new Date(GUIDES_INDEX_FALLBACK); const bump = new Date(HE_GUIDES_INDEX); return fromGuides > bump ? fromGuides : bump; })() },
     ...guides.map((g) => ({ loc: guideUrl(g.id), lastmod: lastMod(g) })),
   ];
   const body = `<?xml version="1.0" encoding="UTF-8"?>

@@ -30,7 +30,7 @@
   object-fit: cover;
   display: block;
 }
-.tool-copy { padding: .4rem 1rem .4rem 0; min-width: 0; }
+.tool-copy { padding-block: .4rem; padding-inline: 0 1rem; min-width: 0; }
 .tool-kicker {
   display: inline-block;
   font-size: .68rem;
@@ -60,6 +60,20 @@
   margin-top: .5rem;
   font-size: .78rem;
 }
+.tool-note, .gnote, .gprompt-note {
+  color: var(--gray);
+  margin-top: .7rem;
+  font-size: .84rem;
+  line-height: 1.7;
+}
+.gnote {
+  background: var(--off);
+  border-radius: 12px;
+  padding: 1rem 1.15rem;
+  margin-top: 1.2rem;
+  color: #4d4a44;
+}
+.gprompt-note { margin: 0 0 .7rem; }
 .tool-actions {
   display: flex;
   flex-wrap: wrap;
@@ -142,14 +156,14 @@ html { scroll-padding-top: 88px; }
   color: var(--gray);
   font-weight: 600;
   font-size: .78rem;
-  margin-right: .55rem;
+  margin-inline-end: .55rem;
   min-width: 1.6rem;
 }
 .gq-opt {
   color: var(--gray);
   font-weight: 500;
   font-size: .75rem;
-  margin-left: .3rem;
+  margin-inline-start: .3rem;
 }
 .gq.bad .gq-label { color: #9a2f2f; }
 .gq-err {
@@ -303,9 +317,12 @@ html { scroll-padding-top: 88px; }
 .gs-row em, .gnone { color: var(--gray); font-style: italic; }
 .gflags { list-style: none; display: grid; gap: .55rem; }
 .gflags li {
-  border-left: 3px solid #c9a227;
+  border-inline-start: 3px solid #c9a227;
   background: #fbf6e6;
-  border-radius: 0 10px 10px 0;
+  border-start-start-radius: 0;
+  border-start-end-radius: 10px;
+  border-end-end-radius: 10px;
+  border-end-start-radius: 0;
   padding: .65rem .9rem;
   font-size: .86rem;
   line-height: 1.6;
@@ -322,6 +339,9 @@ html { scroll-padding-top: 88px; }
   padding: 1.1rem 1.2rem;
   max-height: 520px;
   overflow: auto;
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
 .gcopy-msg { font-size: .82rem; color: #2f6b3a; font-weight: 600; }
 .glink {
@@ -392,6 +412,29 @@ html { scroll-padding-top: 88px; }
 .gnext-links { margin-top: .8rem; font-size: .84rem; color: var(--gray); }
 .gnext-links .glink { color: var(--black); }
 .gnext-links .gsep { color: var(--gray-light); }
+
+html[dir="rtl"] .tool-kicker,
+html[dir="rtl"] .gsum h4 {
+  letter-spacing: 0;
+  text-transform: none;
+}
+html[dir="rtl"] .tool-copy h2,
+html[dir="rtl"] .gh1,
+html[dir="rtl"] .gh2,
+html[dir="rtl"] .gh3 {
+  letter-spacing: 0;
+}
+html[dir="rtl"] .gin[type="email"],
+html[dir="rtl"] .gin[type="number"] {
+  direction: ltr;
+  text-align: right;
+}
+html[dir="rtl"] .tool-spotlight,
+html[dir="rtl"] .gen-panel,
+html[dir="rtl"] .gcard {
+  overflow-x: clip;
+}
+.tool-spotlight + .guides-index { margin-top: 3.2rem; }
 
 @media (max-width: 760px) {
   .tool-spotlight.wrap { padding: 0 1.5rem; }

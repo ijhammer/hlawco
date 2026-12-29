@@ -1,21 +1,39 @@
 ---
-// Inline Founders Agreement Generator for the English Guides page.
+// Inline Founders Agreement Generator for the Guides pages.
 import '../styles/founders-agreement-generator.css';
 
-const heroAlt = 'Editorial cover: Founders Agreement Generator by Hammer & Co.';
+interface Props {
+  lang?: 'en' | 'he';
+}
+const { lang = 'en' } = Astro.props;
+const he = lang === 'he';
+const heroAlt = he
+  ? 'שער עריכה: מחולל הסכם מייסדים מאת המר ושות׳'
+  : 'Editorial cover: Founders Agreement Generator by Hammer & Co.';
+const startLabel = he ? 'להתחלת המחולל' : 'Start the generator';
 ---
-<section class="wrap tool-spotlight" id="founders-agreement-generator" aria-labelledby="generator-title">
+<section class="wrap tool-spotlight" id="founders-agreement-generator" aria-labelledby="generator-title" lang={he ? 'he' : undefined} dir={he ? 'rtl' : undefined} data-gen-lang={he ? 'he' : undefined}>
   <article class="tool-card">
-    <button type="button" class="tool-img" data-gen-open aria-label="Start the Founders Agreement Generator">
+    <button type="button" class="tool-img" data-gen-open aria-label={he ? 'להתחלת מחולל הסכם המייסדים' : 'Start the Founders Agreement Generator'}>
       <img src="/images/guides/founders-agreement-generator-cover-v3.webp" alt={heroAlt} width="2560" height="1440" loading="eager" decoding="async" />
     </button>
     <div class="tool-copy">
-      <span class="tool-kicker">Free tool</span>
-      <h2 id="generator-title">Founders Agreement Generator</h2>
-      <p class="tool-desc">Answer a few questions about your founding team and get a ready-to-copy prompt for your own AI tool, covering equity, vesting, IP, roles, decision-making and what happens if a founder leaves.</p>
-      <p class="tool-meta">About 5 to 8 minutes. Your answers stay in your browser.</p>
+      <span class="tool-kicker">{he ? 'כלי חינמי' : 'Free tool'}</span>
+      <h2 id="generator-title">{he ? 'מחולל הסכם מייסדים' : 'Founders Agreement Generator'}</h2>
+      {he ? (
+        <>
+          <p class="tool-desc">ענו על כמה שאלות על צוות המייסדים וקבלו פרומפט מוכן להעתקה לכלי ה-AI שלכם, על הון, הבשלה, קניין רוחני, תפקידים, קבלת החלטות ומה קורה אם מייסד עוזב.</p>
+          <p class="tool-meta">כ-5 עד 8 דקות. התשובות נשארות בדפדפן שלכם.</p>
+          <p class="tool-note">הפרומפט וההסכם עצמו צריכים להיות באנגלית. רוב מייסדי הטק מתכננים לגייס כסף. משקיעים עושים בדיקת נאותות, וצדדים שלישיים אחרים מצפים למסמכים באנגלית. לכן מומלץ לנסח את הסכם המייסדים ואת רוב מסמכי המפתח של החברה, כולל הסכמי העסקה, באנגלית.</p>
+        </>
+      ) : (
+        <>
+          <p class="tool-desc">Answer a few questions about your founding team and get a ready-to-copy prompt for your own AI tool, covering equity, vesting, IP, roles, decision-making and what happens if a founder leaves.</p>
+          <p class="tool-meta">About 5 to 8 minutes. Your answers stay in your browser.</p>
+        </>
+      )}
       <div class="tool-actions">
-        <button type="button" class="tool-btn" id="genToggle" data-gen-open aria-expanded="false" aria-controls="genPanel">Start the generator</button>
+        <button type="button" class="tool-btn" id="genToggle" data-gen-open aria-expanded="false" aria-controls="genPanel">{startLabel}</button>
       </div>
     </div>
   </article>
@@ -24,12 +42,16 @@ const heroAlt = 'Editorial cover: Founders Agreement Generator by Hammer & Co.';
   </div>
   <noscript>
     <div class="gen-noscript">
-      <p>The Founders Agreement Generator needs JavaScript. It asks six short sets of questions about the company and founders, equity and vesting, roles and governance, IP and confidentiality, departure and buyback, and next steps. Your answers stay in your browser and become a ready-to-copy prompt for your own AI tool. The result is an educational starting draft, not legal advice.</p>
+      {he ? (
+        <p>מחולל הסכם המייסדים צריך JavaScript. הוא שואל שישה סטים קצרים של שאלות על החברה והמייסדים, הון והבשלה, תפקידים וממשל, קניין רוחני וסודיות, עזיבה ורכישה חוזרת, והצעדים הבאים. התשובות נשארות בדפדפן שלכם והופכות לפרומפט מוכן להעתקה לכלי ה-AI שלכם. התוצאה היא טיוטת התחלה לימודית, לא ייעוץ משפטי.</p>
+      ) : (
+        <p>The Founders Agreement Generator needs JavaScript. It asks six short sets of questions about the company and founders, equity and vesting, roles and governance, IP and confidentiality, departure and buyback, and next steps. Your answers stay in your browser and become a ready-to-copy prompt for your own AI tool. The result is an educational starting draft, not legal advice.</p>
+      )}
     </div>
   </noscript>
 </section>
 <script is:inline src="/js/founders-agreement-generator.js"></script>
-<script is:inline>
+<script is:inline define:vars={{ startLabel }}>
 (function(){
  var panel=document.getElementById('genPanel'), toggle=document.getElementById('genToggle');
  if(!panel || !toggle) return;
@@ -42,7 +64,7 @@ const heroAlt = 'Editorial cover: Founders Agreement Generator by Hammer & Co.';
    setTimeout(function(){ scrollTo(target); var f=app.querySelector('input,button'); },50);
  }
  function closeGen(){
-   panel.hidden=true; toggle.setAttribute('aria-expanded','false'); toggle.hidden=false; toggle.textContent='Start the generator';
+   panel.hidden=true; toggle.setAttribute('aria-expanded','false'); toggle.hidden=false; toggle.textContent=startLabel;
    scrollTo(document.getElementById('founders-agreement-generator'));
    toggle.focus({preventScroll:true});
  }

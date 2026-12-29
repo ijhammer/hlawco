@@ -18,10 +18,11 @@ export async function GET() {
 - [Media](${SITE}/media.html): press and talks
 - [Degen Mode](${SITE}/degen-mode.html): legal counsel for NFT projects, sold as NFTs (IP ownership and assignments, holder licences, securities and MiCA)
 - [Guides & Articles](${SITE}/guides): one page linking every English guide, article, practice area, Hebrew guide and the Beyond the Code Brief newsletter, plus the free Founders Agreement Generator
-- [Hebrew guides and articles / מדריכים וכתבות בעברית](${SITE}/he/guides): index of all Hebrew guides
+- [Hebrew guides and articles / מדריכים וכתבות בעברית](${SITE}/he/guides): index of all Hebrew guides, plus the free Hebrew Founders Agreement Generator
 
 ## Free tools
 - [Founders Agreement Generator](${SITE}/guides#founders-agreement-generator): a free English browser tool on the Guides page. Founders answer questions about equity, vesting, IP, roles, decision-making and what happens if a founder leaves, then copy a prompt for their own AI tool. Answers stay in the browser. The result is an educational starting draft, not a founders agreement and not legal advice.
+- [מחולל הסכם מייסדים / Founders Agreement Generator in Hebrew](${SITE}/he/guides#founders-agreement-generator): a free Hebrew browser tool on the Hebrew Guides page. The questionnaire is in Hebrew. The generated prompt and downloadable text stay in English on purpose, because most tech founders plan to raise money and investors and other third parties expect English-language documents. Answers stay in the browser. The result is an educational starting draft, not a founders agreement and not legal advice.
 
 ## Free downloads
 - [AI for Israeli Lawyers: Do's & Don'ts](${SITE}/downloads/hlawco-ai-for-israeli-lawyers-en.pdf): a practical one-page A4 reference on confidentiality, Israel Bar ethics, Amendment 13 privacy rules, and safe daily AI habits for Israeli law firms. Free to download, print, or share.

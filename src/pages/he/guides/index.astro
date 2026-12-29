@@ -1,18 +1,24 @@
 ---
 import GuideLayout from '../../../layouts/GuideLayout.astro';
 import PdfSpotlight from '../../../components/PdfSpotlight.astro';
+import FoundersAgreementGenerator from '../../../components/FoundersAgreementGenerator.astro';
 import GuideDisclaimer from '../../../components/GuideDisclaimer.astro';
-import { SITE, PERSON, publishedGuides, guideUrl, heDate, lastMod } from '../../../site';
+import { SITE, PERSON, ORG, publishedGuides, guideUrl, heDate, lastMod } from '../../../site';
 
 const guides = await publishedGuides();
 const canonical = `${SITE}/he/guides`;
+const generatorUrl = `${canonical}#founders-agreement-generator`;
+const generatorName = 'מחולל הסכם מייסדים';
+const generatorDescription =
+  'כלי בדפדפן מאת יצי המר והמר ושות׳, בלי תשלום. עונים על כמה שאלות על צוות המייסדים ומקבלים פרומפט באנגלית להעתקה לכלי ה-AI שלכם, על הון, הבשלה, קניין רוחני, תפקידים, קבלת החלטות ומה קורה אם מייסד עוזב. זו טיוטת התחלה לימודית, לא ייעוץ משפטי.';
 const title = 'Yitzy Hammer | מדריכים משפטיים בעברית מאת עו"ד יצי המר';
-const description = 'יצי המר: מדריכים בעברית על קריפטו, בלוקצ\'יין, בינה מלאכותית ומשפט טכנולוגי ליזמים ולמייסדים, מאת עו"ד יצי המר.';
+const description = 'יצי המר: מדריכים בעברית על קריפטו, בלוקצ\'יין, בינה מלאכותית ומשפט טכנולוגי ליזמים ולמייסדים, מאת עו"ד יצי המר. כולל מחולל הסכם מייסדים חינמי.';
 const lede = 'מדריכים בעברית על קריפטו, בלוקצ\'יין, בינה מלאכותית ומשפט טכנולוגי, מאת עו"ד יצי המר.';
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     PERSON,
+    ORG,
     {
       '@type': 'CollectionPage',
       '@id': `${canonical}#page`,
@@ -21,12 +27,40 @@ const jsonLd = {
       description,
       inLanguage: 'he',
       author: { '@id': PERSON['@id'] },
+      publisher: { '@id': ORG['@id'] },
+      hasPart: { '@id': `${canonical}#founders-agreement-generator` },
       mainEntity: {
         '@type': 'ItemList',
-        itemListElement: guides.map((g, i) => ({
-          '@type': 'ListItem', position: i + 1, url: guideUrl(g.id), name: g.data.title,
-        })),
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, url: generatorUrl, name: generatorName },
+          ...guides.map((g, i) => ({
+            '@type': 'ListItem', position: i + 2, url: guideUrl(g.id), name: g.data.title,
+          })),
+        ],
       },
+    },
+    {
+      '@type': 'WebApplication',
+      '@id': `${canonical}#founders-agreement-generator`,
+      name: generatorName,
+      description: generatorDescription,
+      url: generatorUrl,
+      applicationCategory: 'BusinessApplication',
+      operatingSystem: 'Any',
+      browserRequirements: 'Requires JavaScript. Answers stay in the browser.',
+      isAccessibleForFree: true,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+      },
+      inLanguage: 'he',
+      image: `${SITE}/images/guides/founders-agreement-generator-cover-v3.webp`,
+      author: { '@id': PERSON['@id'] },
+      creator: { '@id': PERSON['@id'] },
+      publisher: { '@id': ORG['@id'] },
+      provider: { '@id': ORG['@id'] },
+      isPartOf: { '@id': `${canonical}#page` },
     },
   ],
 };
@@ -63,7 +97,8 @@ const jsonLd = {
       />
     </div>
   </section>
-  <section class="wrap">
+  <FoundersAgreementGenerator lang="he" />
+  <section class="wrap guides-index">
     {guides.length === 0 && <p class="empty">מדריכים חדשים בדרך.</p>}
     <ul class="list">
       {guides.map((g) => (
@@ -91,7 +126,7 @@ const jsonLd = {
 .hero { padding-top: 5rem; padding-bottom: 1.15rem; }
 h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
 .lede { margin-top: 1.2rem; font-size: 1.1rem; line-height: 1.8; color: var(--gray); max-width: 600px; }
-.pdf-spotlight { margin-bottom: 1.35rem; }
+.pdf-spotlight { margin-bottom: 0; }
 .pdf-label { font-size: .72rem; font-weight: 700; letter-spacing: .12em; color: var(--gray); margin-bottom: .65rem; }
 .pdf-stack { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: stretch; }
 .list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: stretch; }
