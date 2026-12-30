@@ -9,7 +9,7 @@ image: "ai-usage-policy-template-2026"
 imageAlt: "קריקטורה בשחור לבן: קוף שופט בפאת עורך דין חותך במספריים הר של קלסרים משפטיים נפוחים עד לרשימת בדיקה של עמוד אחד, ומייסד מחייך מחזיק את הדף."
 updatedAt: 2026-12-03
 bodyHeader: true
-# No English translation yet. If one is published, add englishCanonicalUrl (it drives hreflang, translationOfWork and the English link).
+englishCanonicalUrl: "https://www.hlawco.com/guides/ai-usage-policy-template"
 license: "https://creativecommons.org/licenses/by/4.0/"
 creditText: "Yitzy Hammer, Beyond the Code (byndthecode.substack.com) and hlawco.com"
 ---

@@ -5,12 +5,14 @@ slug: "ai-governance"
 h1: "AI Governance"
 serviceType: "AI governance legal services"
 answer: "I help founders and SMBs use and build AI with confidence. I put practical AI governance in place: an AI inventory, AI use policies, vendor and model risk reviews, EU AI Act readiness and privacy by design, mapped to recognised frameworks such as the NIST AI Risk Management Framework and ISO/IEC 42001."
-updatedAt: 2026-12-03
+updatedAt: 2026-12-30
 related:
   - label: "The EU AI Act: a guide for companies outside the EU"
     href: "/eu-ai-act"
   - label: "Data Privacy"
     href: "/data-privacy"
+  - label: "Free AI usage policy template"
+    href: "/guides/ai-usage-policy-template"
   - label: "How to set up AI governance in 90 days (Hebrew guide)"
     href: "/he/guides/ai-governance-2026"
     lang: "he"
@@ -28,6 +30,12 @@ faqs:
     answer: "Most companies do best with one backbone framework, usually the NIST AI Risk Management Framework or ISO/IEC 42001, and then map specific legal duties onto it, such as the EU AI Act and privacy law. NIST is free and flexible; ISO/IEC 42001 is certifiable, which some enterprise customers ask for."
   - question: "Does Israel have an AI law?"
     answer: "Not a dedicated one. Israel's December 2023 AI policy, issued by the Ministry of Innovation, Science and Technology with the Ministry of Justice, favours sector-specific and risk-based regulation over a single AI statute. In practice the Protection of Privacy Law, the Privacy Protection Authority's draft guidance on AI, and sector regulators set the rules for AI projects in Israel."
+  - question: "What is shadow AI?"
+    answer: "Shadow AI is any AI use nobody approved, such as personal accounts, free trials, browser extensions, meeting bots and AI features switched on inside existing software. You find it with a team survey, expense reports, the connected apps list in your identity provider, and your email and drive admin consoles."
+  - question: "Can we just ban AI at work?"
+    answer: "You can, but it rarely works. Usage tends to move to personal accounts, where you have no visibility and no contractual protection. A fast approval path for low-risk uses reduces more risk than a ban, and these tools can make your team far more productive when they are used responsibly."
+  - question: "Can AI chats be privileged?"
+    answer: "Not always. In United States v. Heppner (S.D.N.Y.), Judge Rakoff held in February 2026 that a defendant's chats with the consumer version of an AI assistant were not protected by attorney-client privilege or work product. Plan type matters, because consumer, team, enterprise and API plans come with different data terms."
 ---
 
 ## What does AI governance mean for a company that uses or builds AI?
@@ -52,7 +60,24 @@ For most companies, a working program has five parts:
 4. **Standard vendor terms**, such as no training on your data, defined retention, audit logs and admin controls.
 5. **Training and records** you can show a customer, investor or regulator.
 
-A small or mid-sized company can have a first version running in about 90 days. I set out the full plan, in Hebrew, in the guide on [setting up AI governance in 90 days](/he/guides/ai-governance-2026), with a free [AI usage policy template](/he/guides/ai-usage-policy-template-2026).
+Much of the inventory is usually shadow AI: AI use nobody approved, such as personal or free accounts, free trials, browser extensions, meeting bots, and AI features switched on inside software you already use. Ask each team lead which AI tools they use, for what, with what data, who pays and who approved it, then cross-check against expense reports and the connected apps list in your identity provider and your email and drive admin consoles.
+
+A small or mid-sized company can have a first version running in about 90 days. To get started on the policy, use my free [AI usage policy template](/guides/ai-usage-policy-template). The full 90 day plan is also available [in Hebrew](/he/guides/ai-governance-2026).
+
+## What does an AI governance rollout look like over 90 days?
+
+- **Days 1 to 30:** appoint one AI owner in writing, ask every team lead which AI tools they use, and pull the connected apps and OAuth grants from your admin consoles. The output is a first inventory.
+- **Days 31 to 60:** sort each tool by data sensitivity and by how much it can do on its own, adopt the AI usage policy and a simple approval form, and check your main AI vendors against your standard terms. The output is an approved policy and an approved tools list.
+- **Days 61 to 90:** train everyone who uses AI and record attendance, switch on logging and admin controls for approved tools, build the approval step into procurement, and give management a first short report.
+
+## What are the most common AI governance mistakes?
+
+- **Writing the policy before the inventory.** You end up with a document about tools your people do not use.
+- **A blanket ban.** People keep using AI on personal accounts, where you see nothing.
+- **A committee with no authority.** If it can recommend but cannot stop a tool going live, it is not governance.
+- **Controlling prompts, not permissions.** The bigger exposure today is what connected tools can do on their own.
+- **Treating every plan the same.** Consumer, team, enterprise and API plans have different data terms.
+- **No evidence.** Without training records, approvals and logs, you cannot prove your process.
 
 ## Does the EU AI Act apply to companies outside the EU?
 
@@ -89,6 +114,14 @@ In practice I suggest picking one backbone, usually NIST AI RMF or ISO/IEC 42001
 Israel's Protection of Privacy Law applies to personal data whether or not AI is involved. Amendment 13 significantly strengthened the regulator's enforcement powers, and the draft Amendment 15, [published for comment on 30 November 2026](https://tazkirim.gov.il/s/legislativeworkactivity/a13Wn00000F3WSZIA3/), would add GDPR-style tools such as legitimate interest and privacy impact assessments. For AI projects the key questions are purpose and permission: was the data collected for a purpose that covers training or running the model, and do your notices and agreements say so?
 
 See the [Data Privacy](/data-privacy) page for Israel, the GDPR and US state laws, and the Hebrew guide on [Amendments 13 and 15 and artificial intelligence](/he/guides/amendment-13-ai) for the detail.
+
+## What rules should apply to AI agents?
+
+The more an AI agent can do on its own, the more approval it needs. A tool that only chats needs normal approval. An agent that reads your systems needs its sources approved. An agent that writes, sends, edits or deletes needs a human to approve each action. An agent that acts without approval for each action needs written management approval, logs, a kill switch and a rollback plan, and should never handle payments, legal filings or employment decisions.
+
+A few rules cover most of the risk: give agents their own accounts rather than an employee's login, keep connectors on an allowlist with the narrowest permissions, treat everything an agent reads as untrusted because emails, web pages and documents can carry hidden instructions, and require a human to approve anything that sends, pays, deletes, files, signs or publishes. For meeting bots, use approved bots only, turn auto-join off, tell participants and get any consent the law requires, and keep bots out of confidential, HR and board meetings unless the AI owner approves.
+
+The English [AI usage policy template](/guides/ai-usage-policy-template) sets these rules out in full.
 
 ## When should a company put an AI policy in place?
 
