@@ -7,7 +7,7 @@ h1: "Israel's Privacy Regulator Can Fine Directly Now. Here Is What It Checks Wh
 serviceType: "Data privacy and AI governance guidance"
 answer: "Since Amendment 13 took effect on August 14, 2025, Israel's Privacy Protection Authority can fine companies directly, without a court. Amounts are set by formula and capped at 5% of annual turnover. As of December 12, 2026 it has imposed four sanctions totaling ₪588,000, for late security incident reports, a missing privacy notice and an unlisted vendor, and none over AI. Yitzy Hammer's guide explains how enforcement works and gives a 30 day checklist for AI teams."
 publishedAt: 2026-12-12
-updatedAt: 2026-12-12
+updatedAt: 2026-12-30
 image: "israel-privacy-enforcement-ai-amendment-13"
 imageAlt: "Editorial cartoon: a judge ape in a barrister wig and black robe, a cigarette in his mouth and a PPA clipboard under his arm, raises a gavel and holds up a hand to stop a steam locomotive marked AI, while two flustered founders clutch paperwork on the engine and a sign beside the ape reads Tickets, please."
 heUrl: "https://www.hlawco.com/he/guides/amendment-13-enforcement-ai"
@@ -40,6 +40,8 @@ faqs:
   - question: "Does Israeli privacy enforcement matter if my company is not based in Israel?"
     answer: "It may. The current law has no express territorial rule, so courts decide case by case. It is most likely to matter if you have an Israeli entity, team or database, or if you receive personal data from the EEA into Israel, which is covered by the 2023 regulations. Holding personal data of people in Israel may also be enough, depending on the facts. A separate draft, the Amendment 15 memorandum published on November 30, 2026, would extend the law to foreign companies that actively target customers in Israel or systematically monitor people in Israel at significant scale. It is a draft and not law."
 ---
+
+Since Amendment 13 took effect on August 14, 2025, Israel's Privacy Protection Authority can impose administrative fines directly, without a court, and when a company uses AI it checks the same basics as anywhere else: database documentation, a security procedure, control over vendors with access to data, and prompt reporting of serious security incidents.
 
 Picture a normal Tuesday. Your team has been using an AI assistant for customer support for six months. Nobody wrote a policy, because it was just a pilot. Then a customer writes in and asks what you do with their data, and what the AI has to do with it. Or a letter arrives from a regulator asking for your database definitions document, your security procedure and your list of vendors.
 

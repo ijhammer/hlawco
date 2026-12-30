@@ -7,7 +7,7 @@ const STATIC: Record<string, string> = {
   '/podcast.html': '2026-12-06',
   '/media.html': '2026-12-06',
   '/degen-mode.html': '2026-12-06',
-  '/guides': '2026-12-22',
+  '/guides': '2026-12-30',
   '/workshops': '2026-12-29',
   '/he/workshops': '2026-12-29',
 };
@@ -18,6 +18,8 @@ const PDFS: Record<string, string> = {
   '/downloads/hlawco-ai-for-israeli-lawyers-he.pdf': '2026-12-15',
   '/downloads/hlawco-ai-for-israeli-accountants-en.pdf': '2026-12-15',
   '/downloads/hlawco-ai-for-israeli-accountants-he.pdf': '2026-12-15',
+  '/downloads/hlawco-ai-usage-policy-template-en.pdf': '2026-12-30',
+  '/downloads/hlawco-ai-usage-policy-template-en.docx': '2026-12-30',
 };
 
 export async function GET() {

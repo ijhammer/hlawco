@@ -8,6 +8,7 @@ const titleId = `pdf-ack-title-${lang}`;
 const noteId = `pdf-ack-note-${lang}`;
 const downloadLabel = lang === 'he' ? 'הורדת PDF' : 'Download PDF';
 const openLabel = lang === 'he' ? 'פתיחת PDF' : 'Open PDF';
+const downloadWordLabel = lang === 'he' ? 'הורדת Word' : 'Download Word';
 ---
 <dialog class="pdf-ack" data-pdf-ack aria-modal="true" aria-labelledby={titleId}>
   <h2 class="pdf-ack-title" id={titleId}>{lang === 'he' ? 'לפני ההורדה' : 'Before downloading'}</h2>
@@ -33,6 +34,7 @@ const openLabel = lang === 'he' ? 'פתיחת PDF' : 'Open PDF';
       class="pdf-ack-go"
       data-pdf-ack-go
       data-download-label={downloadLabel}
+      data-download-word-label={downloadWordLabel}
       data-open-label={openLabel}
       disabled
     >{downloadLabel}</button>
@@ -65,7 +67,10 @@ const openLabel = lang === 'he' ? 'פתיחת PDF' : 'Open PDF';
         };
         returnFocus = link;
         reset();
-        go.textContent = pending.mode === 'download' ? (go.dataset.downloadLabel || '') : (go.dataset.openLabel || '');
+        const isWord = pending.href.toLowerCase().endsWith('.docx');
+        go.textContent = pending.mode === 'download'
+          ? (isWord ? (go.dataset.downloadWordLabel || '') : (go.dataset.downloadLabel || ''))
+          : (go.dataset.openLabel || '');
         if (!dialog.open) dialog.showModal();
         box.focus();
       };

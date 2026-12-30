@@ -7,7 +7,7 @@ h1: "DPIA for AI: Do You Need One, and What to Close Before Your First EU Custom
 serviceType: "Data privacy and AI governance guidance"
 answer: "Israeli law has no general duty to carry out a privacy impact assessment (DPIA) before using an AI system, but the Privacy Protection Authority recommends one, especially for high-risk AI, and it overlaps with the database definition document that the Data Security Regulations require. Under GDPR Article 35 a DPIA is mandatory before processing that is likely to result in high risk, which covers many AI systems. In a typical SaaS deal the EU customer owes the DPIA and the non-EU vendor supplies the inputs. Yitzy Hammer's guide sets out the tests for each case and a checklist for closing a first EU customer."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2026-12-30
 image: "dpia-ai-first-eu-customer"
 imageAlt: "Editorial cartoon: a judge ape in a barrister wig hits a red stop button at an airport X-ray, and the screen shows a mess of documents inside an AI cube, while a worried founder watches and a plane waits outside."
 heUrl: "https://www.hlawco.com/he/guides/dpia-ai-first-eu-customer"
@@ -38,6 +38,8 @@ faqs:
   - question: "What should a startup outside the EU have ready before signing its first EU customer?"
     answer: "Five things: a data map showing which personal data flows where, a data processing agreement checked against what the company can actually meet, a plan for the 2023 Israeli regulations on data from the EEA, a check of whether the EU AI Act applies to the product, and security documentation under the Israeli Data Security Regulations, including the database definition document and an incident procedure. A short DPIA support pack for the customer speeds up procurement."
 ---
+
+A DPIA (data protection impact assessment) for an AI system is a written review of what the system does with personal data, what could go wrong for the people involved, and how you reduce that risk, done before the system goes live; under the GDPR it is required when processing is likely to be high risk, while in Israel it is recommended rather than required by statute.
 
 Picture the moment. Your first EU customer has said yes. Then their procurement team sends over a security and privacy questionnaire, and one line asks: "Have you carried out a DPIA for this AI system?"
 
